@@ -972,13 +972,43 @@ export default function App() {
             ) : (
               <form onSubmit={doRegister} className="space-y-3">
                 <div>
+                  <label className="text-xs font-semibold text-slate-600">Account Role *</label>
+                  <select value={regRole} onChange={(e) => { setRegRole(e.target.value); setAuthErr('') }} className="w-full mt-1 border border-slate-300 rounded-xl px-3 py-2 text-sm font-semibold">
+                    <option value="farmer">Farmer (Selfie Required • No OTP)</option>
+                    <option value="agronomist">Agronomist (Email OTP Required)</option>
+                    <option value="admin">Admin (Email OTP Required)</option>
+                  </select>
+                </div>
+                <div>
                   <label className="text-xs font-semibold text-slate-600">Full Name *</label>
-                  <input required value={regName} onChange={(e) => setRegName(e.target.value)} placeholder="e.g., Srinivas Rao" className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                  <input required value={regName} onChange={(e) => setRegName(e.target.value)} placeholder="e.g., Srinivas Rao" className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2 text-sm" />
                 </div>
                 <div>
                   <label className="text-xs font-semibold text-slate-600">10-Digit Mobile Number *</label>
-                  <input required value={regPhone} onChange={(e) => setRegPhone(e.target.value)} placeholder="e.g., 9876543215" maxLength={10} className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                  <input required value={regPhone} onChange={(e) => setRegPhone(e.target.value)} placeholder="e.g., 9876543215" maxLength={10} className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2 text-sm" />
                 </div>
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-2.5 space-y-2">
+                  <label className="text-xs font-semibold text-slate-700">
+                    Email {regRole === 'farmer' ? '(Optional for Farmer)' : `* (Required for ${regRole})`}
+                  </label>
+                  <div className="flex gap-2">
+                    <input type="email" required={regRole !== 'farmer'} value={regEmail} onChange={(e) => setRegEmail(e.target.value)} placeholder="you@gmail.com" className="flex-1 border border-slate-300 rounded-xl px-3 py-2 text-xs bg-white" />
+                    <button type="button" onClick={sendRegOtp} className="px-3 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold">Send OTP</button>
+                  </div>
+                  {regOtpInfo && <p className="text-[11px] text-emerald-800 font-medium">{regOtpInfo}</p>}
+                  {(regRole !== 'farmer' || regChallengeId) && (
+                    <input maxLength={6} value={regOtp} onChange={(e) => setRegOtp(e.target.value.replace(/\D/g, ''))} placeholder="Enter 6-digit Email OTP" className="w-full border border-slate-300 rounded-xl px-3 py-2 text-xs bg-white font-mono tracking-widest" />
+                  )}
+                </div>
+                {regRole === 'farmer' && (
+                  <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5 space-y-2">
+                    <label className="text-xs font-bold text-emerald-900 flex items-center gap-1.5">
+                      <Camera className="w-4 h-4" /> Farmer Selfie Photo * (Only Selfie Accepted)
+                    </label>
+                    <input type="file" accept="image/*" capture="user" onChange={(e) => { const f = e.target.files?.[0] || null; setRegSelfie(f); setRegSelfiePreview(f ? URL.createObjectURL(f) : '') }} className="w-full text-xs" />
+                    {regSelfiePreview && <img src={regSelfiePreview} alt="Farmer Selfie Preview" className="w-20 h-20 object-cover rounded-full border-2 border-emerald-600 mx-auto" />}
+                  </div>
+                )}
                 <div className="grid grid-cols-2 gap-2">
                   <div>
                     <label className="text-xs font-semibold text-slate-600">Password *</label>
@@ -1004,12 +1034,13 @@ export default function App() {
                 </label>
                 {authErr && <p className="text-xs text-rose-600 font-semibold bg-rose-50 border border-rose-200 rounded-xl p-2">{authErr}</p>}
                 <button type="submit" className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm">
-                  Create Farmer Account
+                  Create {regRole.charAt(0).toUpperCase() + regRole.slice(1)} Account
                 </button>
               </form>
             )}
                 </>
               )}
+              </div>
             </div>
           </div>
         ) : (
