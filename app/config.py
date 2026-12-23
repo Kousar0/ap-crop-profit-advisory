@@ -10,8 +10,8 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    DATABASE_URL: str = "mysql+pymysql://crop_app:ChangeThis_Strong#1@localhost:3306/crop_advisory"
-    TEST_DATABASE_URL: str = "mysql+pymysql://crop_app:ChangeThis_Strong#1@localhost:3306/crop_advisory_test"
+    DATABASE_URL: str = "sqlite:///./crop_advisory.db"
+    TEST_DATABASE_URL: str = "sqlite:///./crop_advisory_test.db"
     SECRET_KEY: str = "dev-secret-change-in-production-min-32-chars"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 720
     ALGORITHM: str = "HS256"
