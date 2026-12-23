@@ -3,14 +3,22 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-from lightgbm import LGBMRegressor
-from sklearn.ensemble import GradientBoostingRegressor, RandomForestRegressor
+from sklearn.ensemble import GradientBoostingRegressor, HistGradientBoostingRegressor, RandomForestRegressor
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, root_mean_squared_error
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
-import shap
 from app.ml.data_gen import generate_practice_datasets
+
+try:
+    from lightgbm import LGBMRegressor
+except Exception:
+    LGBMRegressor = None
+
+try:
+    import shap
+except Exception:
+    shap = None
 
 MODEL_PATH = Path("models/yield_bundle.joblib")
 
@@ -63,8 +71,11 @@ def train_models(data_dir: str = "data", model_path: Path = MODEL_PATH) -> dict:
     rf_mae = float(mean_absolute_error(y_test, rf_pred))
     rf_rmse = float(root_mean_squared_error(y_test, rf_pred))
 
-    # 3. LightGBM
-    lgbm = LGBMRegressor(n_estimators=150, learning_rate=0.06, num_leaves=24, random_state=42, verbose=-1)
+    # 3. LightGBM (with HistGradientBoostingRegressor fallback if libgomp.so.1 is missing)
+    if LGBMRegressor is not None:
+        lgbm = LGBMRegressor(n_estimators=150, learning_rate=0.06, num_leaves=24, random_state=42, verbose=-1)
+    else:
+        lgbm = HistGradientBoostingRegressor(max_iter=150, learning_rate=0.06, max_leaf_nodes=24, random_state=42)
     lgbm.fit(X_train, y_train)
     lgbm_pred = lgbm.predict(X_test)
     lgbm_mae = float(mean_absolute_error(y_test, lgbm_pred))
@@ -95,7 +106,12 @@ def train_models(data_dir: str = "data", model_path: Path = MODEL_PATH) -> dict:
     ens_mae = float(mean_absolute_error(y_test, ens_pred))
     ens_rmse = float(root_mean_squared_error(y_test, ens_pred))
 
-    explainer = shap.TreeExplainer(lgbm)
+    explainer = None
+    if shap is not None and LGBMRegressor is not None:
+        try:
+            explainer = shap.TreeExplainer(lgbm)
+        except Exception:
+            explainer = None
 
     # Market summary per crop
     market_stats = {}

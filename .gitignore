@@ -9,6 +9,5 @@ models/*.joblib
 models/*.pt
 node_modules/
 web/node_modules/
-web/dist/
 .pytest_cache/
 *.log
