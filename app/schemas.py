@@ -1,0 +1,143 @@
+"""Pydantic schemas for requests and responses."""
+from datetime import datetime, date
+from pydantic import BaseModel, Field
+
+
+class RegisterRequest(BaseModel):
+    name: str = Field(min_length=2, max_length=120)
+    phone: str = Field(min_length=6, max_length=20)
+    password: str = Field(min_length=6, max_length=100)
+    language: str = Field(default="en", pattern="^(en|te|hi|kn)$")
+    consent_accepted: bool = True
+
+
+class LoginRequest(BaseModel):
+    phone: str = Field(min_length=6, max_length=20)
+    password: str = Field(min_length=1, max_length=100)
+
+
+class UserOut(BaseModel):
+    id: int
+    name: str
+    phone: str
+    role: str
+    language: str
+    consent_accepted: bool = True
+
+    model_config = {"from_attributes": True}
+
+
+class TokenResponse(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+    user: UserOut
+
+
+class FarmCreate(BaseModel):
+    name: str = Field(default="My Farm", min_length=1, max_length=120)
+    district: str = Field(min_length=2, max_length=80)
+    latitude: float | None = Field(default=None, ge=11.0, le=19.0)
+    longitude: float | None = Field(default=None, ge=74.0, le=79.0)
+    acres: float = Field(gt=0, le=1000)
+    soil_ph: float = Field(ge=4.0, le=9.5)
+    water_source: str = Field(default="rainfed", pattern="^(rainfed|borewell|canal|drip)$")
+    season: str = Field(default="kharif", pattern="^(kharif|rabi|summer)$")
+
+
+class FarmOut(BaseModel):
+    id: int
+    farmer_id: int
+    name: str
+    state: str
+    district: str
+    latitude: float | None
+    longitude: float | None
+    acres: float
+    soil_ph: float
+    water_source: str
+    season: str
+
+    model_config = {"from_attributes": True}
+
+
+class RecommendRequest(BaseModel):
+    farm_id: int | None = None
+    district: str = Field(default="Guntur", min_length=2, max_length=80)
+    acres: float = Field(default=2.0, gt=0, le=1000)
+    soil_ph: float = Field(default=6.5, ge=4.0, le=9.5)
+    rain_mm: float = Field(default=850.0, ge=200, le=2000)
+    water_source: str = Field(default="rainfed", pattern="^(rainfed|borewell|canal|drip)$")
+    season: str = Field(default="kharif", pattern="^(kharif|rabi|summer)$")
+
+
+class WhatIfRequest(RecommendRequest):
+    rain_delta_pct: float = Field(default=0.0, ge=-50.0, le=50.0)
+    price_delta_pct: float = Field(default=0.0, ge=-50.0, le=50.0)
+    cost_delta_pct: float = Field(default=0.0, ge=-50.0, le=50.0)
+
+
+class CropResult(BaseModel):
+    crop: str
+    yield_q_per_acre: float
+    price_median: float
+    price_low: float
+    price_high: float
+    cost_per_acre: float
+    expected_profit: float
+    worst_profit: float
+    best_profit: float
+    risk_level: str
+    loss_probability_pct: float
+    reasons: list[str]
+    model_predictions: dict[str, float] = {}
+    fertilizer_plan: list[str] = []
+    care_steps: list[str] = []
+    data_source: str
+    data_date: str
+    is_practice: bool
+
+
+class ExcludedCrop(BaseModel):
+    crop: str
+    reason: str
+
+
+class RecommendResponse(BaseModel):
+    prediction_id: int | None = None
+    district: str
+    season: str
+    acres: float
+    is_practice: bool
+    model_version: str
+    model_metrics: dict = {}
+    data_date: str
+    ranked_crops: list[CropResult]
+    excluded_crops: list[ExcludedCrop]
+
+
+class FeedbackCreate(BaseModel):
+    prediction_id: int
+    rating: int = Field(ge=1, le=5)
+    actual_yield_q: float | None = Field(default=None, ge=0)
+    comment: str | None = Field(default=None, max_length=1000)
+
+
+class AskRequest(BaseModel):
+    question: str = Field(min_length=3, max_length=1000)
+    language: str = Field(default="en", pattern="^(en|te|hi|kn)$")
+    crop: str | None = None
+
+
+class NoteCreate(BaseModel):
+    crop: str = Field(min_length=2, max_length=40)
+    topic: str = Field(min_length=2, max_length=120)
+    language: str = Field(default="en", pattern="^(en|te|hi|kn)$")
+    content: str = Field(min_length=5)
+    source_name: str = Field(min_length=2, max_length=180)
+    source_page: str | None = None
+    approved: bool = False
+
+
+class ExpertReplyRequest(BaseModel):
+    diagnosis: str | None = None
+    reply: str = Field(min_length=2, max_length=2000)

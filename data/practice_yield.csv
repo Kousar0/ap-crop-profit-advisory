@@ -1,0 +1,2601 @@
+year,district,season,crop,rain_mm,yield_q_per_acre,source,is_practice
+2016,Anantapuramu,kharif,paddy,578.9,13.14,Synthetic AP Practice Data,True
+2016,Anantapuramu,kharif,cotton,578.9,8.51,Synthetic AP Practice Data,True
+2016,Anantapuramu,kharif,maize,578.9,19.8,Synthetic AP Practice Data,True
+2016,Anantapuramu,kharif,groundnut,578.9,7.33,Synthetic AP Practice Data,True
+2016,Anantapuramu,kharif,chilli,578.9,10.5,Synthetic AP Practice Data,True
+2016,Anantapuramu,rabi,paddy,408.1,10.56,Synthetic AP Practice Data,True
+2016,Anantapuramu,rabi,cotton,408.1,6.67,Synthetic AP Practice Data,True
+2016,Anantapuramu,rabi,maize,408.1,14.26,Synthetic AP Practice Data,True
+2016,Anantapuramu,rabi,groundnut,408.1,7.62,Synthetic AP Practice Data,True
+2016,Anantapuramu,rabi,chilli,408.1,9.99,Synthetic AP Practice Data,True
+2016,Annamayya,kharif,paddy,686.3,17.7,Synthetic AP Practice Data,True
+2016,Annamayya,kharif,cotton,686.3,9.27,Synthetic AP Practice Data,True
+2016,Annamayya,kharif,maize,686.3,19.48,Synthetic AP Practice Data,True
+2016,Annamayya,kharif,groundnut,686.3,8.51,Synthetic AP Practice Data,True
+2016,Annamayya,kharif,chilli,686.3,12.0,Synthetic AP Practice Data,True
+2016,Annamayya,rabi,paddy,573.1,14.0,Synthetic AP Practice Data,True
+2016,Annamayya,rabi,cotton,573.1,7.93,Synthetic AP Practice Data,True
+2016,Annamayya,rabi,maize,573.1,17.58,Synthetic AP Practice Data,True
+2016,Annamayya,rabi,groundnut,573.1,9.16,Synthetic AP Practice Data,True
+2016,Annamayya,rabi,chilli,573.1,11.36,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,kharif,paddy,1239.3,19.56,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,kharif,cotton,1239.3,5.66,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,kharif,maize,1239.3,14.58,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,kharif,groundnut,1239.3,4.18,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,kharif,chilli,1239.3,8.66,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,rabi,paddy,1125.1,21.8,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,rabi,cotton,1125.1,6.17,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,rabi,maize,1125.1,15.56,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,rabi,groundnut,1125.1,5.15,Synthetic AP Practice Data,True
+2016,Alluri Sitharama Raju,rabi,chilli,1125.1,10.57,Synthetic AP Practice Data,True
+2016,Anakapalli,kharif,paddy,1069.2,22.21,Synthetic AP Practice Data,True
+2016,Anakapalli,kharif,cotton,1069.2,6.47,Synthetic AP Practice Data,True
+2016,Anakapalli,kharif,maize,1069.2,18.42,Synthetic AP Practice Data,True
+2016,Anakapalli,kharif,groundnut,1069.2,5.64,Synthetic AP Practice Data,True
+2016,Anakapalli,kharif,chilli,1069.2,10.88,Synthetic AP Practice Data,True
+2016,Anakapalli,rabi,paddy,714.4,17.27,Synthetic AP Practice Data,True
+2016,Anakapalli,rabi,cotton,714.4,9.28,Synthetic AP Practice Data,True
+2016,Anakapalli,rabi,maize,714.4,21.61,Synthetic AP Practice Data,True
+2016,Anakapalli,rabi,groundnut,714.4,8.57,Synthetic AP Practice Data,True
+2016,Anakapalli,rabi,chilli,714.4,13.41,Synthetic AP Practice Data,True
+2016,Bapatla,kharif,paddy,974.5,22.53,Synthetic AP Practice Data,True
+2016,Bapatla,kharif,cotton,974.5,7.8,Synthetic AP Practice Data,True
+2016,Bapatla,kharif,maize,974.5,20.37,Synthetic AP Practice Data,True
+2016,Bapatla,kharif,groundnut,974.5,5.47,Synthetic AP Practice Data,True
+2016,Bapatla,kharif,chilli,974.5,11.37,Synthetic AP Practice Data,True
+2016,Bapatla,rabi,paddy,610.5,14.16,Synthetic AP Practice Data,True
+2016,Bapatla,rabi,cotton,610.5,8.19,Synthetic AP Practice Data,True
+2016,Bapatla,rabi,maize,610.5,21.22,Synthetic AP Practice Data,True
+2016,Bapatla,rabi,groundnut,610.5,8.2,Synthetic AP Practice Data,True
+2016,Bapatla,rabi,chilli,610.5,12.75,Synthetic AP Practice Data,True
+2016,Chittoor,kharif,paddy,670.1,15.7,Synthetic AP Practice Data,True
+2016,Chittoor,kharif,cotton,670.1,8.94,Synthetic AP Practice Data,True
+2016,Chittoor,kharif,maize,670.1,21.24,Synthetic AP Practice Data,True
+2016,Chittoor,kharif,groundnut,670.1,8.84,Synthetic AP Practice Data,True
+2016,Chittoor,kharif,chilli,670.1,13.37,Synthetic AP Practice Data,True
+2016,Chittoor,rabi,paddy,564.5,13.42,Synthetic AP Practice Data,True
+2016,Chittoor,rabi,cotton,564.5,8.45,Synthetic AP Practice Data,True
+2016,Chittoor,rabi,maize,564.5,18.04,Synthetic AP Practice Data,True
+2016,Chittoor,rabi,groundnut,564.5,7.63,Synthetic AP Practice Data,True
+2016,Chittoor,rabi,chilli,564.5,10.47,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1052.7,24.78,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1052.7,7.07,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,kharif,maize,1052.7,18.81,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1052.7,5.33,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1052.7,10.8,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,rabi,paddy,880.2,20.01,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,rabi,cotton,880.2,8.69,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,rabi,maize,880.2,20.4,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,880.2,6.64,Synthetic AP Practice Data,True
+2016,Dr. B.R. Ambedkar Konaseema,rabi,chilli,880.2,12.44,Synthetic AP Practice Data,True
+2016,East Godavari,kharif,paddy,1006.4,23.88,Synthetic AP Practice Data,True
+2016,East Godavari,kharif,cotton,1006.4,7.14,Synthetic AP Practice Data,True
+2016,East Godavari,kharif,maize,1006.4,18.89,Synthetic AP Practice Data,True
+2016,East Godavari,kharif,groundnut,1006.4,6.04,Synthetic AP Practice Data,True
+2016,East Godavari,kharif,chilli,1006.4,11.6,Synthetic AP Practice Data,True
+2016,East Godavari,rabi,paddy,869.6,20.1,Synthetic AP Practice Data,True
+2016,East Godavari,rabi,cotton,869.6,8.26,Synthetic AP Practice Data,True
+2016,East Godavari,rabi,maize,869.6,21.49,Synthetic AP Practice Data,True
+2016,East Godavari,rabi,groundnut,869.6,6.08,Synthetic AP Practice Data,True
+2016,East Godavari,rabi,chilli,869.6,11.6,Synthetic AP Practice Data,True
+2016,Eluru,kharif,paddy,894.3,19.3,Synthetic AP Practice Data,True
+2016,Eluru,kharif,cotton,894.3,8.54,Synthetic AP Practice Data,True
+2016,Eluru,kharif,maize,894.3,19.77,Synthetic AP Practice Data,True
+2016,Eluru,kharif,groundnut,894.3,6.52,Synthetic AP Practice Data,True
+2016,Eluru,kharif,chilli,894.3,13.75,Synthetic AP Practice Data,True
+2016,Eluru,rabi,paddy,700.6,17.57,Synthetic AP Practice Data,True
+2016,Eluru,rabi,cotton,700.6,8.5,Synthetic AP Practice Data,True
+2016,Eluru,rabi,maize,700.6,20.71,Synthetic AP Practice Data,True
+2016,Eluru,rabi,groundnut,700.6,7.64,Synthetic AP Practice Data,True
+2016,Eluru,rabi,chilli,700.6,12.72,Synthetic AP Practice Data,True
+2016,Guntur,kharif,paddy,939.8,19.08,Synthetic AP Practice Data,True
+2016,Guntur,kharif,cotton,939.8,8.17,Synthetic AP Practice Data,True
+2016,Guntur,kharif,maize,939.8,20.54,Synthetic AP Practice Data,True
+2016,Guntur,kharif,groundnut,939.8,6.09,Synthetic AP Practice Data,True
+2016,Guntur,kharif,chilli,939.8,10.83,Synthetic AP Practice Data,True
+2016,Guntur,rabi,paddy,626.1,14.59,Synthetic AP Practice Data,True
+2016,Guntur,rabi,cotton,626.1,8.61,Synthetic AP Practice Data,True
+2016,Guntur,rabi,maize,626.1,19.55,Synthetic AP Practice Data,True
+2016,Guntur,rabi,groundnut,626.1,9.74,Synthetic AP Practice Data,True
+2016,Guntur,rabi,chilli,626.1,11.92,Synthetic AP Practice Data,True
+2016,Kakinada,kharif,paddy,1012.8,23.51,Synthetic AP Practice Data,True
+2016,Kakinada,kharif,cotton,1012.8,7.44,Synthetic AP Practice Data,True
+2016,Kakinada,kharif,maize,1012.8,20.53,Synthetic AP Practice Data,True
+2016,Kakinada,kharif,groundnut,1012.8,6.13,Synthetic AP Practice Data,True
+2016,Kakinada,kharif,chilli,1012.8,11.45,Synthetic AP Practice Data,True
+2016,Kakinada,rabi,paddy,938.2,19.86,Synthetic AP Practice Data,True
+2016,Kakinada,rabi,cotton,938.2,7.59,Synthetic AP Practice Data,True
+2016,Kakinada,rabi,maize,938.2,18.92,Synthetic AP Practice Data,True
+2016,Kakinada,rabi,groundnut,938.2,6.19,Synthetic AP Practice Data,True
+2016,Kakinada,rabi,chilli,938.2,10.91,Synthetic AP Practice Data,True
+2016,Krishna,kharif,paddy,1050.3,23.62,Synthetic AP Practice Data,True
+2016,Krishna,kharif,cotton,1050.3,6.3,Synthetic AP Practice Data,True
+2016,Krishna,kharif,maize,1050.3,16.71,Synthetic AP Practice Data,True
+2016,Krishna,kharif,groundnut,1050.3,5.63,Synthetic AP Practice Data,True
+2016,Krishna,kharif,chilli,1050.3,11.34,Synthetic AP Practice Data,True
+2016,Krishna,rabi,paddy,902.5,25.19,Synthetic AP Practice Data,True
+2016,Krishna,rabi,cotton,902.5,8.48,Synthetic AP Practice Data,True
+2016,Krishna,rabi,maize,902.5,19.5,Synthetic AP Practice Data,True
+2016,Krishna,rabi,groundnut,902.5,5.65,Synthetic AP Practice Data,True
+2016,Krishna,rabi,chilli,902.5,12.74,Synthetic AP Practice Data,True
+2016,Kurnool,kharif,paddy,562.8,13.43,Synthetic AP Practice Data,True
+2016,Kurnool,kharif,cotton,562.8,7.61,Synthetic AP Practice Data,True
+2016,Kurnool,kharif,maize,562.8,18.08,Synthetic AP Practice Data,True
+2016,Kurnool,kharif,groundnut,562.8,8.99,Synthetic AP Practice Data,True
+2016,Kurnool,kharif,chilli,562.8,11.48,Synthetic AP Practice Data,True
+2016,Kurnool,rabi,paddy,445.7,10.56,Synthetic AP Practice Data,True
+2016,Kurnool,rabi,cotton,445.7,6.17,Synthetic AP Practice Data,True
+2016,Kurnool,rabi,maize,445.7,15.37,Synthetic AP Practice Data,True
+2016,Kurnool,rabi,groundnut,445.7,7.44,Synthetic AP Practice Data,True
+2016,Kurnool,rabi,chilli,445.7,11.16,Synthetic AP Practice Data,True
+2016,Nandyal,kharif,paddy,682.4,17.45,Synthetic AP Practice Data,True
+2016,Nandyal,kharif,cotton,682.4,8.63,Synthetic AP Practice Data,True
+2016,Nandyal,kharif,maize,682.4,18.93,Synthetic AP Practice Data,True
+2016,Nandyal,kharif,groundnut,682.4,7.76,Synthetic AP Practice Data,True
+2016,Nandyal,kharif,chilli,682.4,12.16,Synthetic AP Practice Data,True
+2016,Nandyal,rabi,paddy,684.6,15.43,Synthetic AP Practice Data,True
+2016,Nandyal,rabi,cotton,684.6,9.49,Synthetic AP Practice Data,True
+2016,Nandyal,rabi,maize,684.6,19.38,Synthetic AP Practice Data,True
+2016,Nandyal,rabi,groundnut,684.6,8.85,Synthetic AP Practice Data,True
+2016,Nandyal,rabi,chilli,684.6,13.18,Synthetic AP Practice Data,True
+2016,NTR,kharif,paddy,935.1,21.54,Synthetic AP Practice Data,True
+2016,NTR,kharif,cotton,935.1,7.61,Synthetic AP Practice Data,True
+2016,NTR,kharif,maize,935.1,20.93,Synthetic AP Practice Data,True
+2016,NTR,kharif,groundnut,935.1,6.19,Synthetic AP Practice Data,True
+2016,NTR,kharif,chilli,935.1,11.07,Synthetic AP Practice Data,True
+2016,NTR,rabi,paddy,562.6,14.0,Synthetic AP Practice Data,True
+2016,NTR,rabi,cotton,562.6,8.83,Synthetic AP Practice Data,True
+2016,NTR,rabi,maize,562.6,18.46,Synthetic AP Practice Data,True
+2016,NTR,rabi,groundnut,562.6,8.29,Synthetic AP Practice Data,True
+2016,NTR,rabi,chilli,562.6,11.58,Synthetic AP Practice Data,True
+2016,Palnadu,kharif,paddy,884.1,20.85,Synthetic AP Practice Data,True
+2016,Palnadu,kharif,cotton,884.1,8.15,Synthetic AP Practice Data,True
+2016,Palnadu,kharif,maize,884.1,22.97,Synthetic AP Practice Data,True
+2016,Palnadu,kharif,groundnut,884.1,6.98,Synthetic AP Practice Data,True
+2016,Palnadu,kharif,chilli,884.1,14.1,Synthetic AP Practice Data,True
+2016,Palnadu,rabi,paddy,564.6,12.68,Synthetic AP Practice Data,True
+2016,Palnadu,rabi,cotton,564.6,7.21,Synthetic AP Practice Data,True
+2016,Palnadu,rabi,maize,564.6,20.41,Synthetic AP Practice Data,True
+2016,Palnadu,rabi,groundnut,564.6,9.39,Synthetic AP Practice Data,True
+2016,Palnadu,rabi,chilli,564.6,11.23,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,kharif,paddy,1153.6,24.07,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,kharif,cotton,1153.6,5.69,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,kharif,maize,1153.6,14.93,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,kharif,groundnut,1153.6,4.93,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,kharif,chilli,1153.6,9.19,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,rabi,paddy,856.3,19.73,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,rabi,cotton,856.3,8.83,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,rabi,maize,856.3,24.03,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,rabi,groundnut,856.3,7.04,Synthetic AP Practice Data,True
+2016,Parvathipuram Manyam,rabi,chilli,856.3,13.66,Synthetic AP Practice Data,True
+2016,Prakasam,kharif,paddy,595.2,14.46,Synthetic AP Practice Data,True
+2016,Prakasam,kharif,cotton,595.2,7.74,Synthetic AP Practice Data,True
+2016,Prakasam,kharif,maize,595.2,17.29,Synthetic AP Practice Data,True
+2016,Prakasam,kharif,groundnut,595.2,8.08,Synthetic AP Practice Data,True
+2016,Prakasam,kharif,chilli,595.2,11.48,Synthetic AP Practice Data,True
+2016,Prakasam,rabi,paddy,655.8,14.31,Synthetic AP Practice Data,True
+2016,Prakasam,rabi,cotton,655.8,8.74,Synthetic AP Practice Data,True
+2016,Prakasam,rabi,maize,655.8,19.43,Synthetic AP Practice Data,True
+2016,Prakasam,rabi,groundnut,655.8,8.33,Synthetic AP Practice Data,True
+2016,Prakasam,rabi,chilli,655.8,13.36,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,kharif,paddy,1031.1,25.82,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,kharif,cotton,1031.1,7.1,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,kharif,maize,1031.1,17.48,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,kharif,groundnut,1031.1,5.57,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,kharif,chilli,1031.1,11.13,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,rabi,paddy,722.4,15.86,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,rabi,cotton,722.4,9.33,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,rabi,maize,722.4,21.79,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,rabi,groundnut,722.4,9.43,Synthetic AP Practice Data,True
+2016,Sri Potti Sriramulu Nellore,rabi,chilli,722.4,15.05,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,kharif,paddy,488.9,12.04,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,kharif,cotton,488.9,6.59,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,kharif,maize,488.9,16.09,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,kharif,groundnut,488.9,7.97,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,kharif,chilli,488.9,11.34,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,rabi,paddy,341.1,10.31,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,rabi,cotton,341.1,5.2,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,rabi,maize,341.1,13.67,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,rabi,groundnut,341.1,6.17,Synthetic AP Practice Data,True
+2016,Sri Sathya Sai,rabi,chilli,341.1,8.34,Synthetic AP Practice Data,True
+2016,Srikakulam,kharif,paddy,1076.7,23.29,Synthetic AP Practice Data,True
+2016,Srikakulam,kharif,cotton,1076.7,5.96,Synthetic AP Practice Data,True
+2016,Srikakulam,kharif,maize,1076.7,15.67,Synthetic AP Practice Data,True
+2016,Srikakulam,kharif,groundnut,1076.7,6.1,Synthetic AP Practice Data,True
+2016,Srikakulam,kharif,chilli,1076.7,9.45,Synthetic AP Practice Data,True
+2016,Srikakulam,rabi,paddy,731.0,19.57,Synthetic AP Practice Data,True
+2016,Srikakulam,rabi,cotton,731.0,11.24,Synthetic AP Practice Data,True
+2016,Srikakulam,rabi,maize,731.0,19.85,Synthetic AP Practice Data,True
+2016,Srikakulam,rabi,groundnut,731.0,7.75,Synthetic AP Practice Data,True
+2016,Srikakulam,rabi,chilli,731.0,13.72,Synthetic AP Practice Data,True
+2016,Tirupati,kharif,paddy,1084.2,21.68,Synthetic AP Practice Data,True
+2016,Tirupati,kharif,cotton,1084.2,6.62,Synthetic AP Practice Data,True
+2016,Tirupati,kharif,maize,1084.2,18.26,Synthetic AP Practice Data,True
+2016,Tirupati,kharif,groundnut,1084.2,5.41,Synthetic AP Practice Data,True
+2016,Tirupati,kharif,chilli,1084.2,10.03,Synthetic AP Practice Data,True
+2016,Tirupati,rabi,paddy,649.7,14.14,Synthetic AP Practice Data,True
+2016,Tirupati,rabi,cotton,649.7,8.53,Synthetic AP Practice Data,True
+2016,Tirupati,rabi,maize,649.7,19.62,Synthetic AP Practice Data,True
+2016,Tirupati,rabi,groundnut,649.7,8.71,Synthetic AP Practice Data,True
+2016,Tirupati,rabi,chilli,649.7,11.93,Synthetic AP Practice Data,True
+2016,Visakhapatnam,kharif,paddy,1144.8,23.58,Synthetic AP Practice Data,True
+2016,Visakhapatnam,kharif,cotton,1144.8,6.31,Synthetic AP Practice Data,True
+2016,Visakhapatnam,kharif,maize,1144.8,16.5,Synthetic AP Practice Data,True
+2016,Visakhapatnam,kharif,groundnut,1144.8,4.8,Synthetic AP Practice Data,True
+2016,Visakhapatnam,kharif,chilli,1144.8,9.56,Synthetic AP Practice Data,True
+2016,Visakhapatnam,rabi,paddy,723.5,17.57,Synthetic AP Practice Data,True
+2016,Visakhapatnam,rabi,cotton,723.5,9.22,Synthetic AP Practice Data,True
+2016,Visakhapatnam,rabi,maize,723.5,24.61,Synthetic AP Practice Data,True
+2016,Visakhapatnam,rabi,groundnut,723.5,8.89,Synthetic AP Practice Data,True
+2016,Visakhapatnam,rabi,chilli,723.5,13.67,Synthetic AP Practice Data,True
+2016,Vizianagaram,kharif,paddy,1057.5,21.99,Synthetic AP Practice Data,True
+2016,Vizianagaram,kharif,cotton,1057.5,7.54,Synthetic AP Practice Data,True
+2016,Vizianagaram,kharif,maize,1057.5,18.18,Synthetic AP Practice Data,True
+2016,Vizianagaram,kharif,groundnut,1057.5,5.64,Synthetic AP Practice Data,True
+2016,Vizianagaram,kharif,chilli,1057.5,9.32,Synthetic AP Practice Data,True
+2016,Vizianagaram,rabi,paddy,901.7,21.57,Synthetic AP Practice Data,True
+2016,Vizianagaram,rabi,cotton,901.7,7.61,Synthetic AP Practice Data,True
+2016,Vizianagaram,rabi,maize,901.7,20.27,Synthetic AP Practice Data,True
+2016,Vizianagaram,rabi,groundnut,901.7,6.77,Synthetic AP Practice Data,True
+2016,Vizianagaram,rabi,chilli,901.7,12.56,Synthetic AP Practice Data,True
+2016,West Godavari,kharif,paddy,1052.2,23.78,Synthetic AP Practice Data,True
+2016,West Godavari,kharif,cotton,1052.2,6.88,Synthetic AP Practice Data,True
+2016,West Godavari,kharif,maize,1052.2,18.15,Synthetic AP Practice Data,True
+2016,West Godavari,kharif,groundnut,1052.2,6.06,Synthetic AP Practice Data,True
+2016,West Godavari,kharif,chilli,1052.2,8.77,Synthetic AP Practice Data,True
+2016,West Godavari,rabi,paddy,755.1,18.07,Synthetic AP Practice Data,True
+2016,West Godavari,rabi,cotton,755.1,9.65,Synthetic AP Practice Data,True
+2016,West Godavari,rabi,maize,755.1,21.53,Synthetic AP Practice Data,True
+2016,West Godavari,rabi,groundnut,755.1,6.81,Synthetic AP Practice Data,True
+2016,West Godavari,rabi,chilli,755.1,14.01,Synthetic AP Practice Data,True
+2016,YSR Kadapa,kharif,paddy,814.1,17.03,Synthetic AP Practice Data,True
+2016,YSR Kadapa,kharif,cotton,814.1,9.51,Synthetic AP Practice Data,True
+2016,YSR Kadapa,kharif,maize,814.1,22.2,Synthetic AP Practice Data,True
+2016,YSR Kadapa,kharif,groundnut,814.1,7.28,Synthetic AP Practice Data,True
+2016,YSR Kadapa,kharif,chilli,814.1,12.58,Synthetic AP Practice Data,True
+2016,YSR Kadapa,rabi,paddy,436.2,12.21,Synthetic AP Practice Data,True
+2016,YSR Kadapa,rabi,cotton,436.2,7.19,Synthetic AP Practice Data,True
+2016,YSR Kadapa,rabi,maize,436.2,17.63,Synthetic AP Practice Data,True
+2016,YSR Kadapa,rabi,groundnut,436.2,8.0,Synthetic AP Practice Data,True
+2016,YSR Kadapa,rabi,chilli,436.2,10.12,Synthetic AP Practice Data,True
+2017,Anantapuramu,kharif,paddy,715.7,17.81,Synthetic AP Practice Data,True
+2017,Anantapuramu,kharif,cotton,715.7,9.9,Synthetic AP Practice Data,True
+2017,Anantapuramu,kharif,maize,715.7,21.18,Synthetic AP Practice Data,True
+2017,Anantapuramu,kharif,groundnut,715.7,8.23,Synthetic AP Practice Data,True
+2017,Anantapuramu,kharif,chilli,715.7,12.76,Synthetic AP Practice Data,True
+2017,Anantapuramu,rabi,paddy,490.0,11.47,Synthetic AP Practice Data,True
+2017,Anantapuramu,rabi,cotton,490.0,7.87,Synthetic AP Practice Data,True
+2017,Anantapuramu,rabi,maize,490.0,16.82,Synthetic AP Practice Data,True
+2017,Anantapuramu,rabi,groundnut,490.0,8.57,Synthetic AP Practice Data,True
+2017,Anantapuramu,rabi,chilli,490.0,11.19,Synthetic AP Practice Data,True
+2017,Annamayya,kharif,paddy,853.0,21.22,Synthetic AP Practice Data,True
+2017,Annamayya,kharif,cotton,853.0,7.81,Synthetic AP Practice Data,True
+2017,Annamayya,kharif,maize,853.0,22.17,Synthetic AP Practice Data,True
+2017,Annamayya,kharif,groundnut,853.0,6.54,Synthetic AP Practice Data,True
+2017,Annamayya,kharif,chilli,853.0,12.83,Synthetic AP Practice Data,True
+2017,Annamayya,rabi,paddy,633.2,16.22,Synthetic AP Practice Data,True
+2017,Annamayya,rabi,cotton,633.2,8.24,Synthetic AP Practice Data,True
+2017,Annamayya,rabi,maize,633.2,18.54,Synthetic AP Practice Data,True
+2017,Annamayya,rabi,groundnut,633.2,8.85,Synthetic AP Practice Data,True
+2017,Annamayya,rabi,chilli,633.2,11.34,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,kharif,paddy,1216.2,21.29,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,kharif,cotton,1216.2,6.2,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,kharif,maize,1216.2,15.53,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,kharif,groundnut,1216.2,3.61,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,kharif,chilli,1216.2,9.01,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,rabi,paddy,928.4,22.42,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,rabi,cotton,928.4,9.07,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,rabi,maize,928.4,17.74,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,rabi,groundnut,928.4,6.27,Synthetic AP Practice Data,True
+2017,Alluri Sitharama Raju,rabi,chilli,928.4,12.89,Synthetic AP Practice Data,True
+2017,Anakapalli,kharif,paddy,929.7,24.07,Synthetic AP Practice Data,True
+2017,Anakapalli,kharif,cotton,929.7,8.35,Synthetic AP Practice Data,True
+2017,Anakapalli,kharif,maize,929.7,21.94,Synthetic AP Practice Data,True
+2017,Anakapalli,kharif,groundnut,929.7,6.27,Synthetic AP Practice Data,True
+2017,Anakapalli,kharif,chilli,929.7,13.06,Synthetic AP Practice Data,True
+2017,Anakapalli,rabi,paddy,879.1,21.08,Synthetic AP Practice Data,True
+2017,Anakapalli,rabi,cotton,879.1,8.7,Synthetic AP Practice Data,True
+2017,Anakapalli,rabi,maize,879.1,22.15,Synthetic AP Practice Data,True
+2017,Anakapalli,rabi,groundnut,879.1,6.5,Synthetic AP Practice Data,True
+2017,Anakapalli,rabi,chilli,879.1,12.85,Synthetic AP Practice Data,True
+2017,Bapatla,kharif,paddy,895.5,21.65,Synthetic AP Practice Data,True
+2017,Bapatla,kharif,cotton,895.5,9.01,Synthetic AP Practice Data,True
+2017,Bapatla,kharif,maize,895.5,19.82,Synthetic AP Practice Data,True
+2017,Bapatla,kharif,groundnut,895.5,6.73,Synthetic AP Practice Data,True
+2017,Bapatla,kharif,chilli,895.5,14.11,Synthetic AP Practice Data,True
+2017,Bapatla,rabi,paddy,584.6,13.67,Synthetic AP Practice Data,True
+2017,Bapatla,rabi,cotton,584.6,8.37,Synthetic AP Practice Data,True
+2017,Bapatla,rabi,maize,584.6,20.09,Synthetic AP Practice Data,True
+2017,Bapatla,rabi,groundnut,584.6,8.66,Synthetic AP Practice Data,True
+2017,Bapatla,rabi,chilli,584.6,12.89,Synthetic AP Practice Data,True
+2017,Chittoor,kharif,paddy,911.4,22.69,Synthetic AP Practice Data,True
+2017,Chittoor,kharif,cotton,911.4,8.61,Synthetic AP Practice Data,True
+2017,Chittoor,kharif,maize,911.4,24.52,Synthetic AP Practice Data,True
+2017,Chittoor,kharif,groundnut,911.4,6.57,Synthetic AP Practice Data,True
+2017,Chittoor,kharif,chilli,911.4,10.82,Synthetic AP Practice Data,True
+2017,Chittoor,rabi,paddy,750.0,17.43,Synthetic AP Practice Data,True
+2017,Chittoor,rabi,cotton,750.0,9.72,Synthetic AP Practice Data,True
+2017,Chittoor,rabi,maize,750.0,24.38,Synthetic AP Practice Data,True
+2017,Chittoor,rabi,groundnut,750.0,7.03,Synthetic AP Practice Data,True
+2017,Chittoor,rabi,chilli,750.0,12.63,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,kharif,paddy,987.9,21.76,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,kharif,cotton,987.9,7.88,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,kharif,maize,987.9,20.25,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,987.9,6.19,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,kharif,chilli,987.9,10.49,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,rabi,paddy,601.3,14.91,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,rabi,cotton,601.3,8.12,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,rabi,maize,601.3,19.93,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,601.3,9.22,Synthetic AP Practice Data,True
+2017,Dr. B.R. Ambedkar Konaseema,rabi,chilli,601.3,12.12,Synthetic AP Practice Data,True
+2017,East Godavari,kharif,paddy,1192.2,21.69,Synthetic AP Practice Data,True
+2017,East Godavari,kharif,cotton,1192.2,6.15,Synthetic AP Practice Data,True
+2017,East Godavari,kharif,maize,1192.2,14.62,Synthetic AP Practice Data,True
+2017,East Godavari,kharif,groundnut,1192.2,4.43,Synthetic AP Practice Data,True
+2017,East Godavari,kharif,chilli,1192.2,9.24,Synthetic AP Practice Data,True
+2017,East Godavari,rabi,paddy,884.4,20.28,Synthetic AP Practice Data,True
+2017,East Godavari,rabi,cotton,884.4,8.83,Synthetic AP Practice Data,True
+2017,East Godavari,rabi,maize,884.4,21.23,Synthetic AP Practice Data,True
+2017,East Godavari,rabi,groundnut,884.4,6.82,Synthetic AP Practice Data,True
+2017,East Godavari,rabi,chilli,884.4,13.67,Synthetic AP Practice Data,True
+2017,Eluru,kharif,paddy,830.7,17.92,Synthetic AP Practice Data,True
+2017,Eluru,kharif,cotton,830.7,8.04,Synthetic AP Practice Data,True
+2017,Eluru,kharif,maize,830.7,19.01,Synthetic AP Practice Data,True
+2017,Eluru,kharif,groundnut,830.7,6.95,Synthetic AP Practice Data,True
+2017,Eluru,kharif,chilli,830.7,14.3,Synthetic AP Practice Data,True
+2017,Eluru,rabi,paddy,707.3,17.34,Synthetic AP Practice Data,True
+2017,Eluru,rabi,cotton,707.3,9.99,Synthetic AP Practice Data,True
+2017,Eluru,rabi,maize,707.3,23.46,Synthetic AP Practice Data,True
+2017,Eluru,rabi,groundnut,707.3,8.21,Synthetic AP Practice Data,True
+2017,Eluru,rabi,chilli,707.3,14.57,Synthetic AP Practice Data,True
+2017,Guntur,kharif,paddy,868.8,19.32,Synthetic AP Practice Data,True
+2017,Guntur,kharif,cotton,868.8,8.29,Synthetic AP Practice Data,True
+2017,Guntur,kharif,maize,868.8,19.67,Synthetic AP Practice Data,True
+2017,Guntur,kharif,groundnut,868.8,6.56,Synthetic AP Practice Data,True
+2017,Guntur,kharif,chilli,868.8,12.78,Synthetic AP Practice Data,True
+2017,Guntur,rabi,paddy,695.5,18.88,Synthetic AP Practice Data,True
+2017,Guntur,rabi,cotton,695.5,8.3,Synthetic AP Practice Data,True
+2017,Guntur,rabi,maize,695.5,21.81,Synthetic AP Practice Data,True
+2017,Guntur,rabi,groundnut,695.5,7.74,Synthetic AP Practice Data,True
+2017,Guntur,rabi,chilli,695.5,13.6,Synthetic AP Practice Data,True
+2017,Kakinada,kharif,paddy,1097.5,20.36,Synthetic AP Practice Data,True
+2017,Kakinada,kharif,cotton,1097.5,7.17,Synthetic AP Practice Data,True
+2017,Kakinada,kharif,maize,1097.5,16.57,Synthetic AP Practice Data,True
+2017,Kakinada,kharif,groundnut,1097.5,5.03,Synthetic AP Practice Data,True
+2017,Kakinada,kharif,chilli,1097.5,9.52,Synthetic AP Practice Data,True
+2017,Kakinada,rabi,paddy,737.0,18.26,Synthetic AP Practice Data,True
+2017,Kakinada,rabi,cotton,737.0,9.41,Synthetic AP Practice Data,True
+2017,Kakinada,rabi,maize,737.0,22.57,Synthetic AP Practice Data,True
+2017,Kakinada,rabi,groundnut,737.0,8.23,Synthetic AP Practice Data,True
+2017,Kakinada,rabi,chilli,737.0,14.94,Synthetic AP Practice Data,True
+2017,Krishna,kharif,paddy,957.4,20.08,Synthetic AP Practice Data,True
+2017,Krishna,kharif,cotton,957.4,8.49,Synthetic AP Practice Data,True
+2017,Krishna,kharif,maize,957.4,19.68,Synthetic AP Practice Data,True
+2017,Krishna,kharif,groundnut,957.4,6.8,Synthetic AP Practice Data,True
+2017,Krishna,kharif,chilli,957.4,12.34,Synthetic AP Practice Data,True
+2017,Krishna,rabi,paddy,700.3,17.37,Synthetic AP Practice Data,True
+2017,Krishna,rabi,cotton,700.3,10.49,Synthetic AP Practice Data,True
+2017,Krishna,rabi,maize,700.3,24.42,Synthetic AP Practice Data,True
+2017,Krishna,rabi,groundnut,700.3,8.35,Synthetic AP Practice Data,True
+2017,Krishna,rabi,chilli,700.3,13.37,Synthetic AP Practice Data,True
+2017,Kurnool,kharif,paddy,742.2,16.78,Synthetic AP Practice Data,True
+2017,Kurnool,kharif,cotton,742.2,9.8,Synthetic AP Practice Data,True
+2017,Kurnool,kharif,maize,742.2,22.13,Synthetic AP Practice Data,True
+2017,Kurnool,kharif,groundnut,742.2,8.16,Synthetic AP Practice Data,True
+2017,Kurnool,kharif,chilli,742.2,12.94,Synthetic AP Practice Data,True
+2017,Kurnool,rabi,paddy,320.0,9.37,Synthetic AP Practice Data,True
+2017,Kurnool,rabi,cotton,320.0,5.56,Synthetic AP Practice Data,True
+2017,Kurnool,rabi,maize,320.0,13.16,Synthetic AP Practice Data,True
+2017,Kurnool,rabi,groundnut,320.0,6.47,Synthetic AP Practice Data,True
+2017,Kurnool,rabi,chilli,320.0,9.68,Synthetic AP Practice Data,True
+2017,Nandyal,kharif,paddy,775.1,17.29,Synthetic AP Practice Data,True
+2017,Nandyal,kharif,cotton,775.1,9.66,Synthetic AP Practice Data,True
+2017,Nandyal,kharif,maize,775.1,22.19,Synthetic AP Practice Data,True
+2017,Nandyal,kharif,groundnut,775.1,7.57,Synthetic AP Practice Data,True
+2017,Nandyal,kharif,chilli,775.1,14.33,Synthetic AP Practice Data,True
+2017,Nandyal,rabi,paddy,541.2,13.26,Synthetic AP Practice Data,True
+2017,Nandyal,rabi,cotton,541.2,8.48,Synthetic AP Practice Data,True
+2017,Nandyal,rabi,maize,541.2,16.65,Synthetic AP Practice Data,True
+2017,Nandyal,rabi,groundnut,541.2,8.32,Synthetic AP Practice Data,True
+2017,Nandyal,rabi,chilli,541.2,13.31,Synthetic AP Practice Data,True
+2017,NTR,kharif,paddy,971.2,24.97,Synthetic AP Practice Data,True
+2017,NTR,kharif,cotton,971.2,7.84,Synthetic AP Practice Data,True
+2017,NTR,kharif,maize,971.2,20.68,Synthetic AP Practice Data,True
+2017,NTR,kharif,groundnut,971.2,6.18,Synthetic AP Practice Data,True
+2017,NTR,kharif,chilli,971.2,11.71,Synthetic AP Practice Data,True
+2017,NTR,rabi,paddy,609.9,15.49,Synthetic AP Practice Data,True
+2017,NTR,rabi,cotton,609.9,7.96,Synthetic AP Practice Data,True
+2017,NTR,rabi,maize,609.9,20.39,Synthetic AP Practice Data,True
+2017,NTR,rabi,groundnut,609.9,9.53,Synthetic AP Practice Data,True
+2017,NTR,rabi,chilli,609.9,12.42,Synthetic AP Practice Data,True
+2017,Palnadu,kharif,paddy,732.8,18.2,Synthetic AP Practice Data,True
+2017,Palnadu,kharif,cotton,732.8,9.29,Synthetic AP Practice Data,True
+2017,Palnadu,kharif,maize,732.8,23.42,Synthetic AP Practice Data,True
+2017,Palnadu,kharif,groundnut,732.8,7.02,Synthetic AP Practice Data,True
+2017,Palnadu,kharif,chilli,732.8,13.31,Synthetic AP Practice Data,True
+2017,Palnadu,rabi,paddy,358.1,9.81,Synthetic AP Practice Data,True
+2017,Palnadu,rabi,cotton,358.1,6.96,Synthetic AP Practice Data,True
+2017,Palnadu,rabi,maize,358.1,15.27,Synthetic AP Practice Data,True
+2017,Palnadu,rabi,groundnut,358.1,6.55,Synthetic AP Practice Data,True
+2017,Palnadu,rabi,chilli,358.1,8.05,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,kharif,paddy,908.4,20.55,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,kharif,cotton,908.4,9.72,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,kharif,maize,908.4,21.79,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,kharif,groundnut,908.4,6.43,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,kharif,chilli,908.4,13.03,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,rabi,paddy,708.5,16.77,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,rabi,cotton,708.5,9.36,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,rabi,maize,708.5,21.36,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,rabi,groundnut,708.5,8.7,Synthetic AP Practice Data,True
+2017,Parvathipuram Manyam,rabi,chilli,708.5,13.65,Synthetic AP Practice Data,True
+2017,Prakasam,kharif,paddy,853.5,19.22,Synthetic AP Practice Data,True
+2017,Prakasam,kharif,cotton,853.5,9.33,Synthetic AP Practice Data,True
+2017,Prakasam,kharif,maize,853.5,24.8,Synthetic AP Practice Data,True
+2017,Prakasam,kharif,groundnut,853.5,6.64,Synthetic AP Practice Data,True
+2017,Prakasam,kharif,chilli,853.5,12.48,Synthetic AP Practice Data,True
+2017,Prakasam,rabi,paddy,695.7,16.63,Synthetic AP Practice Data,True
+2017,Prakasam,rabi,cotton,695.7,10.09,Synthetic AP Practice Data,True
+2017,Prakasam,rabi,maize,695.7,20.57,Synthetic AP Practice Data,True
+2017,Prakasam,rabi,groundnut,695.7,9.19,Synthetic AP Practice Data,True
+2017,Prakasam,rabi,chilli,695.7,13.29,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,kharif,paddy,1004.5,25.96,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,kharif,cotton,1004.5,7.32,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,kharif,maize,1004.5,17.93,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,kharif,groundnut,1004.5,5.76,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,kharif,chilli,1004.5,11.8,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,rabi,paddy,556.9,14.53,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,rabi,cotton,556.9,7.72,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,rabi,maize,556.9,19.89,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,rabi,groundnut,556.9,7.03,Synthetic AP Practice Data,True
+2017,Sri Potti Sriramulu Nellore,rabi,chilli,556.9,10.82,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,kharif,paddy,409.8,10.33,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,kharif,cotton,409.8,6.91,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,kharif,maize,409.8,15.23,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,kharif,groundnut,409.8,7.17,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,kharif,chilli,409.8,9.53,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,rabi,paddy,429.7,10.43,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,rabi,cotton,429.7,7.3,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,rabi,maize,429.7,16.56,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,rabi,groundnut,429.7,7.66,Synthetic AP Practice Data,True
+2017,Sri Sathya Sai,rabi,chilli,429.7,10.27,Synthetic AP Practice Data,True
+2017,Srikakulam,kharif,paddy,1188.2,24.49,Synthetic AP Practice Data,True
+2017,Srikakulam,kharif,cotton,1188.2,5.93,Synthetic AP Practice Data,True
+2017,Srikakulam,kharif,maize,1188.2,15.13,Synthetic AP Practice Data,True
+2017,Srikakulam,kharif,groundnut,1188.2,4.28,Synthetic AP Practice Data,True
+2017,Srikakulam,kharif,chilli,1188.2,8.5,Synthetic AP Practice Data,True
+2017,Srikakulam,rabi,paddy,717.0,16.23,Synthetic AP Practice Data,True
+2017,Srikakulam,rabi,cotton,717.0,9.32,Synthetic AP Practice Data,True
+2017,Srikakulam,rabi,maize,717.0,22.17,Synthetic AP Practice Data,True
+2017,Srikakulam,rabi,groundnut,717.0,8.21,Synthetic AP Practice Data,True
+2017,Srikakulam,rabi,chilli,717.0,12.71,Synthetic AP Practice Data,True
+2017,Tirupati,kharif,paddy,1005.5,24.63,Synthetic AP Practice Data,True
+2017,Tirupati,kharif,cotton,1005.5,7.42,Synthetic AP Practice Data,True
+2017,Tirupati,kharif,maize,1005.5,18.3,Synthetic AP Practice Data,True
+2017,Tirupati,kharif,groundnut,1005.5,6.17,Synthetic AP Practice Data,True
+2017,Tirupati,kharif,chilli,1005.5,11.57,Synthetic AP Practice Data,True
+2017,Tirupati,rabi,paddy,524.8,13.17,Synthetic AP Practice Data,True
+2017,Tirupati,rabi,cotton,524.8,7.9,Synthetic AP Practice Data,True
+2017,Tirupati,rabi,maize,524.8,16.64,Synthetic AP Practice Data,True
+2017,Tirupati,rabi,groundnut,524.8,8.3,Synthetic AP Practice Data,True
+2017,Tirupati,rabi,chilli,524.8,9.93,Synthetic AP Practice Data,True
+2017,Visakhapatnam,kharif,paddy,1226.9,22.41,Synthetic AP Practice Data,True
+2017,Visakhapatnam,kharif,cotton,1226.9,5.54,Synthetic AP Practice Data,True
+2017,Visakhapatnam,kharif,maize,1226.9,15.05,Synthetic AP Practice Data,True
+2017,Visakhapatnam,kharif,groundnut,1226.9,3.51,Synthetic AP Practice Data,True
+2017,Visakhapatnam,kharif,chilli,1226.9,7.98,Synthetic AP Practice Data,True
+2017,Visakhapatnam,rabi,paddy,764.1,16.93,Synthetic AP Practice Data,True
+2017,Visakhapatnam,rabi,cotton,764.1,10.0,Synthetic AP Practice Data,True
+2017,Visakhapatnam,rabi,maize,764.1,25.78,Synthetic AP Practice Data,True
+2017,Visakhapatnam,rabi,groundnut,764.1,7.17,Synthetic AP Practice Data,True
+2017,Visakhapatnam,rabi,chilli,764.1,13.19,Synthetic AP Practice Data,True
+2017,Vizianagaram,kharif,paddy,1152.4,24.69,Synthetic AP Practice Data,True
+2017,Vizianagaram,kharif,cotton,1152.4,5.73,Synthetic AP Practice Data,True
+2017,Vizianagaram,kharif,maize,1152.4,16.47,Synthetic AP Practice Data,True
+2017,Vizianagaram,kharif,groundnut,1152.4,5.41,Synthetic AP Practice Data,True
+2017,Vizianagaram,kharif,chilli,1152.4,8.5,Synthetic AP Practice Data,True
+2017,Vizianagaram,rabi,paddy,691.9,16.28,Synthetic AP Practice Data,True
+2017,Vizianagaram,rabi,cotton,691.9,8.82,Synthetic AP Practice Data,True
+2017,Vizianagaram,rabi,maize,691.9,22.35,Synthetic AP Practice Data,True
+2017,Vizianagaram,rabi,groundnut,691.9,8.52,Synthetic AP Practice Data,True
+2017,Vizianagaram,rabi,chilli,691.9,11.49,Synthetic AP Practice Data,True
+2017,West Godavari,kharif,paddy,1129.0,21.77,Synthetic AP Practice Data,True
+2017,West Godavari,kharif,cotton,1129.0,7.04,Synthetic AP Practice Data,True
+2017,West Godavari,kharif,maize,1129.0,15.93,Synthetic AP Practice Data,True
+2017,West Godavari,kharif,groundnut,1129.0,4.76,Synthetic AP Practice Data,True
+2017,West Godavari,kharif,chilli,1129.0,10.27,Synthetic AP Practice Data,True
+2017,West Godavari,rabi,paddy,850.1,20.76,Synthetic AP Practice Data,True
+2017,West Godavari,rabi,cotton,850.1,7.76,Synthetic AP Practice Data,True
+2017,West Godavari,rabi,maize,850.1,23.17,Synthetic AP Practice Data,True
+2017,West Godavari,rabi,groundnut,850.1,6.63,Synthetic AP Practice Data,True
+2017,West Godavari,rabi,chilli,850.1,13.56,Synthetic AP Practice Data,True
+2017,YSR Kadapa,kharif,paddy,514.7,13.43,Synthetic AP Practice Data,True
+2017,YSR Kadapa,kharif,cotton,514.7,7.24,Synthetic AP Practice Data,True
+2017,YSR Kadapa,kharif,maize,514.7,15.98,Synthetic AP Practice Data,True
+2017,YSR Kadapa,kharif,groundnut,514.7,8.52,Synthetic AP Practice Data,True
+2017,YSR Kadapa,kharif,chilli,514.7,11.12,Synthetic AP Practice Data,True
+2017,YSR Kadapa,rabi,paddy,409.7,12.08,Synthetic AP Practice Data,True
+2017,YSR Kadapa,rabi,cotton,409.7,6.58,Synthetic AP Practice Data,True
+2017,YSR Kadapa,rabi,maize,409.7,15.46,Synthetic AP Practice Data,True
+2017,YSR Kadapa,rabi,groundnut,409.7,7.44,Synthetic AP Practice Data,True
+2017,YSR Kadapa,rabi,chilli,409.7,9.22,Synthetic AP Practice Data,True
+2018,Anantapuramu,kharif,paddy,594.8,14.38,Synthetic AP Practice Data,True
+2018,Anantapuramu,kharif,cotton,594.8,8.22,Synthetic AP Practice Data,True
+2018,Anantapuramu,kharif,maize,594.8,21.32,Synthetic AP Practice Data,True
+2018,Anantapuramu,kharif,groundnut,594.8,8.22,Synthetic AP Practice Data,True
+2018,Anantapuramu,kharif,chilli,594.8,10.05,Synthetic AP Practice Data,True
+2018,Anantapuramu,rabi,paddy,549.0,16.44,Synthetic AP Practice Data,True
+2018,Anantapuramu,rabi,cotton,549.0,7.85,Synthetic AP Practice Data,True
+2018,Anantapuramu,rabi,maize,549.0,16.01,Synthetic AP Practice Data,True
+2018,Anantapuramu,rabi,groundnut,549.0,8.32,Synthetic AP Practice Data,True
+2018,Anantapuramu,rabi,chilli,549.0,11.29,Synthetic AP Practice Data,True
+2018,Annamayya,kharif,paddy,662.0,15.1,Synthetic AP Practice Data,True
+2018,Annamayya,kharif,cotton,662.0,9.4,Synthetic AP Practice Data,True
+2018,Annamayya,kharif,maize,662.0,21.61,Synthetic AP Practice Data,True
+2018,Annamayya,kharif,groundnut,662.0,7.82,Synthetic AP Practice Data,True
+2018,Annamayya,kharif,chilli,662.0,13.57,Synthetic AP Practice Data,True
+2018,Annamayya,rabi,paddy,684.6,17.07,Synthetic AP Practice Data,True
+2018,Annamayya,rabi,cotton,684.6,9.01,Synthetic AP Practice Data,True
+2018,Annamayya,rabi,maize,684.6,21.1,Synthetic AP Practice Data,True
+2018,Annamayya,rabi,groundnut,684.6,8.92,Synthetic AP Practice Data,True
+2018,Annamayya,rabi,chilli,684.6,11.62,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,kharif,paddy,1295.6,18.91,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,kharif,cotton,1295.6,5.81,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,kharif,maize,1295.6,13.32,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,kharif,groundnut,1295.6,4.56,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,kharif,chilli,1295.6,7.34,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,rabi,paddy,977.4,23.68,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,rabi,cotton,977.4,7.37,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,rabi,maize,977.4,20.28,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,rabi,groundnut,977.4,6.78,Synthetic AP Practice Data,True
+2018,Alluri Sitharama Raju,rabi,chilli,977.4,11.67,Synthetic AP Practice Data,True
+2018,Anakapalli,kharif,paddy,919.3,21.88,Synthetic AP Practice Data,True
+2018,Anakapalli,kharif,cotton,919.3,7.82,Synthetic AP Practice Data,True
+2018,Anakapalli,kharif,maize,919.3,20.72,Synthetic AP Practice Data,True
+2018,Anakapalli,kharif,groundnut,919.3,6.67,Synthetic AP Practice Data,True
+2018,Anakapalli,kharif,chilli,919.3,11.16,Synthetic AP Practice Data,True
+2018,Anakapalli,rabi,paddy,624.1,16.09,Synthetic AP Practice Data,True
+2018,Anakapalli,rabi,cotton,624.1,8.4,Synthetic AP Practice Data,True
+2018,Anakapalli,rabi,maize,624.1,16.46,Synthetic AP Practice Data,True
+2018,Anakapalli,rabi,groundnut,624.1,9.53,Synthetic AP Practice Data,True
+2018,Anakapalli,rabi,chilli,624.1,12.7,Synthetic AP Practice Data,True
+2018,Bapatla,kharif,paddy,842.2,18.39,Synthetic AP Practice Data,True
+2018,Bapatla,kharif,cotton,842.2,9.53,Synthetic AP Practice Data,True
+2018,Bapatla,kharif,maize,842.2,23.38,Synthetic AP Practice Data,True
+2018,Bapatla,kharif,groundnut,842.2,8.53,Synthetic AP Practice Data,True
+2018,Bapatla,kharif,chilli,842.2,14.04,Synthetic AP Practice Data,True
+2018,Bapatla,rabi,paddy,692.0,16.83,Synthetic AP Practice Data,True
+2018,Bapatla,rabi,cotton,692.0,9.82,Synthetic AP Practice Data,True
+2018,Bapatla,rabi,maize,692.0,22.41,Synthetic AP Practice Data,True
+2018,Bapatla,rabi,groundnut,692.0,9.24,Synthetic AP Practice Data,True
+2018,Bapatla,rabi,chilli,692.0,12.83,Synthetic AP Practice Data,True
+2018,Chittoor,kharif,paddy,788.6,18.46,Synthetic AP Practice Data,True
+2018,Chittoor,kharif,cotton,788.6,9.98,Synthetic AP Practice Data,True
+2018,Chittoor,kharif,maize,788.6,25.92,Synthetic AP Practice Data,True
+2018,Chittoor,kharif,groundnut,788.6,7.49,Synthetic AP Practice Data,True
+2018,Chittoor,kharif,chilli,788.6,13.89,Synthetic AP Practice Data,True
+2018,Chittoor,rabi,paddy,627.4,15.37,Synthetic AP Practice Data,True
+2018,Chittoor,rabi,cotton,627.4,9.32,Synthetic AP Practice Data,True
+2018,Chittoor,rabi,maize,627.4,16.96,Synthetic AP Practice Data,True
+2018,Chittoor,rabi,groundnut,627.4,8.48,Synthetic AP Practice Data,True
+2018,Chittoor,rabi,chilli,627.4,11.82,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,kharif,paddy,919.6,20.44,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,kharif,cotton,919.6,7.81,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,kharif,maize,919.6,20.93,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,919.6,7.23,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,kharif,chilli,919.6,12.45,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,rabi,paddy,722.9,17.62,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,rabi,cotton,722.9,10.26,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,rabi,maize,722.9,20.59,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,722.9,7.73,Synthetic AP Practice Data,True
+2018,Dr. B.R. Ambedkar Konaseema,rabi,chilli,722.9,14.24,Synthetic AP Practice Data,True
+2018,East Godavari,kharif,paddy,1099.0,24.74,Synthetic AP Practice Data,True
+2018,East Godavari,kharif,cotton,1099.0,6.81,Synthetic AP Practice Data,True
+2018,East Godavari,kharif,maize,1099.0,18.39,Synthetic AP Practice Data,True
+2018,East Godavari,kharif,groundnut,1099.0,4.91,Synthetic AP Practice Data,True
+2018,East Godavari,kharif,chilli,1099.0,10.41,Synthetic AP Practice Data,True
+2018,East Godavari,rabi,paddy,786.4,17.43,Synthetic AP Practice Data,True
+2018,East Godavari,rabi,cotton,786.4,8.44,Synthetic AP Practice Data,True
+2018,East Godavari,rabi,maize,786.4,24.53,Synthetic AP Practice Data,True
+2018,East Godavari,rabi,groundnut,786.4,7.56,Synthetic AP Practice Data,True
+2018,East Godavari,rabi,chilli,786.4,13.31,Synthetic AP Practice Data,True
+2018,Eluru,kharif,paddy,1010.9,25.76,Synthetic AP Practice Data,True
+2018,Eluru,kharif,cotton,1010.9,6.36,Synthetic AP Practice Data,True
+2018,Eluru,kharif,maize,1010.9,17.32,Synthetic AP Practice Data,True
+2018,Eluru,kharif,groundnut,1010.9,5.6,Synthetic AP Practice Data,True
+2018,Eluru,kharif,chilli,1010.9,12.7,Synthetic AP Practice Data,True
+2018,Eluru,rabi,paddy,761.2,19.51,Synthetic AP Practice Data,True
+2018,Eluru,rabi,cotton,761.2,8.92,Synthetic AP Practice Data,True
+2018,Eluru,rabi,maize,761.2,21.1,Synthetic AP Practice Data,True
+2018,Eluru,rabi,groundnut,761.2,8.2,Synthetic AP Practice Data,True
+2018,Eluru,rabi,chilli,761.2,14.24,Synthetic AP Practice Data,True
+2018,Guntur,kharif,paddy,912.1,21.47,Synthetic AP Practice Data,True
+2018,Guntur,kharif,cotton,912.1,8.57,Synthetic AP Practice Data,True
+2018,Guntur,kharif,maize,912.1,21.62,Synthetic AP Practice Data,True
+2018,Guntur,kharif,groundnut,912.1,7.13,Synthetic AP Practice Data,True
+2018,Guntur,kharif,chilli,912.1,13.48,Synthetic AP Practice Data,True
+2018,Guntur,rabi,paddy,465.3,10.24,Synthetic AP Practice Data,True
+2018,Guntur,rabi,cotton,465.3,7.88,Synthetic AP Practice Data,True
+2018,Guntur,rabi,maize,465.3,18.19,Synthetic AP Practice Data,True
+2018,Guntur,rabi,groundnut,465.3,7.28,Synthetic AP Practice Data,True
+2018,Guntur,rabi,chilli,465.3,9.11,Synthetic AP Practice Data,True
+2018,Kakinada,kharif,paddy,1119.4,24.74,Synthetic AP Practice Data,True
+2018,Kakinada,kharif,cotton,1119.4,7.48,Synthetic AP Practice Data,True
+2018,Kakinada,kharif,maize,1119.4,17.73,Synthetic AP Practice Data,True
+2018,Kakinada,kharif,groundnut,1119.4,4.99,Synthetic AP Practice Data,True
+2018,Kakinada,kharif,chilli,1119.4,9.53,Synthetic AP Practice Data,True
+2018,Kakinada,rabi,paddy,800.3,18.95,Synthetic AP Practice Data,True
+2018,Kakinada,rabi,cotton,800.3,8.69,Synthetic AP Practice Data,True
+2018,Kakinada,rabi,maize,800.3,27.08,Synthetic AP Practice Data,True
+2018,Kakinada,rabi,groundnut,800.3,8.6,Synthetic AP Practice Data,True
+2018,Kakinada,rabi,chilli,800.3,15.29,Synthetic AP Practice Data,True
+2018,Krishna,kharif,paddy,902.5,22.84,Synthetic AP Practice Data,True
+2018,Krishna,kharif,cotton,902.5,8.87,Synthetic AP Practice Data,True
+2018,Krishna,kharif,maize,902.5,22.25,Synthetic AP Practice Data,True
+2018,Krishna,kharif,groundnut,902.5,7.44,Synthetic AP Practice Data,True
+2018,Krishna,kharif,chilli,902.5,13.46,Synthetic AP Practice Data,True
+2018,Krishna,rabi,paddy,783.1,19.83,Synthetic AP Practice Data,True
+2018,Krishna,rabi,cotton,783.1,9.73,Synthetic AP Practice Data,True
+2018,Krishna,rabi,maize,783.1,20.43,Synthetic AP Practice Data,True
+2018,Krishna,rabi,groundnut,783.1,7.82,Synthetic AP Practice Data,True
+2018,Krishna,rabi,chilli,783.1,13.82,Synthetic AP Practice Data,True
+2018,Kurnool,kharif,paddy,518.4,14.86,Synthetic AP Practice Data,True
+2018,Kurnool,kharif,cotton,518.4,8.76,Synthetic AP Practice Data,True
+2018,Kurnool,kharif,maize,518.4,19.59,Synthetic AP Practice Data,True
+2018,Kurnool,kharif,groundnut,518.4,8.41,Synthetic AP Practice Data,True
+2018,Kurnool,kharif,chilli,518.4,12.19,Synthetic AP Practice Data,True
+2018,Kurnool,rabi,paddy,461.9,12.25,Synthetic AP Practice Data,True
+2018,Kurnool,rabi,cotton,461.9,6.77,Synthetic AP Practice Data,True
+2018,Kurnool,rabi,maize,461.9,17.19,Synthetic AP Practice Data,True
+2018,Kurnool,rabi,groundnut,461.9,7.85,Synthetic AP Practice Data,True
+2018,Kurnool,rabi,chilli,461.9,9.48,Synthetic AP Practice Data,True
+2018,Nandyal,kharif,paddy,665.1,16.36,Synthetic AP Practice Data,True
+2018,Nandyal,kharif,cotton,665.1,10.2,Synthetic AP Practice Data,True
+2018,Nandyal,kharif,maize,665.1,22.22,Synthetic AP Practice Data,True
+2018,Nandyal,kharif,groundnut,665.1,8.72,Synthetic AP Practice Data,True
+2018,Nandyal,kharif,chilli,665.1,13.21,Synthetic AP Practice Data,True
+2018,Nandyal,rabi,paddy,486.6,12.43,Synthetic AP Practice Data,True
+2018,Nandyal,rabi,cotton,486.6,6.97,Synthetic AP Practice Data,True
+2018,Nandyal,rabi,maize,486.6,17.05,Synthetic AP Practice Data,True
+2018,Nandyal,rabi,groundnut,486.6,7.59,Synthetic AP Practice Data,True
+2018,Nandyal,rabi,chilli,486.6,9.8,Synthetic AP Practice Data,True
+2018,NTR,kharif,paddy,998.6,24.26,Synthetic AP Practice Data,True
+2018,NTR,kharif,cotton,998.6,6.71,Synthetic AP Practice Data,True
+2018,NTR,kharif,maize,998.6,19.43,Synthetic AP Practice Data,True
+2018,NTR,kharif,groundnut,998.6,6.5,Synthetic AP Practice Data,True
+2018,NTR,kharif,chilli,998.6,12.55,Synthetic AP Practice Data,True
+2018,NTR,rabi,paddy,781.5,19.0,Synthetic AP Practice Data,True
+2018,NTR,rabi,cotton,781.5,8.95,Synthetic AP Practice Data,True
+2018,NTR,rabi,maize,781.5,21.54,Synthetic AP Practice Data,True
+2018,NTR,rabi,groundnut,781.5,7.98,Synthetic AP Practice Data,True
+2018,NTR,rabi,chilli,781.5,14.78,Synthetic AP Practice Data,True
+2018,Palnadu,kharif,paddy,882.3,22.74,Synthetic AP Practice Data,True
+2018,Palnadu,kharif,cotton,882.3,8.58,Synthetic AP Practice Data,True
+2018,Palnadu,kharif,maize,882.3,20.08,Synthetic AP Practice Data,True
+2018,Palnadu,kharif,groundnut,882.3,6.84,Synthetic AP Practice Data,True
+2018,Palnadu,kharif,chilli,882.3,13.34,Synthetic AP Practice Data,True
+2018,Palnadu,rabi,paddy,528.0,12.95,Synthetic AP Practice Data,True
+2018,Palnadu,rabi,cotton,528.0,8.04,Synthetic AP Practice Data,True
+2018,Palnadu,rabi,maize,528.0,17.45,Synthetic AP Practice Data,True
+2018,Palnadu,rabi,groundnut,528.0,7.97,Synthetic AP Practice Data,True
+2018,Palnadu,rabi,chilli,528.0,11.51,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,kharif,paddy,1151.8,22.92,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,kharif,cotton,1151.8,6.49,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,kharif,maize,1151.8,15.13,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,kharif,groundnut,1151.8,4.71,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,kharif,chilli,1151.8,10.74,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,rabi,paddy,746.4,15.5,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,rabi,cotton,746.4,8.48,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,rabi,maize,746.4,22.63,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,rabi,groundnut,746.4,8.09,Synthetic AP Practice Data,True
+2018,Parvathipuram Manyam,rabi,chilli,746.4,13.88,Synthetic AP Practice Data,True
+2018,Prakasam,kharif,paddy,905.3,17.57,Synthetic AP Practice Data,True
+2018,Prakasam,kharif,cotton,905.3,8.7,Synthetic AP Practice Data,True
+2018,Prakasam,kharif,maize,905.3,23.87,Synthetic AP Practice Data,True
+2018,Prakasam,kharif,groundnut,905.3,6.28,Synthetic AP Practice Data,True
+2018,Prakasam,kharif,chilli,905.3,12.51,Synthetic AP Practice Data,True
+2018,Prakasam,rabi,paddy,497.3,12.04,Synthetic AP Practice Data,True
+2018,Prakasam,rabi,cotton,497.3,7.46,Synthetic AP Practice Data,True
+2018,Prakasam,rabi,maize,497.3,19.2,Synthetic AP Practice Data,True
+2018,Prakasam,rabi,groundnut,497.3,9.14,Synthetic AP Practice Data,True
+2018,Prakasam,rabi,chilli,497.3,10.62,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,kharif,paddy,1161.0,22.39,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,kharif,cotton,1161.0,7.06,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,kharif,maize,1161.0,16.15,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,kharif,groundnut,1161.0,4.84,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,kharif,chilli,1161.0,9.89,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,rabi,paddy,1007.6,25.23,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,rabi,cotton,1007.6,7.22,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,rabi,maize,1007.6,20.73,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,rabi,groundnut,1007.6,5.86,Synthetic AP Practice Data,True
+2018,Sri Potti Sriramulu Nellore,rabi,chilli,1007.6,11.17,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,kharif,paddy,656.3,16.29,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,kharif,cotton,656.3,9.16,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,kharif,maize,656.3,20.75,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,kharif,groundnut,656.3,8.98,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,kharif,chilli,656.3,13.25,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,rabi,paddy,320.0,11.64,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,rabi,cotton,320.0,5.71,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,rabi,maize,320.0,12.41,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,rabi,groundnut,320.0,6.67,Synthetic AP Practice Data,True
+2018,Sri Sathya Sai,rabi,chilli,320.0,8.7,Synthetic AP Practice Data,True
+2018,Srikakulam,kharif,paddy,1094.1,25.15,Synthetic AP Practice Data,True
+2018,Srikakulam,kharif,cotton,1094.1,6.21,Synthetic AP Practice Data,True
+2018,Srikakulam,kharif,maize,1094.1,17.13,Synthetic AP Practice Data,True
+2018,Srikakulam,kharif,groundnut,1094.1,5.11,Synthetic AP Practice Data,True
+2018,Srikakulam,kharif,chilli,1094.1,10.45,Synthetic AP Practice Data,True
+2018,Srikakulam,rabi,paddy,861.7,19.21,Synthetic AP Practice Data,True
+2018,Srikakulam,rabi,cotton,861.7,9.28,Synthetic AP Practice Data,True
+2018,Srikakulam,rabi,maize,861.7,22.52,Synthetic AP Practice Data,True
+2018,Srikakulam,rabi,groundnut,861.7,6.21,Synthetic AP Practice Data,True
+2018,Srikakulam,rabi,chilli,861.7,11.56,Synthetic AP Practice Data,True
+2018,Tirupati,kharif,paddy,918.8,21.56,Synthetic AP Practice Data,True
+2018,Tirupati,kharif,cotton,918.8,8.29,Synthetic AP Practice Data,True
+2018,Tirupati,kharif,maize,918.8,21.2,Synthetic AP Practice Data,True
+2018,Tirupati,kharif,groundnut,918.8,6.81,Synthetic AP Practice Data,True
+2018,Tirupati,kharif,chilli,918.8,13.52,Synthetic AP Practice Data,True
+2018,Tirupati,rabi,paddy,556.8,12.96,Synthetic AP Practice Data,True
+2018,Tirupati,rabi,cotton,556.8,7.52,Synthetic AP Practice Data,True
+2018,Tirupati,rabi,maize,556.8,19.06,Synthetic AP Practice Data,True
+2018,Tirupati,rabi,groundnut,556.8,9.31,Synthetic AP Practice Data,True
+2018,Tirupati,rabi,chilli,556.8,11.27,Synthetic AP Practice Data,True
+2018,Visakhapatnam,kharif,paddy,862.3,18.22,Synthetic AP Practice Data,True
+2018,Visakhapatnam,kharif,cotton,862.3,8.31,Synthetic AP Practice Data,True
+2018,Visakhapatnam,kharif,maize,862.3,21.53,Synthetic AP Practice Data,True
+2018,Visakhapatnam,kharif,groundnut,862.3,6.95,Synthetic AP Practice Data,True
+2018,Visakhapatnam,kharif,chilli,862.3,13.42,Synthetic AP Practice Data,True
+2018,Visakhapatnam,rabi,paddy,762.4,19.9,Synthetic AP Practice Data,True
+2018,Visakhapatnam,rabi,cotton,762.4,9.22,Synthetic AP Practice Data,True
+2018,Visakhapatnam,rabi,maize,762.4,21.53,Synthetic AP Practice Data,True
+2018,Visakhapatnam,rabi,groundnut,762.4,8.21,Synthetic AP Practice Data,True
+2018,Visakhapatnam,rabi,chilli,762.4,12.67,Synthetic AP Practice Data,True
+2018,Vizianagaram,kharif,paddy,1167.0,22.36,Synthetic AP Practice Data,True
+2018,Vizianagaram,kharif,cotton,1167.0,6.17,Synthetic AP Practice Data,True
+2018,Vizianagaram,kharif,maize,1167.0,17.92,Synthetic AP Practice Data,True
+2018,Vizianagaram,kharif,groundnut,1167.0,4.55,Synthetic AP Practice Data,True
+2018,Vizianagaram,kharif,chilli,1167.0,10.95,Synthetic AP Practice Data,True
+2018,Vizianagaram,rabi,paddy,792.2,17.46,Synthetic AP Practice Data,True
+2018,Vizianagaram,rabi,cotton,792.2,9.47,Synthetic AP Practice Data,True
+2018,Vizianagaram,rabi,maize,792.2,21.76,Synthetic AP Practice Data,True
+2018,Vizianagaram,rabi,groundnut,792.2,7.3,Synthetic AP Practice Data,True
+2018,Vizianagaram,rabi,chilli,792.2,14.66,Synthetic AP Practice Data,True
+2018,West Godavari,kharif,paddy,1132.8,21.94,Synthetic AP Practice Data,True
+2018,West Godavari,kharif,cotton,1132.8,6.98,Synthetic AP Practice Data,True
+2018,West Godavari,kharif,maize,1132.8,18.2,Synthetic AP Practice Data,True
+2018,West Godavari,kharif,groundnut,1132.8,5.53,Synthetic AP Practice Data,True
+2018,West Godavari,kharif,chilli,1132.8,10.37,Synthetic AP Practice Data,True
+2018,West Godavari,rabi,paddy,907.1,18.8,Synthetic AP Practice Data,True
+2018,West Godavari,rabi,cotton,907.1,8.26,Synthetic AP Practice Data,True
+2018,West Godavari,rabi,maize,907.1,20.18,Synthetic AP Practice Data,True
+2018,West Godavari,rabi,groundnut,907.1,6.86,Synthetic AP Practice Data,True
+2018,West Godavari,rabi,chilli,907.1,12.31,Synthetic AP Practice Data,True
+2018,YSR Kadapa,kharif,paddy,634.2,17.86,Synthetic AP Practice Data,True
+2018,YSR Kadapa,kharif,cotton,634.2,8.7,Synthetic AP Practice Data,True
+2018,YSR Kadapa,kharif,maize,634.2,20.86,Synthetic AP Practice Data,True
+2018,YSR Kadapa,kharif,groundnut,634.2,8.81,Synthetic AP Practice Data,True
+2018,YSR Kadapa,kharif,chilli,634.2,12.66,Synthetic AP Practice Data,True
+2018,YSR Kadapa,rabi,paddy,468.6,12.61,Synthetic AP Practice Data,True
+2018,YSR Kadapa,rabi,cotton,468.6,7.99,Synthetic AP Practice Data,True
+2018,YSR Kadapa,rabi,maize,468.6,18.81,Synthetic AP Practice Data,True
+2018,YSR Kadapa,rabi,groundnut,468.6,8.04,Synthetic AP Practice Data,True
+2018,YSR Kadapa,rabi,chilli,468.6,10.95,Synthetic AP Practice Data,True
+2019,Anantapuramu,kharif,paddy,440.7,11.72,Synthetic AP Practice Data,True
+2019,Anantapuramu,kharif,cotton,440.7,7.73,Synthetic AP Practice Data,True
+2019,Anantapuramu,kharif,maize,440.7,17.53,Synthetic AP Practice Data,True
+2019,Anantapuramu,kharif,groundnut,440.7,7.88,Synthetic AP Practice Data,True
+2019,Anantapuramu,kharif,chilli,440.7,10.95,Synthetic AP Practice Data,True
+2019,Anantapuramu,rabi,paddy,442.6,12.83,Synthetic AP Practice Data,True
+2019,Anantapuramu,rabi,cotton,442.6,7.42,Synthetic AP Practice Data,True
+2019,Anantapuramu,rabi,maize,442.6,16.15,Synthetic AP Practice Data,True
+2019,Anantapuramu,rabi,groundnut,442.6,7.96,Synthetic AP Practice Data,True
+2019,Anantapuramu,rabi,chilli,442.6,8.22,Synthetic AP Practice Data,True
+2019,Annamayya,kharif,paddy,716.4,13.26,Synthetic AP Practice Data,True
+2019,Annamayya,kharif,cotton,716.4,8.47,Synthetic AP Practice Data,True
+2019,Annamayya,kharif,maize,716.4,22.99,Synthetic AP Practice Data,True
+2019,Annamayya,kharif,groundnut,716.4,8.71,Synthetic AP Practice Data,True
+2019,Annamayya,kharif,chilli,716.4,12.7,Synthetic AP Practice Data,True
+2019,Annamayya,rabi,paddy,422.0,12.48,Synthetic AP Practice Data,True
+2019,Annamayya,rabi,cotton,422.0,6.86,Synthetic AP Practice Data,True
+2019,Annamayya,rabi,maize,422.0,18.67,Synthetic AP Practice Data,True
+2019,Annamayya,rabi,groundnut,422.0,7.61,Synthetic AP Practice Data,True
+2019,Annamayya,rabi,chilli,422.0,10.36,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,kharif,paddy,1433.6,16.87,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,kharif,cotton,1433.6,4.15,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,kharif,maize,1433.6,10.73,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,kharif,groundnut,1433.6,4.13,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,kharif,chilli,1433.6,5.95,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,rabi,paddy,897.3,20.62,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,rabi,cotton,897.3,9.22,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,rabi,maize,897.3,22.05,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,rabi,groundnut,897.3,6.84,Synthetic AP Practice Data,True
+2019,Alluri Sitharama Raju,rabi,chilli,897.3,13.04,Synthetic AP Practice Data,True
+2019,Anakapalli,kharif,paddy,1101.2,25.0,Synthetic AP Practice Data,True
+2019,Anakapalli,kharif,cotton,1101.2,6.41,Synthetic AP Practice Data,True
+2019,Anakapalli,kharif,maize,1101.2,16.45,Synthetic AP Practice Data,True
+2019,Anakapalli,kharif,groundnut,1101.2,5.76,Synthetic AP Practice Data,True
+2019,Anakapalli,kharif,chilli,1101.2,10.24,Synthetic AP Practice Data,True
+2019,Anakapalli,rabi,paddy,643.0,16.71,Synthetic AP Practice Data,True
+2019,Anakapalli,rabi,cotton,643.0,9.3,Synthetic AP Practice Data,True
+2019,Anakapalli,rabi,maize,643.0,18.53,Synthetic AP Practice Data,True
+2019,Anakapalli,rabi,groundnut,643.0,9.16,Synthetic AP Practice Data,True
+2019,Anakapalli,rabi,chilli,643.0,13.55,Synthetic AP Practice Data,True
+2019,Bapatla,kharif,paddy,945.6,23.81,Synthetic AP Practice Data,True
+2019,Bapatla,kharif,cotton,945.6,7.43,Synthetic AP Practice Data,True
+2019,Bapatla,kharif,maize,945.6,21.48,Synthetic AP Practice Data,True
+2019,Bapatla,kharif,groundnut,945.6,6.45,Synthetic AP Practice Data,True
+2019,Bapatla,kharif,chilli,945.6,12.1,Synthetic AP Practice Data,True
+2019,Bapatla,rabi,paddy,737.9,20.17,Synthetic AP Practice Data,True
+2019,Bapatla,rabi,cotton,737.9,11.06,Synthetic AP Practice Data,True
+2019,Bapatla,rabi,maize,737.9,24.83,Synthetic AP Practice Data,True
+2019,Bapatla,rabi,groundnut,737.9,8.19,Synthetic AP Practice Data,True
+2019,Bapatla,rabi,chilli,737.9,14.44,Synthetic AP Practice Data,True
+2019,Chittoor,kharif,paddy,902.8,22.06,Synthetic AP Practice Data,True
+2019,Chittoor,kharif,cotton,902.8,8.69,Synthetic AP Practice Data,True
+2019,Chittoor,kharif,maize,902.8,23.15,Synthetic AP Practice Data,True
+2019,Chittoor,kharif,groundnut,902.8,6.91,Synthetic AP Practice Data,True
+2019,Chittoor,kharif,chilli,902.8,12.4,Synthetic AP Practice Data,True
+2019,Chittoor,rabi,paddy,558.2,14.99,Synthetic AP Practice Data,True
+2019,Chittoor,rabi,cotton,558.2,8.27,Synthetic AP Practice Data,True
+2019,Chittoor,rabi,maize,558.2,19.43,Synthetic AP Practice Data,True
+2019,Chittoor,rabi,groundnut,558.2,9.11,Synthetic AP Practice Data,True
+2019,Chittoor,rabi,chilli,558.2,11.5,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1211.8,22.12,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1211.8,5.43,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,kharif,maize,1211.8,16.99,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1211.8,4.31,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1211.8,8.08,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,rabi,paddy,721.5,16.64,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,rabi,cotton,721.5,9.72,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,rabi,maize,721.5,21.97,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,721.5,8.19,Synthetic AP Practice Data,True
+2019,Dr. B.R. Ambedkar Konaseema,rabi,chilli,721.5,14.49,Synthetic AP Practice Data,True
+2019,East Godavari,kharif,paddy,1152.3,23.35,Synthetic AP Practice Data,True
+2019,East Godavari,kharif,cotton,1152.3,6.64,Synthetic AP Practice Data,True
+2019,East Godavari,kharif,maize,1152.3,17.39,Synthetic AP Practice Data,True
+2019,East Godavari,kharif,groundnut,1152.3,4.21,Synthetic AP Practice Data,True
+2019,East Godavari,kharif,chilli,1152.3,9.64,Synthetic AP Practice Data,True
+2019,East Godavari,rabi,paddy,599.3,15.29,Synthetic AP Practice Data,True
+2019,East Godavari,rabi,cotton,599.3,8.62,Synthetic AP Practice Data,True
+2019,East Godavari,rabi,maize,599.3,21.29,Synthetic AP Practice Data,True
+2019,East Godavari,rabi,groundnut,599.3,9.78,Synthetic AP Practice Data,True
+2019,East Godavari,rabi,chilli,599.3,12.51,Synthetic AP Practice Data,True
+2019,Eluru,kharif,paddy,972.5,24.18,Synthetic AP Practice Data,True
+2019,Eluru,kharif,cotton,972.5,7.71,Synthetic AP Practice Data,True
+2019,Eluru,kharif,maize,972.5,20.43,Synthetic AP Practice Data,True
+2019,Eluru,kharif,groundnut,972.5,6.82,Synthetic AP Practice Data,True
+2019,Eluru,kharif,chilli,972.5,11.71,Synthetic AP Practice Data,True
+2019,Eluru,rabi,paddy,810.9,20.81,Synthetic AP Practice Data,True
+2019,Eluru,rabi,cotton,810.9,8.77,Synthetic AP Practice Data,True
+2019,Eluru,rabi,maize,810.9,25.43,Synthetic AP Practice Data,True
+2019,Eluru,rabi,groundnut,810.9,8.04,Synthetic AP Practice Data,True
+2019,Eluru,rabi,chilli,810.9,14.34,Synthetic AP Practice Data,True
+2019,Guntur,kharif,paddy,787.6,18.19,Synthetic AP Practice Data,True
+2019,Guntur,kharif,cotton,787.6,9.24,Synthetic AP Practice Data,True
+2019,Guntur,kharif,maize,787.6,24.68,Synthetic AP Practice Data,True
+2019,Guntur,kharif,groundnut,787.6,7.33,Synthetic AP Practice Data,True
+2019,Guntur,kharif,chilli,787.6,14.98,Synthetic AP Practice Data,True
+2019,Guntur,rabi,paddy,501.2,12.92,Synthetic AP Practice Data,True
+2019,Guntur,rabi,cotton,501.2,7.84,Synthetic AP Practice Data,True
+2019,Guntur,rabi,maize,501.2,20.84,Synthetic AP Practice Data,True
+2019,Guntur,rabi,groundnut,501.2,7.45,Synthetic AP Practice Data,True
+2019,Guntur,rabi,chilli,501.2,12.23,Synthetic AP Practice Data,True
+2019,Kakinada,kharif,paddy,1124.2,24.14,Synthetic AP Practice Data,True
+2019,Kakinada,kharif,cotton,1124.2,6.75,Synthetic AP Practice Data,True
+2019,Kakinada,kharif,maize,1124.2,17.8,Synthetic AP Practice Data,True
+2019,Kakinada,kharif,groundnut,1124.2,5.11,Synthetic AP Practice Data,True
+2019,Kakinada,kharif,chilli,1124.2,11.29,Synthetic AP Practice Data,True
+2019,Kakinada,rabi,paddy,755.8,20.14,Synthetic AP Practice Data,True
+2019,Kakinada,rabi,cotton,755.8,9.43,Synthetic AP Practice Data,True
+2019,Kakinada,rabi,maize,755.8,23.01,Synthetic AP Practice Data,True
+2019,Kakinada,rabi,groundnut,755.8,7.5,Synthetic AP Practice Data,True
+2019,Kakinada,rabi,chilli,755.8,14.78,Synthetic AP Practice Data,True
+2019,Krishna,kharif,paddy,1127.3,23.27,Synthetic AP Practice Data,True
+2019,Krishna,kharif,cotton,1127.3,6.58,Synthetic AP Practice Data,True
+2019,Krishna,kharif,maize,1127.3,15.85,Synthetic AP Practice Data,True
+2019,Krishna,kharif,groundnut,1127.3,5.06,Synthetic AP Practice Data,True
+2019,Krishna,kharif,chilli,1127.3,9.07,Synthetic AP Practice Data,True
+2019,Krishna,rabi,paddy,626.1,16.09,Synthetic AP Practice Data,True
+2019,Krishna,rabi,cotton,626.1,9.68,Synthetic AP Practice Data,True
+2019,Krishna,rabi,maize,626.1,24.41,Synthetic AP Practice Data,True
+2019,Krishna,rabi,groundnut,626.1,8.77,Synthetic AP Practice Data,True
+2019,Krishna,rabi,chilli,626.1,13.94,Synthetic AP Practice Data,True
+2019,Kurnool,kharif,paddy,663.2,16.47,Synthetic AP Practice Data,True
+2019,Kurnool,kharif,cotton,663.2,9.46,Synthetic AP Practice Data,True
+2019,Kurnool,kharif,maize,663.2,21.27,Synthetic AP Practice Data,True
+2019,Kurnool,kharif,groundnut,663.2,8.92,Synthetic AP Practice Data,True
+2019,Kurnool,kharif,chilli,663.2,12.77,Synthetic AP Practice Data,True
+2019,Kurnool,rabi,paddy,328.0,10.07,Synthetic AP Practice Data,True
+2019,Kurnool,rabi,cotton,328.0,6.57,Synthetic AP Practice Data,True
+2019,Kurnool,rabi,maize,328.0,13.9,Synthetic AP Practice Data,True
+2019,Kurnool,rabi,groundnut,328.0,6.57,Synthetic AP Practice Data,True
+2019,Kurnool,rabi,chilli,328.0,8.88,Synthetic AP Practice Data,True
+2019,Nandyal,kharif,paddy,745.5,18.67,Synthetic AP Practice Data,True
+2019,Nandyal,kharif,cotton,745.5,9.43,Synthetic AP Practice Data,True
+2019,Nandyal,kharif,maize,745.5,24.86,Synthetic AP Practice Data,True
+2019,Nandyal,kharif,groundnut,745.5,9.1,Synthetic AP Practice Data,True
+2019,Nandyal,kharif,chilli,745.5,14.68,Synthetic AP Practice Data,True
+2019,Nandyal,rabi,paddy,574.9,16.0,Synthetic AP Practice Data,True
+2019,Nandyal,rabi,cotton,574.9,9.08,Synthetic AP Practice Data,True
+2019,Nandyal,rabi,maize,574.9,20.16,Synthetic AP Practice Data,True
+2019,Nandyal,rabi,groundnut,574.9,9.21,Synthetic AP Practice Data,True
+2019,Nandyal,rabi,chilli,574.9,12.46,Synthetic AP Practice Data,True
+2019,NTR,kharif,paddy,845.8,21.64,Synthetic AP Practice Data,True
+2019,NTR,kharif,cotton,845.8,8.24,Synthetic AP Practice Data,True
+2019,NTR,kharif,maize,845.8,21.8,Synthetic AP Practice Data,True
+2019,NTR,kharif,groundnut,845.8,8.07,Synthetic AP Practice Data,True
+2019,NTR,kharif,chilli,845.8,14.6,Synthetic AP Practice Data,True
+2019,NTR,rabi,paddy,825.3,19.8,Synthetic AP Practice Data,True
+2019,NTR,rabi,cotton,825.3,8.53,Synthetic AP Practice Data,True
+2019,NTR,rabi,maize,825.3,23.11,Synthetic AP Practice Data,True
+2019,NTR,rabi,groundnut,825.3,7.61,Synthetic AP Practice Data,True
+2019,NTR,rabi,chilli,825.3,14.13,Synthetic AP Practice Data,True
+2019,Palnadu,kharif,paddy,867.7,20.57,Synthetic AP Practice Data,True
+2019,Palnadu,kharif,cotton,867.7,9.13,Synthetic AP Practice Data,True
+2019,Palnadu,kharif,maize,867.7,21.05,Synthetic AP Practice Data,True
+2019,Palnadu,kharif,groundnut,867.7,7.44,Synthetic AP Practice Data,True
+2019,Palnadu,kharif,chilli,867.7,13.52,Synthetic AP Practice Data,True
+2019,Palnadu,rabi,paddy,476.0,12.35,Synthetic AP Practice Data,True
+2019,Palnadu,rabi,cotton,476.0,7.46,Synthetic AP Practice Data,True
+2019,Palnadu,rabi,maize,476.0,16.94,Synthetic AP Practice Data,True
+2019,Palnadu,rabi,groundnut,476.0,9.04,Synthetic AP Practice Data,True
+2019,Palnadu,rabi,chilli,476.0,10.69,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,kharif,paddy,1166.8,19.22,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,kharif,cotton,1166.8,5.93,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,kharif,maize,1166.8,16.07,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,kharif,groundnut,1166.8,4.59,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,kharif,chilli,1166.8,10.65,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,rabi,paddy,841.1,22.38,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,rabi,cotton,841.1,9.18,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,rabi,maize,841.1,23.24,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,rabi,groundnut,841.1,7.38,Synthetic AP Practice Data,True
+2019,Parvathipuram Manyam,rabi,chilli,841.1,13.86,Synthetic AP Practice Data,True
+2019,Prakasam,kharif,paddy,953.3,19.24,Synthetic AP Practice Data,True
+2019,Prakasam,kharif,cotton,953.3,7.03,Synthetic AP Practice Data,True
+2019,Prakasam,kharif,maize,953.3,20.04,Synthetic AP Practice Data,True
+2019,Prakasam,kharif,groundnut,953.3,6.54,Synthetic AP Practice Data,True
+2019,Prakasam,kharif,chilli,953.3,13.03,Synthetic AP Practice Data,True
+2019,Prakasam,rabi,paddy,613.7,15.15,Synthetic AP Practice Data,True
+2019,Prakasam,rabi,cotton,613.7,9.38,Synthetic AP Practice Data,True
+2019,Prakasam,rabi,maize,613.7,21.59,Synthetic AP Practice Data,True
+2019,Prakasam,rabi,groundnut,613.7,9.26,Synthetic AP Practice Data,True
+2019,Prakasam,rabi,chilli,613.7,13.36,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,kharif,paddy,1005.9,23.17,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,kharif,cotton,1005.9,8.1,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,kharif,maize,1005.9,19.88,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,kharif,groundnut,1005.9,6.11,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,kharif,chilli,1005.9,12.97,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,rabi,paddy,472.8,11.25,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,rabi,cotton,472.8,6.91,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,rabi,maize,472.8,16.76,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,rabi,groundnut,472.8,7.88,Synthetic AP Practice Data,True
+2019,Sri Potti Sriramulu Nellore,rabi,chilli,472.8,9.59,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,kharif,paddy,476.4,11.81,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,kharif,cotton,476.4,8.87,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,kharif,maize,476.4,19.45,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,kharif,groundnut,476.4,7.82,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,kharif,chilli,476.4,10.49,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,rabi,paddy,320.0,9.78,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,rabi,cotton,320.0,6.16,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,rabi,maize,320.0,13.02,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,rabi,groundnut,320.0,6.76,Synthetic AP Practice Data,True
+2019,Sri Sathya Sai,rabi,chilli,320.0,7.79,Synthetic AP Practice Data,True
+2019,Srikakulam,kharif,paddy,1087.6,24.51,Synthetic AP Practice Data,True
+2019,Srikakulam,kharif,cotton,1087.6,7.19,Synthetic AP Practice Data,True
+2019,Srikakulam,kharif,maize,1087.6,18.55,Synthetic AP Practice Data,True
+2019,Srikakulam,kharif,groundnut,1087.6,4.95,Synthetic AP Practice Data,True
+2019,Srikakulam,kharif,chilli,1087.6,11.36,Synthetic AP Practice Data,True
+2019,Srikakulam,rabi,paddy,759.2,19.57,Synthetic AP Practice Data,True
+2019,Srikakulam,rabi,cotton,759.2,9.84,Synthetic AP Practice Data,True
+2019,Srikakulam,rabi,maize,759.2,20.95,Synthetic AP Practice Data,True
+2019,Srikakulam,rabi,groundnut,759.2,7.9,Synthetic AP Practice Data,True
+2019,Srikakulam,rabi,chilli,759.2,14.73,Synthetic AP Practice Data,True
+2019,Tirupati,kharif,paddy,978.2,23.28,Synthetic AP Practice Data,True
+2019,Tirupati,kharif,cotton,978.2,8.81,Synthetic AP Practice Data,True
+2019,Tirupati,kharif,maize,978.2,21.74,Synthetic AP Practice Data,True
+2019,Tirupati,kharif,groundnut,978.2,6.22,Synthetic AP Practice Data,True
+2019,Tirupati,kharif,chilli,978.2,12.74,Synthetic AP Practice Data,True
+2019,Tirupati,rabi,paddy,846.1,23.47,Synthetic AP Practice Data,True
+2019,Tirupati,rabi,cotton,846.1,8.32,Synthetic AP Practice Data,True
+2019,Tirupati,rabi,maize,846.1,21.57,Synthetic AP Practice Data,True
+2019,Tirupati,rabi,groundnut,846.1,8.16,Synthetic AP Practice Data,True
+2019,Tirupati,rabi,chilli,846.1,12.77,Synthetic AP Practice Data,True
+2019,Visakhapatnam,kharif,paddy,974.4,22.63,Synthetic AP Practice Data,True
+2019,Visakhapatnam,kharif,cotton,974.4,8.23,Synthetic AP Practice Data,True
+2019,Visakhapatnam,kharif,maize,974.4,20.24,Synthetic AP Practice Data,True
+2019,Visakhapatnam,kharif,groundnut,974.4,6.07,Synthetic AP Practice Data,True
+2019,Visakhapatnam,kharif,chilli,974.4,11.58,Synthetic AP Practice Data,True
+2019,Visakhapatnam,rabi,paddy,724.3,16.87,Synthetic AP Practice Data,True
+2019,Visakhapatnam,rabi,cotton,724.3,11.26,Synthetic AP Practice Data,True
+2019,Visakhapatnam,rabi,maize,724.3,22.92,Synthetic AP Practice Data,True
+2019,Visakhapatnam,rabi,groundnut,724.3,8.88,Synthetic AP Practice Data,True
+2019,Visakhapatnam,rabi,chilli,724.3,13.45,Synthetic AP Practice Data,True
+2019,Vizianagaram,kharif,paddy,1112.3,22.54,Synthetic AP Practice Data,True
+2019,Vizianagaram,kharif,cotton,1112.3,5.54,Synthetic AP Practice Data,True
+2019,Vizianagaram,kharif,maize,1112.3,15.82,Synthetic AP Practice Data,True
+2019,Vizianagaram,kharif,groundnut,1112.3,4.59,Synthetic AP Practice Data,True
+2019,Vizianagaram,kharif,chilli,1112.3,8.76,Synthetic AP Practice Data,True
+2019,Vizianagaram,rabi,paddy,700.0,19.07,Synthetic AP Practice Data,True
+2019,Vizianagaram,rabi,cotton,700.0,9.47,Synthetic AP Practice Data,True
+2019,Vizianagaram,rabi,maize,700.0,23.93,Synthetic AP Practice Data,True
+2019,Vizianagaram,rabi,groundnut,700.0,8.8,Synthetic AP Practice Data,True
+2019,Vizianagaram,rabi,chilli,700.0,14.36,Synthetic AP Practice Data,True
+2019,West Godavari,kharif,paddy,994.4,24.74,Synthetic AP Practice Data,True
+2019,West Godavari,kharif,cotton,994.4,8.22,Synthetic AP Practice Data,True
+2019,West Godavari,kharif,maize,994.4,19.17,Synthetic AP Practice Data,True
+2019,West Godavari,kharif,groundnut,994.4,6.44,Synthetic AP Practice Data,True
+2019,West Godavari,kharif,chilli,994.4,12.37,Synthetic AP Practice Data,True
+2019,West Godavari,rabi,paddy,725.4,16.59,Synthetic AP Practice Data,True
+2019,West Godavari,rabi,cotton,725.4,8.91,Synthetic AP Practice Data,True
+2019,West Godavari,rabi,maize,725.4,22.61,Synthetic AP Practice Data,True
+2019,West Godavari,rabi,groundnut,725.4,8.54,Synthetic AP Practice Data,True
+2019,West Godavari,rabi,chilli,725.4,13.16,Synthetic AP Practice Data,True
+2019,YSR Kadapa,kharif,paddy,652.5,17.07,Synthetic AP Practice Data,True
+2019,YSR Kadapa,kharif,cotton,652.5,9.48,Synthetic AP Practice Data,True
+2019,YSR Kadapa,kharif,maize,652.5,23.23,Synthetic AP Practice Data,True
+2019,YSR Kadapa,kharif,groundnut,652.5,9.73,Synthetic AP Practice Data,True
+2019,YSR Kadapa,kharif,chilli,652.5,12.1,Synthetic AP Practice Data,True
+2019,YSR Kadapa,rabi,paddy,627.9,15.29,Synthetic AP Practice Data,True
+2019,YSR Kadapa,rabi,cotton,627.9,9.52,Synthetic AP Practice Data,True
+2019,YSR Kadapa,rabi,maize,627.9,20.54,Synthetic AP Practice Data,True
+2019,YSR Kadapa,rabi,groundnut,627.9,8.87,Synthetic AP Practice Data,True
+2019,YSR Kadapa,rabi,chilli,627.9,11.09,Synthetic AP Practice Data,True
+2020,Anantapuramu,kharif,paddy,533.7,12.49,Synthetic AP Practice Data,True
+2020,Anantapuramu,kharif,cotton,533.7,8.73,Synthetic AP Practice Data,True
+2020,Anantapuramu,kharif,maize,533.7,20.72,Synthetic AP Practice Data,True
+2020,Anantapuramu,kharif,groundnut,533.7,8.15,Synthetic AP Practice Data,True
+2020,Anantapuramu,kharif,chilli,533.7,11.91,Synthetic AP Practice Data,True
+2020,Anantapuramu,rabi,paddy,327.1,10.94,Synthetic AP Practice Data,True
+2020,Anantapuramu,rabi,cotton,327.1,6.71,Synthetic AP Practice Data,True
+2020,Anantapuramu,rabi,maize,327.1,14.32,Synthetic AP Practice Data,True
+2020,Anantapuramu,rabi,groundnut,327.1,7.8,Synthetic AP Practice Data,True
+2020,Anantapuramu,rabi,chilli,327.1,8.69,Synthetic AP Practice Data,True
+2020,Annamayya,kharif,paddy,774.9,19.49,Synthetic AP Practice Data,True
+2020,Annamayya,kharif,cotton,774.9,10.4,Synthetic AP Practice Data,True
+2020,Annamayya,kharif,maize,774.9,23.1,Synthetic AP Practice Data,True
+2020,Annamayya,kharif,groundnut,774.9,8.04,Synthetic AP Practice Data,True
+2020,Annamayya,kharif,chilli,774.9,14.66,Synthetic AP Practice Data,True
+2020,Annamayya,rabi,paddy,410.2,11.98,Synthetic AP Practice Data,True
+2020,Annamayya,rabi,cotton,410.2,7.42,Synthetic AP Practice Data,True
+2020,Annamayya,rabi,maize,410.2,16.79,Synthetic AP Practice Data,True
+2020,Annamayya,rabi,groundnut,410.2,8.45,Synthetic AP Practice Data,True
+2020,Annamayya,rabi,chilli,410.2,11.09,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,kharif,paddy,1244.4,21.69,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,kharif,cotton,1244.4,5.49,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,kharif,maize,1244.4,14.98,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,kharif,groundnut,1244.4,4.08,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,kharif,chilli,1244.4,9.85,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,rabi,paddy,956.2,23.01,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,rabi,cotton,956.2,8.96,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,rabi,maize,956.2,17.87,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,rabi,groundnut,956.2,5.67,Synthetic AP Practice Data,True
+2020,Alluri Sitharama Raju,rabi,chilli,956.2,13.27,Synthetic AP Practice Data,True
+2020,Anakapalli,kharif,paddy,1085.7,25.08,Synthetic AP Practice Data,True
+2020,Anakapalli,kharif,cotton,1085.7,6.47,Synthetic AP Practice Data,True
+2020,Anakapalli,kharif,maize,1085.7,18.29,Synthetic AP Practice Data,True
+2020,Anakapalli,kharif,groundnut,1085.7,6.33,Synthetic AP Practice Data,True
+2020,Anakapalli,kharif,chilli,1085.7,11.52,Synthetic AP Practice Data,True
+2020,Anakapalli,rabi,paddy,793.7,19.16,Synthetic AP Practice Data,True
+2020,Anakapalli,rabi,cotton,793.7,9.42,Synthetic AP Practice Data,True
+2020,Anakapalli,rabi,maize,793.7,20.63,Synthetic AP Practice Data,True
+2020,Anakapalli,rabi,groundnut,793.7,8.06,Synthetic AP Practice Data,True
+2020,Anakapalli,rabi,chilli,793.7,15.53,Synthetic AP Practice Data,True
+2020,Bapatla,kharif,paddy,760.3,18.15,Synthetic AP Practice Data,True
+2020,Bapatla,kharif,cotton,760.3,9.17,Synthetic AP Practice Data,True
+2020,Bapatla,kharif,maize,760.3,21.95,Synthetic AP Practice Data,True
+2020,Bapatla,kharif,groundnut,760.3,8.22,Synthetic AP Practice Data,True
+2020,Bapatla,kharif,chilli,760.3,12.46,Synthetic AP Practice Data,True
+2020,Bapatla,rabi,paddy,713.6,18.95,Synthetic AP Practice Data,True
+2020,Bapatla,rabi,cotton,713.6,9.58,Synthetic AP Practice Data,True
+2020,Bapatla,rabi,maize,713.6,18.63,Synthetic AP Practice Data,True
+2020,Bapatla,rabi,groundnut,713.6,7.97,Synthetic AP Practice Data,True
+2020,Bapatla,rabi,chilli,713.6,15.19,Synthetic AP Practice Data,True
+2020,Chittoor,kharif,paddy,566.1,14.38,Synthetic AP Practice Data,True
+2020,Chittoor,kharif,cotton,566.1,7.76,Synthetic AP Practice Data,True
+2020,Chittoor,kharif,maize,566.1,20.51,Synthetic AP Practice Data,True
+2020,Chittoor,kharif,groundnut,566.1,8.47,Synthetic AP Practice Data,True
+2020,Chittoor,kharif,chilli,566.1,12.42,Synthetic AP Practice Data,True
+2020,Chittoor,rabi,paddy,651.3,18.76,Synthetic AP Practice Data,True
+2020,Chittoor,rabi,cotton,651.3,9.08,Synthetic AP Practice Data,True
+2020,Chittoor,rabi,maize,651.3,21.79,Synthetic AP Practice Data,True
+2020,Chittoor,rabi,groundnut,651.3,8.13,Synthetic AP Practice Data,True
+2020,Chittoor,rabi,chilli,651.3,14.28,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1067.8,24.06,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1067.8,7.28,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,kharif,maize,1067.8,16.66,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1067.8,5.79,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1067.8,11.88,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,rabi,paddy,848.6,18.65,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,rabi,cotton,848.6,9.13,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,rabi,maize,848.6,24.56,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,848.6,6.49,Synthetic AP Practice Data,True
+2020,Dr. B.R. Ambedkar Konaseema,rabi,chilli,848.6,12.9,Synthetic AP Practice Data,True
+2020,East Godavari,kharif,paddy,1203.3,22.47,Synthetic AP Practice Data,True
+2020,East Godavari,kharif,cotton,1203.3,6.28,Synthetic AP Practice Data,True
+2020,East Godavari,kharif,maize,1203.3,17.89,Synthetic AP Practice Data,True
+2020,East Godavari,kharif,groundnut,1203.3,4.75,Synthetic AP Practice Data,True
+2020,East Godavari,kharif,chilli,1203.3,9.81,Synthetic AP Practice Data,True
+2020,East Godavari,rabi,paddy,1063.9,24.76,Synthetic AP Practice Data,True
+2020,East Godavari,rabi,cotton,1063.9,6.91,Synthetic AP Practice Data,True
+2020,East Godavari,rabi,maize,1063.9,19.35,Synthetic AP Practice Data,True
+2020,East Godavari,rabi,groundnut,1063.9,5.9,Synthetic AP Practice Data,True
+2020,East Godavari,rabi,chilli,1063.9,10.76,Synthetic AP Practice Data,True
+2020,Eluru,kharif,paddy,921.9,26.26,Synthetic AP Practice Data,True
+2020,Eluru,kharif,cotton,921.9,8.76,Synthetic AP Practice Data,True
+2020,Eluru,kharif,maize,921.9,20.68,Synthetic AP Practice Data,True
+2020,Eluru,kharif,groundnut,921.9,7.32,Synthetic AP Practice Data,True
+2020,Eluru,kharif,chilli,921.9,12.91,Synthetic AP Practice Data,True
+2020,Eluru,rabi,paddy,710.4,18.63,Synthetic AP Practice Data,True
+2020,Eluru,rabi,cotton,710.4,8.84,Synthetic AP Practice Data,True
+2020,Eluru,rabi,maize,710.4,23.03,Synthetic AP Practice Data,True
+2020,Eluru,rabi,groundnut,710.4,9.75,Synthetic AP Practice Data,True
+2020,Eluru,rabi,chilli,710.4,14.4,Synthetic AP Practice Data,True
+2020,Guntur,kharif,paddy,824.3,19.72,Synthetic AP Practice Data,True
+2020,Guntur,kharif,cotton,824.3,9.15,Synthetic AP Practice Data,True
+2020,Guntur,kharif,maize,824.3,23.44,Synthetic AP Practice Data,True
+2020,Guntur,kharif,groundnut,824.3,7.47,Synthetic AP Practice Data,True
+2020,Guntur,kharif,chilli,824.3,15.18,Synthetic AP Practice Data,True
+2020,Guntur,rabi,paddy,454.5,13.01,Synthetic AP Practice Data,True
+2020,Guntur,rabi,cotton,454.5,7.28,Synthetic AP Practice Data,True
+2020,Guntur,rabi,maize,454.5,17.51,Synthetic AP Practice Data,True
+2020,Guntur,rabi,groundnut,454.5,7.36,Synthetic AP Practice Data,True
+2020,Guntur,rabi,chilli,454.5,11.63,Synthetic AP Practice Data,True
+2020,Kakinada,kharif,paddy,1228.3,22.94,Synthetic AP Practice Data,True
+2020,Kakinada,kharif,cotton,1228.3,5.26,Synthetic AP Practice Data,True
+2020,Kakinada,kharif,maize,1228.3,16.19,Synthetic AP Practice Data,True
+2020,Kakinada,kharif,groundnut,1228.3,4.52,Synthetic AP Practice Data,True
+2020,Kakinada,kharif,chilli,1228.3,8.04,Synthetic AP Practice Data,True
+2020,Kakinada,rabi,paddy,796.9,20.35,Synthetic AP Practice Data,True
+2020,Kakinada,rabi,cotton,796.9,10.04,Synthetic AP Practice Data,True
+2020,Kakinada,rabi,maize,796.9,24.62,Synthetic AP Practice Data,True
+2020,Kakinada,rabi,groundnut,796.9,8.05,Synthetic AP Practice Data,True
+2020,Kakinada,rabi,chilli,796.9,16.13,Synthetic AP Practice Data,True
+2020,Krishna,kharif,paddy,1106.5,19.34,Synthetic AP Practice Data,True
+2020,Krishna,kharif,cotton,1106.5,6.79,Synthetic AP Practice Data,True
+2020,Krishna,kharif,maize,1106.5,17.68,Synthetic AP Practice Data,True
+2020,Krishna,kharif,groundnut,1106.5,4.72,Synthetic AP Practice Data,True
+2020,Krishna,kharif,chilli,1106.5,10.7,Synthetic AP Practice Data,True
+2020,Krishna,rabi,paddy,831.4,19.04,Synthetic AP Practice Data,True
+2020,Krishna,rabi,cotton,831.4,9.58,Synthetic AP Practice Data,True
+2020,Krishna,rabi,maize,831.4,22.19,Synthetic AP Practice Data,True
+2020,Krishna,rabi,groundnut,831.4,7.25,Synthetic AP Practice Data,True
+2020,Krishna,rabi,chilli,831.4,15.64,Synthetic AP Practice Data,True
+2020,Kurnool,kharif,paddy,588.5,15.72,Synthetic AP Practice Data,True
+2020,Kurnool,kharif,cotton,588.5,7.52,Synthetic AP Practice Data,True
+2020,Kurnool,kharif,maize,588.5,22.49,Synthetic AP Practice Data,True
+2020,Kurnool,kharif,groundnut,588.5,9.45,Synthetic AP Practice Data,True
+2020,Kurnool,kharif,chilli,588.5,12.21,Synthetic AP Practice Data,True
+2020,Kurnool,rabi,paddy,515.5,12.27,Synthetic AP Practice Data,True
+2020,Kurnool,rabi,cotton,515.5,8.68,Synthetic AP Practice Data,True
+2020,Kurnool,rabi,maize,515.5,17.93,Synthetic AP Practice Data,True
+2020,Kurnool,rabi,groundnut,515.5,8.36,Synthetic AP Practice Data,True
+2020,Kurnool,rabi,chilli,515.5,11.03,Synthetic AP Practice Data,True
+2020,Nandyal,kharif,paddy,614.8,16.58,Synthetic AP Practice Data,True
+2020,Nandyal,kharif,cotton,614.8,9.05,Synthetic AP Practice Data,True
+2020,Nandyal,kharif,maize,614.8,21.39,Synthetic AP Practice Data,True
+2020,Nandyal,kharif,groundnut,614.8,9.28,Synthetic AP Practice Data,True
+2020,Nandyal,kharif,chilli,614.8,13.17,Synthetic AP Practice Data,True
+2020,Nandyal,rabi,paddy,442.6,13.88,Synthetic AP Practice Data,True
+2020,Nandyal,rabi,cotton,442.6,6.57,Synthetic AP Practice Data,True
+2020,Nandyal,rabi,maize,442.6,18.29,Synthetic AP Practice Data,True
+2020,Nandyal,rabi,groundnut,442.6,8.64,Synthetic AP Practice Data,True
+2020,Nandyal,rabi,chilli,442.6,9.86,Synthetic AP Practice Data,True
+2020,NTR,kharif,paddy,1161.8,24.57,Synthetic AP Practice Data,True
+2020,NTR,kharif,cotton,1161.8,6.9,Synthetic AP Practice Data,True
+2020,NTR,kharif,maize,1161.8,16.74,Synthetic AP Practice Data,True
+2020,NTR,kharif,groundnut,1161.8,4.86,Synthetic AP Practice Data,True
+2020,NTR,kharif,chilli,1161.8,9.77,Synthetic AP Practice Data,True
+2020,NTR,rabi,paddy,721.1,19.95,Synthetic AP Practice Data,True
+2020,NTR,rabi,cotton,721.1,9.94,Synthetic AP Practice Data,True
+2020,NTR,rabi,maize,721.1,21.26,Synthetic AP Practice Data,True
+2020,NTR,rabi,groundnut,721.1,9.0,Synthetic AP Practice Data,True
+2020,NTR,rabi,chilli,721.1,14.99,Synthetic AP Practice Data,True
+2020,Palnadu,kharif,paddy,822.2,21.47,Synthetic AP Practice Data,True
+2020,Palnadu,kharif,cotton,822.2,9.26,Synthetic AP Practice Data,True
+2020,Palnadu,kharif,maize,822.2,22.35,Synthetic AP Practice Data,True
+2020,Palnadu,kharif,groundnut,822.2,7.22,Synthetic AP Practice Data,True
+2020,Palnadu,kharif,chilli,822.2,12.66,Synthetic AP Practice Data,True
+2020,Palnadu,rabi,paddy,569.7,14.73,Synthetic AP Practice Data,True
+2020,Palnadu,rabi,cotton,569.7,8.23,Synthetic AP Practice Data,True
+2020,Palnadu,rabi,maize,569.7,15.46,Synthetic AP Practice Data,True
+2020,Palnadu,rabi,groundnut,569.7,8.14,Synthetic AP Practice Data,True
+2020,Palnadu,rabi,chilli,569.7,13.08,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,kharif,paddy,1126.9,24.34,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,kharif,cotton,1126.9,6.11,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,kharif,maize,1126.9,19.21,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,kharif,groundnut,1126.9,5.16,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,kharif,chilli,1126.9,10.57,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,rabi,paddy,1077.7,27.46,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,rabi,cotton,1077.7,7.05,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,rabi,maize,1077.7,17.72,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,rabi,groundnut,1077.7,5.49,Synthetic AP Practice Data,True
+2020,Parvathipuram Manyam,rabi,chilli,1077.7,11.39,Synthetic AP Practice Data,True
+2020,Prakasam,kharif,paddy,780.0,18.93,Synthetic AP Practice Data,True
+2020,Prakasam,kharif,cotton,780.0,10.81,Synthetic AP Practice Data,True
+2020,Prakasam,kharif,maize,780.0,23.76,Synthetic AP Practice Data,True
+2020,Prakasam,kharif,groundnut,780.0,9.32,Synthetic AP Practice Data,True
+2020,Prakasam,kharif,chilli,780.0,14.93,Synthetic AP Practice Data,True
+2020,Prakasam,rabi,paddy,738.4,19.01,Synthetic AP Practice Data,True
+2020,Prakasam,rabi,cotton,738.4,10.64,Synthetic AP Practice Data,True
+2020,Prakasam,rabi,maize,738.4,21.9,Synthetic AP Practice Data,True
+2020,Prakasam,rabi,groundnut,738.4,7.87,Synthetic AP Practice Data,True
+2020,Prakasam,rabi,chilli,738.4,14.76,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,kharif,paddy,1073.9,24.98,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,kharif,cotton,1073.9,6.58,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,kharif,maize,1073.9,16.8,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,kharif,groundnut,1073.9,5.08,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,kharif,chilli,1073.9,9.68,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,rabi,paddy,716.0,19.47,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,rabi,cotton,716.0,9.76,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,rabi,maize,716.0,19.02,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,rabi,groundnut,716.0,8.44,Synthetic AP Practice Data,True
+2020,Sri Potti Sriramulu Nellore,rabi,chilli,716.0,13.85,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,kharif,paddy,769.1,17.27,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,kharif,cotton,769.1,9.63,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,kharif,maize,769.1,26.56,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,kharif,groundnut,769.1,8.37,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,kharif,chilli,769.1,15.28,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,rabi,paddy,421.3,11.8,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,rabi,cotton,421.3,7.58,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,rabi,maize,421.3,15.42,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,rabi,groundnut,421.3,8.19,Synthetic AP Practice Data,True
+2020,Sri Sathya Sai,rabi,chilli,421.3,9.23,Synthetic AP Practice Data,True
+2020,Srikakulam,kharif,paddy,1191.2,22.6,Synthetic AP Practice Data,True
+2020,Srikakulam,kharif,cotton,1191.2,5.94,Synthetic AP Practice Data,True
+2020,Srikakulam,kharif,maize,1191.2,16.06,Synthetic AP Practice Data,True
+2020,Srikakulam,kharif,groundnut,1191.2,4.49,Synthetic AP Practice Data,True
+2020,Srikakulam,kharif,chilli,1191.2,8.82,Synthetic AP Practice Data,True
+2020,Srikakulam,rabi,paddy,801.6,18.4,Synthetic AP Practice Data,True
+2020,Srikakulam,rabi,cotton,801.6,9.84,Synthetic AP Practice Data,True
+2020,Srikakulam,rabi,maize,801.6,22.39,Synthetic AP Practice Data,True
+2020,Srikakulam,rabi,groundnut,801.6,8.25,Synthetic AP Practice Data,True
+2020,Srikakulam,rabi,chilli,801.6,13.36,Synthetic AP Practice Data,True
+2020,Tirupati,kharif,paddy,866.2,20.44,Synthetic AP Practice Data,True
+2020,Tirupati,kharif,cotton,866.2,9.89,Synthetic AP Practice Data,True
+2020,Tirupati,kharif,maize,866.2,23.51,Synthetic AP Practice Data,True
+2020,Tirupati,kharif,groundnut,866.2,7.22,Synthetic AP Practice Data,True
+2020,Tirupati,kharif,chilli,866.2,14.21,Synthetic AP Practice Data,True
+2020,Tirupati,rabi,paddy,462.2,12.4,Synthetic AP Practice Data,True
+2020,Tirupati,rabi,cotton,462.2,8.61,Synthetic AP Practice Data,True
+2020,Tirupati,rabi,maize,462.2,17.38,Synthetic AP Practice Data,True
+2020,Tirupati,rabi,groundnut,462.2,8.09,Synthetic AP Practice Data,True
+2020,Tirupati,rabi,chilli,462.2,11.15,Synthetic AP Practice Data,True
+2020,Visakhapatnam,kharif,paddy,1185.1,19.31,Synthetic AP Practice Data,True
+2020,Visakhapatnam,kharif,cotton,1185.1,5.52,Synthetic AP Practice Data,True
+2020,Visakhapatnam,kharif,maize,1185.1,16.45,Synthetic AP Practice Data,True
+2020,Visakhapatnam,kharif,groundnut,1185.1,4.51,Synthetic AP Practice Data,True
+2020,Visakhapatnam,kharif,chilli,1185.1,10.5,Synthetic AP Practice Data,True
+2020,Visakhapatnam,rabi,paddy,762.1,16.49,Synthetic AP Practice Data,True
+2020,Visakhapatnam,rabi,cotton,762.1,9.08,Synthetic AP Practice Data,True
+2020,Visakhapatnam,rabi,maize,762.1,19.04,Synthetic AP Practice Data,True
+2020,Visakhapatnam,rabi,groundnut,762.1,8.04,Synthetic AP Practice Data,True
+2020,Visakhapatnam,rabi,chilli,762.1,14.42,Synthetic AP Practice Data,True
+2020,Vizianagaram,kharif,paddy,1089.7,26.42,Synthetic AP Practice Data,True
+2020,Vizianagaram,kharif,cotton,1089.7,7.69,Synthetic AP Practice Data,True
+2020,Vizianagaram,kharif,maize,1089.7,18.02,Synthetic AP Practice Data,True
+2020,Vizianagaram,kharif,groundnut,1089.7,4.69,Synthetic AP Practice Data,True
+2020,Vizianagaram,kharif,chilli,1089.7,11.31,Synthetic AP Practice Data,True
+2020,Vizianagaram,rabi,paddy,866.4,21.84,Synthetic AP Practice Data,True
+2020,Vizianagaram,rabi,cotton,866.4,9.67,Synthetic AP Practice Data,True
+2020,Vizianagaram,rabi,maize,866.4,21.1,Synthetic AP Practice Data,True
+2020,Vizianagaram,rabi,groundnut,866.4,8.36,Synthetic AP Practice Data,True
+2020,Vizianagaram,rabi,chilli,866.4,12.8,Synthetic AP Practice Data,True
+2020,West Godavari,kharif,paddy,1151.2,20.46,Synthetic AP Practice Data,True
+2020,West Godavari,kharif,cotton,1151.2,6.13,Synthetic AP Practice Data,True
+2020,West Godavari,kharif,maize,1151.2,18.73,Synthetic AP Practice Data,True
+2020,West Godavari,kharif,groundnut,1151.2,4.93,Synthetic AP Practice Data,True
+2020,West Godavari,kharif,chilli,1151.2,10.64,Synthetic AP Practice Data,True
+2020,West Godavari,rabi,paddy,800.1,19.77,Synthetic AP Practice Data,True
+2020,West Godavari,rabi,cotton,800.1,10.55,Synthetic AP Practice Data,True
+2020,West Godavari,rabi,maize,800.1,23.97,Synthetic AP Practice Data,True
+2020,West Godavari,rabi,groundnut,800.1,6.89,Synthetic AP Practice Data,True
+2020,West Godavari,rabi,chilli,800.1,13.76,Synthetic AP Practice Data,True
+2020,YSR Kadapa,kharif,paddy,702.4,18.24,Synthetic AP Practice Data,True
+2020,YSR Kadapa,kharif,cotton,702.4,8.59,Synthetic AP Practice Data,True
+2020,YSR Kadapa,kharif,maize,702.4,21.18,Synthetic AP Practice Data,True
+2020,YSR Kadapa,kharif,groundnut,702.4,8.31,Synthetic AP Practice Data,True
+2020,YSR Kadapa,kharif,chilli,702.4,13.48,Synthetic AP Practice Data,True
+2020,YSR Kadapa,rabi,paddy,337.3,10.94,Synthetic AP Practice Data,True
+2020,YSR Kadapa,rabi,cotton,337.3,6.13,Synthetic AP Practice Data,True
+2020,YSR Kadapa,rabi,maize,337.3,15.36,Synthetic AP Practice Data,True
+2020,YSR Kadapa,rabi,groundnut,337.3,7.43,Synthetic AP Practice Data,True
+2020,YSR Kadapa,rabi,chilli,337.3,9.03,Synthetic AP Practice Data,True
+2021,Anantapuramu,kharif,paddy,512.8,13.88,Synthetic AP Practice Data,True
+2021,Anantapuramu,kharif,cotton,512.8,7.64,Synthetic AP Practice Data,True
+2021,Anantapuramu,kharif,maize,512.8,17.06,Synthetic AP Practice Data,True
+2021,Anantapuramu,kharif,groundnut,512.8,8.01,Synthetic AP Practice Data,True
+2021,Anantapuramu,kharif,chilli,512.8,11.04,Synthetic AP Practice Data,True
+2021,Anantapuramu,rabi,paddy,320.0,11.74,Synthetic AP Practice Data,True
+2021,Anantapuramu,rabi,cotton,320.0,6.72,Synthetic AP Practice Data,True
+2021,Anantapuramu,rabi,maize,320.0,12.8,Synthetic AP Practice Data,True
+2021,Anantapuramu,rabi,groundnut,320.0,7.0,Synthetic AP Practice Data,True
+2021,Anantapuramu,rabi,chilli,320.0,8.89,Synthetic AP Practice Data,True
+2021,Annamayya,kharif,paddy,712.4,18.21,Synthetic AP Practice Data,True
+2021,Annamayya,kharif,cotton,712.4,8.87,Synthetic AP Practice Data,True
+2021,Annamayya,kharif,maize,712.4,20.82,Synthetic AP Practice Data,True
+2021,Annamayya,kharif,groundnut,712.4,8.72,Synthetic AP Practice Data,True
+2021,Annamayya,kharif,chilli,712.4,15.19,Synthetic AP Practice Data,True
+2021,Annamayya,rabi,paddy,320.0,11.89,Synthetic AP Practice Data,True
+2021,Annamayya,rabi,cotton,320.0,6.93,Synthetic AP Practice Data,True
+2021,Annamayya,rabi,maize,320.0,14.25,Synthetic AP Practice Data,True
+2021,Annamayya,rabi,groundnut,320.0,7.26,Synthetic AP Practice Data,True
+2021,Annamayya,rabi,chilli,320.0,8.59,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,kharif,paddy,1268.7,18.52,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,kharif,cotton,1268.7,4.69,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,kharif,maize,1268.7,15.62,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,kharif,groundnut,1268.7,3.96,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,kharif,chilli,1268.7,8.38,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,rabi,paddy,789.9,17.99,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,rabi,cotton,789.9,9.74,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,rabi,maize,789.9,23.26,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,rabi,groundnut,789.9,8.28,Synthetic AP Practice Data,True
+2021,Alluri Sitharama Raju,rabi,chilli,789.9,15.39,Synthetic AP Practice Data,True
+2021,Anakapalli,kharif,paddy,1110.5,24.85,Synthetic AP Practice Data,True
+2021,Anakapalli,kharif,cotton,1110.5,7.79,Synthetic AP Practice Data,True
+2021,Anakapalli,kharif,maize,1110.5,16.7,Synthetic AP Practice Data,True
+2021,Anakapalli,kharif,groundnut,1110.5,5.4,Synthetic AP Practice Data,True
+2021,Anakapalli,kharif,chilli,1110.5,11.58,Synthetic AP Practice Data,True
+2021,Anakapalli,rabi,paddy,897.7,20.16,Synthetic AP Practice Data,True
+2021,Anakapalli,rabi,cotton,897.7,8.71,Synthetic AP Practice Data,True
+2021,Anakapalli,rabi,maize,897.7,24.77,Synthetic AP Practice Data,True
+2021,Anakapalli,rabi,groundnut,897.7,7.43,Synthetic AP Practice Data,True
+2021,Anakapalli,rabi,chilli,897.7,13.69,Synthetic AP Practice Data,True
+2021,Bapatla,kharif,paddy,889.3,21.6,Synthetic AP Practice Data,True
+2021,Bapatla,kharif,cotton,889.3,9.16,Synthetic AP Practice Data,True
+2021,Bapatla,kharif,maize,889.3,22.4,Synthetic AP Practice Data,True
+2021,Bapatla,kharif,groundnut,889.3,7.22,Synthetic AP Practice Data,True
+2021,Bapatla,kharif,chilli,889.3,13.69,Synthetic AP Practice Data,True
+2021,Bapatla,rabi,paddy,590.8,16.07,Synthetic AP Practice Data,True
+2021,Bapatla,rabi,cotton,590.8,10.59,Synthetic AP Practice Data,True
+2021,Bapatla,rabi,maize,590.8,17.71,Synthetic AP Practice Data,True
+2021,Bapatla,rabi,groundnut,590.8,9.43,Synthetic AP Practice Data,True
+2021,Bapatla,rabi,chilli,590.8,11.9,Synthetic AP Practice Data,True
+2021,Chittoor,kharif,paddy,884.9,22.17,Synthetic AP Practice Data,True
+2021,Chittoor,kharif,cotton,884.9,9.5,Synthetic AP Practice Data,True
+2021,Chittoor,kharif,maize,884.9,24.79,Synthetic AP Practice Data,True
+2021,Chittoor,kharif,groundnut,884.9,7.38,Synthetic AP Practice Data,True
+2021,Chittoor,kharif,chilli,884.9,14.76,Synthetic AP Practice Data,True
+2021,Chittoor,rabi,paddy,374.9,12.9,Synthetic AP Practice Data,True
+2021,Chittoor,rabi,cotton,374.9,7.06,Synthetic AP Practice Data,True
+2021,Chittoor,rabi,maize,374.9,16.76,Synthetic AP Practice Data,True
+2021,Chittoor,rabi,groundnut,374.9,6.81,Synthetic AP Practice Data,True
+2021,Chittoor,rabi,chilli,374.9,9.18,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1153.9,23.44,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1153.9,6.76,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,kharif,maize,1153.9,18.42,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1153.9,4.44,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1153.9,10.85,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,rabi,paddy,821.6,20.38,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,rabi,cotton,821.6,8.59,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,rabi,maize,821.6,25.12,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,821.6,6.48,Synthetic AP Practice Data,True
+2021,Dr. B.R. Ambedkar Konaseema,rabi,chilli,821.6,15.16,Synthetic AP Practice Data,True
+2021,East Godavari,kharif,paddy,978.2,24.28,Synthetic AP Practice Data,True
+2021,East Godavari,kharif,cotton,978.2,8.12,Synthetic AP Practice Data,True
+2021,East Godavari,kharif,maize,978.2,22.6,Synthetic AP Practice Data,True
+2021,East Godavari,kharif,groundnut,978.2,6.43,Synthetic AP Practice Data,True
+2021,East Godavari,kharif,chilli,978.2,11.85,Synthetic AP Practice Data,True
+2021,East Godavari,rabi,paddy,758.3,20.97,Synthetic AP Practice Data,True
+2021,East Godavari,rabi,cotton,758.3,10.52,Synthetic AP Practice Data,True
+2021,East Godavari,rabi,maize,758.3,23.18,Synthetic AP Practice Data,True
+2021,East Godavari,rabi,groundnut,758.3,8.18,Synthetic AP Practice Data,True
+2021,East Godavari,rabi,chilli,758.3,13.15,Synthetic AP Practice Data,True
+2021,Eluru,kharif,paddy,1056.9,22.49,Synthetic AP Practice Data,True
+2021,Eluru,kharif,cotton,1056.9,7.88,Synthetic AP Practice Data,True
+2021,Eluru,kharif,maize,1056.9,19.37,Synthetic AP Practice Data,True
+2021,Eluru,kharif,groundnut,1056.9,6.85,Synthetic AP Practice Data,True
+2021,Eluru,kharif,chilli,1056.9,10.55,Synthetic AP Practice Data,True
+2021,Eluru,rabi,paddy,724.6,20.83,Synthetic AP Practice Data,True
+2021,Eluru,rabi,cotton,724.6,10.82,Synthetic AP Practice Data,True
+2021,Eluru,rabi,maize,724.6,21.98,Synthetic AP Practice Data,True
+2021,Eluru,rabi,groundnut,724.6,8.73,Synthetic AP Practice Data,True
+2021,Eluru,rabi,chilli,724.6,14.33,Synthetic AP Practice Data,True
+2021,Guntur,kharif,paddy,886.8,21.06,Synthetic AP Practice Data,True
+2021,Guntur,kharif,cotton,886.8,8.94,Synthetic AP Practice Data,True
+2021,Guntur,kharif,maize,886.8,20.3,Synthetic AP Practice Data,True
+2021,Guntur,kharif,groundnut,886.8,7.33,Synthetic AP Practice Data,True
+2021,Guntur,kharif,chilli,886.8,14.08,Synthetic AP Practice Data,True
+2021,Guntur,rabi,paddy,597.6,13.88,Synthetic AP Practice Data,True
+2021,Guntur,rabi,cotton,597.6,9.47,Synthetic AP Practice Data,True
+2021,Guntur,rabi,maize,597.6,20.89,Synthetic AP Practice Data,True
+2021,Guntur,rabi,groundnut,597.6,8.8,Synthetic AP Practice Data,True
+2021,Guntur,rabi,chilli,597.6,12.41,Synthetic AP Practice Data,True
+2021,Kakinada,kharif,paddy,967.4,22.23,Synthetic AP Practice Data,True
+2021,Kakinada,kharif,cotton,967.4,7.97,Synthetic AP Practice Data,True
+2021,Kakinada,kharif,maize,967.4,22.94,Synthetic AP Practice Data,True
+2021,Kakinada,kharif,groundnut,967.4,6.31,Synthetic AP Practice Data,True
+2021,Kakinada,kharif,chilli,967.4,13.16,Synthetic AP Practice Data,True
+2021,Kakinada,rabi,paddy,748.1,19.36,Synthetic AP Practice Data,True
+2021,Kakinada,rabi,cotton,748.1,10.09,Synthetic AP Practice Data,True
+2021,Kakinada,rabi,maize,748.1,25.05,Synthetic AP Practice Data,True
+2021,Kakinada,rabi,groundnut,748.1,8.09,Synthetic AP Practice Data,True
+2021,Kakinada,rabi,chilli,748.1,13.02,Synthetic AP Practice Data,True
+2021,Krishna,kharif,paddy,858.7,20.71,Synthetic AP Practice Data,True
+2021,Krishna,kharif,cotton,858.7,8.44,Synthetic AP Practice Data,True
+2021,Krishna,kharif,maize,858.7,24.14,Synthetic AP Practice Data,True
+2021,Krishna,kharif,groundnut,858.7,7.25,Synthetic AP Practice Data,True
+2021,Krishna,kharif,chilli,858.7,16.35,Synthetic AP Practice Data,True
+2021,Krishna,rabi,paddy,547.7,14.74,Synthetic AP Practice Data,True
+2021,Krishna,rabi,cotton,547.7,7.75,Synthetic AP Practice Data,True
+2021,Krishna,rabi,maize,547.7,18.63,Synthetic AP Practice Data,True
+2021,Krishna,rabi,groundnut,547.7,8.95,Synthetic AP Practice Data,True
+2021,Krishna,rabi,chilli,547.7,10.06,Synthetic AP Practice Data,True
+2021,Kurnool,kharif,paddy,662.5,19.39,Synthetic AP Practice Data,True
+2021,Kurnool,kharif,cotton,662.5,9.14,Synthetic AP Practice Data,True
+2021,Kurnool,kharif,maize,662.5,22.16,Synthetic AP Practice Data,True
+2021,Kurnool,kharif,groundnut,662.5,9.76,Synthetic AP Practice Data,True
+2021,Kurnool,kharif,chilli,662.5,13.36,Synthetic AP Practice Data,True
+2021,Kurnool,rabi,paddy,405.6,9.76,Synthetic AP Practice Data,True
+2021,Kurnool,rabi,cotton,405.6,7.48,Synthetic AP Practice Data,True
+2021,Kurnool,rabi,maize,405.6,16.12,Synthetic AP Practice Data,True
+2021,Kurnool,rabi,groundnut,405.6,7.15,Synthetic AP Practice Data,True
+2021,Kurnool,rabi,chilli,405.6,10.24,Synthetic AP Practice Data,True
+2021,Nandyal,kharif,paddy,614.6,15.44,Synthetic AP Practice Data,True
+2021,Nandyal,kharif,cotton,614.6,9.39,Synthetic AP Practice Data,True
+2021,Nandyal,kharif,maize,614.6,18.79,Synthetic AP Practice Data,True
+2021,Nandyal,kharif,groundnut,614.6,10.11,Synthetic AP Practice Data,True
+2021,Nandyal,kharif,chilli,614.6,11.62,Synthetic AP Practice Data,True
+2021,Nandyal,rabi,paddy,419.4,13.22,Synthetic AP Practice Data,True
+2021,Nandyal,rabi,cotton,419.4,7.85,Synthetic AP Practice Data,True
+2021,Nandyal,rabi,maize,419.4,16.66,Synthetic AP Practice Data,True
+2021,Nandyal,rabi,groundnut,419.4,7.3,Synthetic AP Practice Data,True
+2021,Nandyal,rabi,chilli,419.4,9.95,Synthetic AP Practice Data,True
+2021,NTR,kharif,paddy,957.0,23.77,Synthetic AP Practice Data,True
+2021,NTR,kharif,cotton,957.0,8.32,Synthetic AP Practice Data,True
+2021,NTR,kharif,maize,957.0,21.3,Synthetic AP Practice Data,True
+2021,NTR,kharif,groundnut,957.0,6.59,Synthetic AP Practice Data,True
+2021,NTR,kharif,chilli,957.0,11.45,Synthetic AP Practice Data,True
+2021,NTR,rabi,paddy,634.9,17.54,Synthetic AP Practice Data,True
+2021,NTR,rabi,cotton,634.9,8.31,Synthetic AP Practice Data,True
+2021,NTR,rabi,maize,634.9,20.9,Synthetic AP Practice Data,True
+2021,NTR,rabi,groundnut,634.9,8.8,Synthetic AP Practice Data,True
+2021,NTR,rabi,chilli,634.9,13.25,Synthetic AP Practice Data,True
+2021,Palnadu,kharif,paddy,723.1,20.38,Synthetic AP Practice Data,True
+2021,Palnadu,kharif,cotton,723.1,10.33,Synthetic AP Practice Data,True
+2021,Palnadu,kharif,maize,723.1,20.95,Synthetic AP Practice Data,True
+2021,Palnadu,kharif,groundnut,723.1,9.02,Synthetic AP Practice Data,True
+2021,Palnadu,kharif,chilli,723.1,13.53,Synthetic AP Practice Data,True
+2021,Palnadu,rabi,paddy,492.4,13.58,Synthetic AP Practice Data,True
+2021,Palnadu,rabi,cotton,492.4,7.65,Synthetic AP Practice Data,True
+2021,Palnadu,rabi,maize,492.4,19.24,Synthetic AP Practice Data,True
+2021,Palnadu,rabi,groundnut,492.4,7.95,Synthetic AP Practice Data,True
+2021,Palnadu,rabi,chilli,492.4,10.8,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,kharif,paddy,1127.6,23.11,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,kharif,cotton,1127.6,7.39,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,kharif,maize,1127.6,18.46,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,kharif,groundnut,1127.6,5.92,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,kharif,chilli,1127.6,12.17,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,rabi,paddy,758.9,19.36,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,rabi,cotton,758.9,9.3,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,rabi,maize,758.9,22.54,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,rabi,groundnut,758.9,7.95,Synthetic AP Practice Data,True
+2021,Parvathipuram Manyam,rabi,chilli,758.9,13.68,Synthetic AP Practice Data,True
+2021,Prakasam,kharif,paddy,690.1,17.55,Synthetic AP Practice Data,True
+2021,Prakasam,kharif,cotton,690.1,8.86,Synthetic AP Practice Data,True
+2021,Prakasam,kharif,maize,690.1,23.68,Synthetic AP Practice Data,True
+2021,Prakasam,kharif,groundnut,690.1,8.31,Synthetic AP Practice Data,True
+2021,Prakasam,kharif,chilli,690.1,16.6,Synthetic AP Practice Data,True
+2021,Prakasam,rabi,paddy,525.9,14.11,Synthetic AP Practice Data,True
+2021,Prakasam,rabi,cotton,525.9,7.48,Synthetic AP Practice Data,True
+2021,Prakasam,rabi,maize,525.9,21.08,Synthetic AP Practice Data,True
+2021,Prakasam,rabi,groundnut,525.9,9.37,Synthetic AP Practice Data,True
+2021,Prakasam,rabi,chilli,525.9,11.97,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,kharif,paddy,852.1,21.67,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,kharif,cotton,852.1,8.58,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,kharif,maize,852.1,26.02,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,kharif,groundnut,852.1,7.98,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,kharif,chilli,852.1,14.2,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,rabi,paddy,474.1,11.99,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,rabi,cotton,474.1,8.14,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,rabi,maize,474.1,19.22,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,rabi,groundnut,474.1,8.9,Synthetic AP Practice Data,True
+2021,Sri Potti Sriramulu Nellore,rabi,chilli,474.1,9.82,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,kharif,paddy,598.6,16.79,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,kharif,cotton,598.6,7.84,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,kharif,maize,598.6,20.38,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,kharif,groundnut,598.6,9.46,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,kharif,chilli,598.6,12.41,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,rabi,paddy,320.0,11.35,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,rabi,cotton,320.0,6.25,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,rabi,maize,320.0,14.26,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,rabi,groundnut,320.0,6.72,Synthetic AP Practice Data,True
+2021,Sri Sathya Sai,rabi,chilli,320.0,8.75,Synthetic AP Practice Data,True
+2021,Srikakulam,kharif,paddy,1156.2,24.14,Synthetic AP Practice Data,True
+2021,Srikakulam,kharif,cotton,1156.2,6.46,Synthetic AP Practice Data,True
+2021,Srikakulam,kharif,maize,1156.2,16.58,Synthetic AP Practice Data,True
+2021,Srikakulam,kharif,groundnut,1156.2,5.08,Synthetic AP Practice Data,True
+2021,Srikakulam,kharif,chilli,1156.2,8.76,Synthetic AP Practice Data,True
+2021,Srikakulam,rabi,paddy,880.5,22.0,Synthetic AP Practice Data,True
+2021,Srikakulam,rabi,cotton,880.5,9.08,Synthetic AP Practice Data,True
+2021,Srikakulam,rabi,maize,880.5,24.54,Synthetic AP Practice Data,True
+2021,Srikakulam,rabi,groundnut,880.5,6.32,Synthetic AP Practice Data,True
+2021,Srikakulam,rabi,chilli,880.5,11.84,Synthetic AP Practice Data,True
+2021,Tirupati,kharif,paddy,946.0,23.46,Synthetic AP Practice Data,True
+2021,Tirupati,kharif,cotton,946.0,8.57,Synthetic AP Practice Data,True
+2021,Tirupati,kharif,maize,946.0,20.89,Synthetic AP Practice Data,True
+2021,Tirupati,kharif,groundnut,946.0,7.09,Synthetic AP Practice Data,True
+2021,Tirupati,kharif,chilli,946.0,13.72,Synthetic AP Practice Data,True
+2021,Tirupati,rabi,paddy,708.4,17.8,Synthetic AP Practice Data,True
+2021,Tirupati,rabi,cotton,708.4,8.39,Synthetic AP Practice Data,True
+2021,Tirupati,rabi,maize,708.4,23.98,Synthetic AP Practice Data,True
+2021,Tirupati,rabi,groundnut,708.4,9.48,Synthetic AP Practice Data,True
+2021,Tirupati,rabi,chilli,708.4,14.75,Synthetic AP Practice Data,True
+2021,Visakhapatnam,kharif,paddy,1016.4,26.23,Synthetic AP Practice Data,True
+2021,Visakhapatnam,kharif,cotton,1016.4,8.32,Synthetic AP Practice Data,True
+2021,Visakhapatnam,kharif,maize,1016.4,22.26,Synthetic AP Practice Data,True
+2021,Visakhapatnam,kharif,groundnut,1016.4,5.82,Synthetic AP Practice Data,True
+2021,Visakhapatnam,kharif,chilli,1016.4,11.77,Synthetic AP Practice Data,True
+2021,Visakhapatnam,rabi,paddy,863.0,21.69,Synthetic AP Practice Data,True
+2021,Visakhapatnam,rabi,cotton,863.0,8.49,Synthetic AP Practice Data,True
+2021,Visakhapatnam,rabi,maize,863.0,24.05,Synthetic AP Practice Data,True
+2021,Visakhapatnam,rabi,groundnut,863.0,7.76,Synthetic AP Practice Data,True
+2021,Visakhapatnam,rabi,chilli,863.0,14.05,Synthetic AP Practice Data,True
+2021,Vizianagaram,kharif,paddy,1150.9,23.11,Synthetic AP Practice Data,True
+2021,Vizianagaram,kharif,cotton,1150.9,7.34,Synthetic AP Practice Data,True
+2021,Vizianagaram,kharif,maize,1150.9,16.1,Synthetic AP Practice Data,True
+2021,Vizianagaram,kharif,groundnut,1150.9,4.88,Synthetic AP Practice Data,True
+2021,Vizianagaram,kharif,chilli,1150.9,10.2,Synthetic AP Practice Data,True
+2021,Vizianagaram,rabi,paddy,897.1,20.03,Synthetic AP Practice Data,True
+2021,Vizianagaram,rabi,cotton,897.1,8.09,Synthetic AP Practice Data,True
+2021,Vizianagaram,rabi,maize,897.1,19.41,Synthetic AP Practice Data,True
+2021,Vizianagaram,rabi,groundnut,897.1,7.2,Synthetic AP Practice Data,True
+2021,Vizianagaram,rabi,chilli,897.1,12.46,Synthetic AP Practice Data,True
+2021,West Godavari,kharif,paddy,1043.5,26.84,Synthetic AP Practice Data,True
+2021,West Godavari,kharif,cotton,1043.5,7.26,Synthetic AP Practice Data,True
+2021,West Godavari,kharif,maize,1043.5,19.81,Synthetic AP Practice Data,True
+2021,West Godavari,kharif,groundnut,1043.5,5.85,Synthetic AP Practice Data,True
+2021,West Godavari,kharif,chilli,1043.5,12.15,Synthetic AP Practice Data,True
+2021,West Godavari,rabi,paddy,822.7,19.7,Synthetic AP Practice Data,True
+2021,West Godavari,rabi,cotton,822.7,9.45,Synthetic AP Practice Data,True
+2021,West Godavari,rabi,maize,822.7,26.01,Synthetic AP Practice Data,True
+2021,West Godavari,rabi,groundnut,822.7,8.01,Synthetic AP Practice Data,True
+2021,West Godavari,rabi,chilli,822.7,13.07,Synthetic AP Practice Data,True
+2021,YSR Kadapa,kharif,paddy,712.3,16.84,Synthetic AP Practice Data,True
+2021,YSR Kadapa,kharif,cotton,712.3,10.85,Synthetic AP Practice Data,True
+2021,YSR Kadapa,kharif,maize,712.3,24.48,Synthetic AP Practice Data,True
+2021,YSR Kadapa,kharif,groundnut,712.3,8.88,Synthetic AP Practice Data,True
+2021,YSR Kadapa,kharif,chilli,712.3,14.32,Synthetic AP Practice Data,True
+2021,YSR Kadapa,rabi,paddy,448.1,12.88,Synthetic AP Practice Data,True
+2021,YSR Kadapa,rabi,cotton,448.1,7.34,Synthetic AP Practice Data,True
+2021,YSR Kadapa,rabi,maize,448.1,17.44,Synthetic AP Practice Data,True
+2021,YSR Kadapa,rabi,groundnut,448.1,8.54,Synthetic AP Practice Data,True
+2021,YSR Kadapa,rabi,chilli,448.1,10.29,Synthetic AP Practice Data,True
+2022,Anantapuramu,kharif,paddy,491.5,12.33,Synthetic AP Practice Data,True
+2022,Anantapuramu,kharif,cotton,491.5,7.43,Synthetic AP Practice Data,True
+2022,Anantapuramu,kharif,maize,491.5,16.0,Synthetic AP Practice Data,True
+2022,Anantapuramu,kharif,groundnut,491.5,8.96,Synthetic AP Practice Data,True
+2022,Anantapuramu,kharif,chilli,491.5,12.88,Synthetic AP Practice Data,True
+2022,Anantapuramu,rabi,paddy,531.4,12.73,Synthetic AP Practice Data,True
+2022,Anantapuramu,rabi,cotton,531.4,8.81,Synthetic AP Practice Data,True
+2022,Anantapuramu,rabi,maize,531.4,21.13,Synthetic AP Practice Data,True
+2022,Anantapuramu,rabi,groundnut,531.4,8.57,Synthetic AP Practice Data,True
+2022,Anantapuramu,rabi,chilli,531.4,12.05,Synthetic AP Practice Data,True
+2022,Annamayya,kharif,paddy,489.3,13.65,Synthetic AP Practice Data,True
+2022,Annamayya,kharif,cotton,489.3,7.41,Synthetic AP Practice Data,True
+2022,Annamayya,kharif,maize,489.3,18.55,Synthetic AP Practice Data,True
+2022,Annamayya,kharif,groundnut,489.3,7.57,Synthetic AP Practice Data,True
+2022,Annamayya,kharif,chilli,489.3,11.84,Synthetic AP Practice Data,True
+2022,Annamayya,rabi,paddy,586.9,14.77,Synthetic AP Practice Data,True
+2022,Annamayya,rabi,cotton,586.9,8.18,Synthetic AP Practice Data,True
+2022,Annamayya,rabi,maize,586.9,17.34,Synthetic AP Practice Data,True
+2022,Annamayya,rabi,groundnut,586.9,9.14,Synthetic AP Practice Data,True
+2022,Annamayya,rabi,chilli,586.9,12.18,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,kharif,paddy,1132.7,25.05,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,kharif,cotton,1132.7,6.69,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,kharif,maize,1132.7,16.48,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,kharif,groundnut,1132.7,5.11,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,kharif,chilli,1132.7,11.37,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,rabi,paddy,978.9,24.32,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,rabi,cotton,978.9,8.65,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,rabi,maize,978.9,19.45,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,rabi,groundnut,978.9,6.61,Synthetic AP Practice Data,True
+2022,Alluri Sitharama Raju,rabi,chilli,978.9,12.75,Synthetic AP Practice Data,True
+2022,Anakapalli,kharif,paddy,1035.4,26.61,Synthetic AP Practice Data,True
+2022,Anakapalli,kharif,cotton,1035.4,7.36,Synthetic AP Practice Data,True
+2022,Anakapalli,kharif,maize,1035.4,20.65,Synthetic AP Practice Data,True
+2022,Anakapalli,kharif,groundnut,1035.4,6.36,Synthetic AP Practice Data,True
+2022,Anakapalli,kharif,chilli,1035.4,9.45,Synthetic AP Practice Data,True
+2022,Anakapalli,rabi,paddy,890.7,17.73,Synthetic AP Practice Data,True
+2022,Anakapalli,rabi,cotton,890.7,8.7,Synthetic AP Practice Data,True
+2022,Anakapalli,rabi,maize,890.7,24.75,Synthetic AP Practice Data,True
+2022,Anakapalli,rabi,groundnut,890.7,7.17,Synthetic AP Practice Data,True
+2022,Anakapalli,rabi,chilli,890.7,12.38,Synthetic AP Practice Data,True
+2022,Bapatla,kharif,paddy,806.1,22.09,Synthetic AP Practice Data,True
+2022,Bapatla,kharif,cotton,806.1,8.53,Synthetic AP Practice Data,True
+2022,Bapatla,kharif,maize,806.1,26.91,Synthetic AP Practice Data,True
+2022,Bapatla,kharif,groundnut,806.1,8.01,Synthetic AP Practice Data,True
+2022,Bapatla,kharif,chilli,806.1,13.67,Synthetic AP Practice Data,True
+2022,Bapatla,rabi,paddy,599.8,14.79,Synthetic AP Practice Data,True
+2022,Bapatla,rabi,cotton,599.8,9.55,Synthetic AP Practice Data,True
+2022,Bapatla,rabi,maize,599.8,21.77,Synthetic AP Practice Data,True
+2022,Bapatla,rabi,groundnut,599.8,8.29,Synthetic AP Practice Data,True
+2022,Bapatla,rabi,chilli,599.8,12.51,Synthetic AP Practice Data,True
+2022,Chittoor,kharif,paddy,748.0,21.04,Synthetic AP Practice Data,True
+2022,Chittoor,kharif,cotton,748.0,9.36,Synthetic AP Practice Data,True
+2022,Chittoor,kharif,maize,748.0,26.62,Synthetic AP Practice Data,True
+2022,Chittoor,kharif,groundnut,748.0,8.5,Synthetic AP Practice Data,True
+2022,Chittoor,kharif,chilli,748.0,13.63,Synthetic AP Practice Data,True
+2022,Chittoor,rabi,paddy,533.3,13.6,Synthetic AP Practice Data,True
+2022,Chittoor,rabi,cotton,533.3,7.65,Synthetic AP Practice Data,True
+2022,Chittoor,rabi,maize,533.3,19.38,Synthetic AP Practice Data,True
+2022,Chittoor,rabi,groundnut,533.3,8.11,Synthetic AP Practice Data,True
+2022,Chittoor,rabi,chilli,533.3,10.16,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1103.9,21.79,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1103.9,6.79,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,kharif,maize,1103.9,17.27,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1103.9,5.22,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1103.9,12.5,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,rabi,paddy,826.2,21.43,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,rabi,cotton,826.2,8.47,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,rabi,maize,826.2,23.38,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,826.2,7.99,Synthetic AP Practice Data,True
+2022,Dr. B.R. Ambedkar Konaseema,rabi,chilli,826.2,13.6,Synthetic AP Practice Data,True
+2022,East Godavari,kharif,paddy,1206.3,20.7,Synthetic AP Practice Data,True
+2022,East Godavari,kharif,cotton,1206.3,6.12,Synthetic AP Practice Data,True
+2022,East Godavari,kharif,maize,1206.3,15.55,Synthetic AP Practice Data,True
+2022,East Godavari,kharif,groundnut,1206.3,4.76,Synthetic AP Practice Data,True
+2022,East Godavari,kharif,chilli,1206.3,9.17,Synthetic AP Practice Data,True
+2022,East Godavari,rabi,paddy,780.7,19.7,Synthetic AP Practice Data,True
+2022,East Godavari,rabi,cotton,780.7,9.56,Synthetic AP Practice Data,True
+2022,East Godavari,rabi,maize,780.7,25.49,Synthetic AP Practice Data,True
+2022,East Godavari,rabi,groundnut,780.7,8.39,Synthetic AP Practice Data,True
+2022,East Godavari,rabi,chilli,780.7,15.16,Synthetic AP Practice Data,True
+2022,Eluru,kharif,paddy,979.1,25.92,Synthetic AP Practice Data,True
+2022,Eluru,kharif,cotton,979.1,8.16,Synthetic AP Practice Data,True
+2022,Eluru,kharif,maize,979.1,20.71,Synthetic AP Practice Data,True
+2022,Eluru,kharif,groundnut,979.1,6.65,Synthetic AP Practice Data,True
+2022,Eluru,kharif,chilli,979.1,14.12,Synthetic AP Practice Data,True
+2022,Eluru,rabi,paddy,607.1,16.95,Synthetic AP Practice Data,True
+2022,Eluru,rabi,cotton,607.1,7.87,Synthetic AP Practice Data,True
+2022,Eluru,rabi,maize,607.1,21.18,Synthetic AP Practice Data,True
+2022,Eluru,rabi,groundnut,607.1,10.53,Synthetic AP Practice Data,True
+2022,Eluru,rabi,chilli,607.1,13.41,Synthetic AP Practice Data,True
+2022,Guntur,kharif,paddy,876.2,21.34,Synthetic AP Practice Data,True
+2022,Guntur,kharif,cotton,876.2,9.24,Synthetic AP Practice Data,True
+2022,Guntur,kharif,maize,876.2,23.0,Synthetic AP Practice Data,True
+2022,Guntur,kharif,groundnut,876.2,7.04,Synthetic AP Practice Data,True
+2022,Guntur,kharif,chilli,876.2,13.7,Synthetic AP Practice Data,True
+2022,Guntur,rabi,paddy,638.0,15.89,Synthetic AP Practice Data,True
+2022,Guntur,rabi,cotton,638.0,8.82,Synthetic AP Practice Data,True
+2022,Guntur,rabi,maize,638.0,19.49,Synthetic AP Practice Data,True
+2022,Guntur,rabi,groundnut,638.0,9.7,Synthetic AP Practice Data,True
+2022,Guntur,rabi,chilli,638.0,13.89,Synthetic AP Practice Data,True
+2022,Kakinada,kharif,paddy,1132.0,25.94,Synthetic AP Practice Data,True
+2022,Kakinada,kharif,cotton,1132.0,6.96,Synthetic AP Practice Data,True
+2022,Kakinada,kharif,maize,1132.0,18.32,Synthetic AP Practice Data,True
+2022,Kakinada,kharif,groundnut,1132.0,5.43,Synthetic AP Practice Data,True
+2022,Kakinada,kharif,chilli,1132.0,10.52,Synthetic AP Practice Data,True
+2022,Kakinada,rabi,paddy,748.8,22.3,Synthetic AP Practice Data,True
+2022,Kakinada,rabi,cotton,748.8,10.02,Synthetic AP Practice Data,True
+2022,Kakinada,rabi,maize,748.8,22.84,Synthetic AP Practice Data,True
+2022,Kakinada,rabi,groundnut,748.8,8.78,Synthetic AP Practice Data,True
+2022,Kakinada,rabi,chilli,748.8,15.11,Synthetic AP Practice Data,True
+2022,Krishna,kharif,paddy,856.5,23.47,Synthetic AP Practice Data,True
+2022,Krishna,kharif,cotton,856.5,9.33,Synthetic AP Practice Data,True
+2022,Krishna,kharif,maize,856.5,21.98,Synthetic AP Practice Data,True
+2022,Krishna,kharif,groundnut,856.5,8.25,Synthetic AP Practice Data,True
+2022,Krishna,kharif,chilli,856.5,14.87,Synthetic AP Practice Data,True
+2022,Krishna,rabi,paddy,592.7,17.72,Synthetic AP Practice Data,True
+2022,Krishna,rabi,cotton,592.7,9.35,Synthetic AP Practice Data,True
+2022,Krishna,rabi,maize,592.7,20.54,Synthetic AP Practice Data,True
+2022,Krishna,rabi,groundnut,592.7,10.41,Synthetic AP Practice Data,True
+2022,Krishna,rabi,chilli,592.7,12.92,Synthetic AP Practice Data,True
+2022,Kurnool,kharif,paddy,637.3,16.0,Synthetic AP Practice Data,True
+2022,Kurnool,kharif,cotton,637.3,9.72,Synthetic AP Practice Data,True
+2022,Kurnool,kharif,maize,637.3,22.24,Synthetic AP Practice Data,True
+2022,Kurnool,kharif,groundnut,637.3,9.46,Synthetic AP Practice Data,True
+2022,Kurnool,kharif,chilli,637.3,12.63,Synthetic AP Practice Data,True
+2022,Kurnool,rabi,paddy,473.1,12.97,Synthetic AP Practice Data,True
+2022,Kurnool,rabi,cotton,473.1,7.13,Synthetic AP Practice Data,True
+2022,Kurnool,rabi,maize,473.1,16.1,Synthetic AP Practice Data,True
+2022,Kurnool,rabi,groundnut,473.1,8.7,Synthetic AP Practice Data,True
+2022,Kurnool,rabi,chilli,473.1,9.15,Synthetic AP Practice Data,True
+2022,Nandyal,kharif,paddy,689.5,17.36,Synthetic AP Practice Data,True
+2022,Nandyal,kharif,cotton,689.5,10.71,Synthetic AP Practice Data,True
+2022,Nandyal,kharif,maize,689.5,21.88,Synthetic AP Practice Data,True
+2022,Nandyal,kharif,groundnut,689.5,9.43,Synthetic AP Practice Data,True
+2022,Nandyal,kharif,chilli,689.5,13.67,Synthetic AP Practice Data,True
+2022,Nandyal,rabi,paddy,493.2,14.19,Synthetic AP Practice Data,True
+2022,Nandyal,rabi,cotton,493.2,7.78,Synthetic AP Practice Data,True
+2022,Nandyal,rabi,maize,493.2,19.66,Synthetic AP Practice Data,True
+2022,Nandyal,rabi,groundnut,493.2,7.94,Synthetic AP Practice Data,True
+2022,Nandyal,rabi,chilli,493.2,11.69,Synthetic AP Practice Data,True
+2022,NTR,kharif,paddy,1037.7,27.07,Synthetic AP Practice Data,True
+2022,NTR,kharif,cotton,1037.7,8.81,Synthetic AP Practice Data,True
+2022,NTR,kharif,maize,1037.7,18.83,Synthetic AP Practice Data,True
+2022,NTR,kharif,groundnut,1037.7,5.52,Synthetic AP Practice Data,True
+2022,NTR,kharif,chilli,1037.7,11.02,Synthetic AP Practice Data,True
+2022,NTR,rabi,paddy,746.7,19.93,Synthetic AP Practice Data,True
+2022,NTR,rabi,cotton,746.7,10.4,Synthetic AP Practice Data,True
+2022,NTR,rabi,maize,746.7,22.03,Synthetic AP Practice Data,True
+2022,NTR,rabi,groundnut,746.7,8.99,Synthetic AP Practice Data,True
+2022,NTR,rabi,chilli,746.7,13.55,Synthetic AP Practice Data,True
+2022,Palnadu,kharif,paddy,870.1,26.48,Synthetic AP Practice Data,True
+2022,Palnadu,kharif,cotton,870.1,9.51,Synthetic AP Practice Data,True
+2022,Palnadu,kharif,maize,870.1,24.5,Synthetic AP Practice Data,True
+2022,Palnadu,kharif,groundnut,870.1,7.25,Synthetic AP Practice Data,True
+2022,Palnadu,kharif,chilli,870.1,12.28,Synthetic AP Practice Data,True
+2022,Palnadu,rabi,paddy,489.9,12.39,Synthetic AP Practice Data,True
+2022,Palnadu,rabi,cotton,489.9,7.2,Synthetic AP Practice Data,True
+2022,Palnadu,rabi,maize,489.9,20.52,Synthetic AP Practice Data,True
+2022,Palnadu,rabi,groundnut,489.9,8.67,Synthetic AP Practice Data,True
+2022,Palnadu,rabi,chilli,489.9,11.71,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,kharif,paddy,1160.6,23.36,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,kharif,cotton,1160.6,7.11,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,kharif,maize,1160.6,17.17,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,kharif,groundnut,1160.6,5.27,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,kharif,chilli,1160.6,10.07,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,rabi,paddy,824.3,18.96,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,rabi,cotton,824.3,8.35,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,rabi,maize,824.3,24.09,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,rabi,groundnut,824.3,7.92,Synthetic AP Practice Data,True
+2022,Parvathipuram Manyam,rabi,chilli,824.3,13.35,Synthetic AP Practice Data,True
+2022,Prakasam,kharif,paddy,786.7,20.25,Synthetic AP Practice Data,True
+2022,Prakasam,kharif,cotton,786.7,8.51,Synthetic AP Practice Data,True
+2022,Prakasam,kharif,maize,786.7,23.19,Synthetic AP Practice Data,True
+2022,Prakasam,kharif,groundnut,786.7,8.44,Synthetic AP Practice Data,True
+2022,Prakasam,kharif,chilli,786.7,15.58,Synthetic AP Practice Data,True
+2022,Prakasam,rabi,paddy,459.2,12.86,Synthetic AP Practice Data,True
+2022,Prakasam,rabi,cotton,459.2,8.29,Synthetic AP Practice Data,True
+2022,Prakasam,rabi,maize,459.2,18.6,Synthetic AP Practice Data,True
+2022,Prakasam,rabi,groundnut,459.2,8.2,Synthetic AP Practice Data,True
+2022,Prakasam,rabi,chilli,459.2,10.64,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,kharif,paddy,920.2,23.97,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,kharif,cotton,920.2,8.94,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,kharif,maize,920.2,23.44,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,kharif,groundnut,920.2,7.15,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,kharif,chilli,920.2,14.17,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,rabi,paddy,714.6,19.55,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,rabi,cotton,714.6,10.65,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,rabi,maize,714.6,21.9,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,rabi,groundnut,714.6,7.69,Synthetic AP Practice Data,True
+2022,Sri Potti Sriramulu Nellore,rabi,chilli,714.6,15.95,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,kharif,paddy,594.4,13.9,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,kharif,cotton,594.4,8.51,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,kharif,maize,594.4,21.7,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,kharif,groundnut,594.4,9.19,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,kharif,chilli,594.4,12.34,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,rabi,paddy,543.5,13.56,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,rabi,cotton,543.5,8.02,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,rabi,maize,543.5,19.77,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,rabi,groundnut,543.5,9.2,Synthetic AP Practice Data,True
+2022,Sri Sathya Sai,rabi,chilli,543.5,12.54,Synthetic AP Practice Data,True
+2022,Srikakulam,kharif,paddy,1246.6,21.99,Synthetic AP Practice Data,True
+2022,Srikakulam,kharif,cotton,1246.6,6.09,Synthetic AP Practice Data,True
+2022,Srikakulam,kharif,maize,1246.6,15.06,Synthetic AP Practice Data,True
+2022,Srikakulam,kharif,groundnut,1246.6,4.39,Synthetic AP Practice Data,True
+2022,Srikakulam,kharif,chilli,1246.6,9.14,Synthetic AP Practice Data,True
+2022,Srikakulam,rabi,paddy,855.6,22.91,Synthetic AP Practice Data,True
+2022,Srikakulam,rabi,cotton,855.6,9.77,Synthetic AP Practice Data,True
+2022,Srikakulam,rabi,maize,855.6,23.93,Synthetic AP Practice Data,True
+2022,Srikakulam,rabi,groundnut,855.6,7.19,Synthetic AP Practice Data,True
+2022,Srikakulam,rabi,chilli,855.6,14.32,Synthetic AP Practice Data,True
+2022,Tirupati,kharif,paddy,917.3,23.46,Synthetic AP Practice Data,True
+2022,Tirupati,kharif,cotton,917.3,10.21,Synthetic AP Practice Data,True
+2022,Tirupati,kharif,maize,917.3,21.69,Synthetic AP Practice Data,True
+2022,Tirupati,kharif,groundnut,917.3,7.32,Synthetic AP Practice Data,True
+2022,Tirupati,kharif,chilli,917.3,14.44,Synthetic AP Practice Data,True
+2022,Tirupati,rabi,paddy,671.7,20.43,Synthetic AP Practice Data,True
+2022,Tirupati,rabi,cotton,671.7,9.39,Synthetic AP Practice Data,True
+2022,Tirupati,rabi,maize,671.7,22.78,Synthetic AP Practice Data,True
+2022,Tirupati,rabi,groundnut,671.7,8.65,Synthetic AP Practice Data,True
+2022,Tirupati,rabi,chilli,671.7,13.48,Synthetic AP Practice Data,True
+2022,Visakhapatnam,kharif,paddy,1123.6,25.94,Synthetic AP Practice Data,True
+2022,Visakhapatnam,kharif,cotton,1123.6,7.15,Synthetic AP Practice Data,True
+2022,Visakhapatnam,kharif,maize,1123.6,19.6,Synthetic AP Practice Data,True
+2022,Visakhapatnam,kharif,groundnut,1123.6,5.36,Synthetic AP Practice Data,True
+2022,Visakhapatnam,kharif,chilli,1123.6,10.45,Synthetic AP Practice Data,True
+2022,Visakhapatnam,rabi,paddy,1048.9,26.86,Synthetic AP Practice Data,True
+2022,Visakhapatnam,rabi,cotton,1048.9,7.28,Synthetic AP Practice Data,True
+2022,Visakhapatnam,rabi,maize,1048.9,18.69,Synthetic AP Practice Data,True
+2022,Visakhapatnam,rabi,groundnut,1048.9,5.62,Synthetic AP Practice Data,True
+2022,Visakhapatnam,rabi,chilli,1048.9,12.46,Synthetic AP Practice Data,True
+2022,Vizianagaram,kharif,paddy,1095.4,25.35,Synthetic AP Practice Data,True
+2022,Vizianagaram,kharif,cotton,1095.4,7.21,Synthetic AP Practice Data,True
+2022,Vizianagaram,kharif,maize,1095.4,19.58,Synthetic AP Practice Data,True
+2022,Vizianagaram,kharif,groundnut,1095.4,5.29,Synthetic AP Practice Data,True
+2022,Vizianagaram,kharif,chilli,1095.4,10.24,Synthetic AP Practice Data,True
+2022,Vizianagaram,rabi,paddy,834.9,22.16,Synthetic AP Practice Data,True
+2022,Vizianagaram,rabi,cotton,834.9,9.81,Synthetic AP Practice Data,True
+2022,Vizianagaram,rabi,maize,834.9,22.93,Synthetic AP Practice Data,True
+2022,Vizianagaram,rabi,groundnut,834.9,8.17,Synthetic AP Practice Data,True
+2022,Vizianagaram,rabi,chilli,834.9,13.77,Synthetic AP Practice Data,True
+2022,West Godavari,kharif,paddy,1030.5,24.02,Synthetic AP Practice Data,True
+2022,West Godavari,kharif,cotton,1030.5,8.54,Synthetic AP Practice Data,True
+2022,West Godavari,kharif,maize,1030.5,20.93,Synthetic AP Practice Data,True
+2022,West Godavari,kharif,groundnut,1030.5,6.43,Synthetic AP Practice Data,True
+2022,West Godavari,kharif,chilli,1030.5,12.98,Synthetic AP Practice Data,True
+2022,West Godavari,rabi,paddy,1044.8,22.93,Synthetic AP Practice Data,True
+2022,West Godavari,rabi,cotton,1044.8,7.3,Synthetic AP Practice Data,True
+2022,West Godavari,rabi,maize,1044.8,18.88,Synthetic AP Practice Data,True
+2022,West Godavari,rabi,groundnut,1044.8,5.69,Synthetic AP Practice Data,True
+2022,West Godavari,rabi,chilli,1044.8,10.86,Synthetic AP Practice Data,True
+2022,YSR Kadapa,kharif,paddy,621.5,15.02,Synthetic AP Practice Data,True
+2022,YSR Kadapa,kharif,cotton,621.5,9.41,Synthetic AP Practice Data,True
+2022,YSR Kadapa,kharif,maize,621.5,21.26,Synthetic AP Practice Data,True
+2022,YSR Kadapa,kharif,groundnut,621.5,9.9,Synthetic AP Practice Data,True
+2022,YSR Kadapa,kharif,chilli,621.5,13.62,Synthetic AP Practice Data,True
+2022,YSR Kadapa,rabi,paddy,525.3,13.85,Synthetic AP Practice Data,True
+2022,YSR Kadapa,rabi,cotton,525.3,9.57,Synthetic AP Practice Data,True
+2022,YSR Kadapa,rabi,maize,525.3,19.39,Synthetic AP Practice Data,True
+2022,YSR Kadapa,rabi,groundnut,525.3,7.65,Synthetic AP Practice Data,True
+2022,YSR Kadapa,rabi,chilli,525.3,11.05,Synthetic AP Practice Data,True
+2023,Anantapuramu,kharif,paddy,384.7,11.95,Synthetic AP Practice Data,True
+2023,Anantapuramu,kharif,cotton,384.7,7.1,Synthetic AP Practice Data,True
+2023,Anantapuramu,kharif,maize,384.7,15.7,Synthetic AP Practice Data,True
+2023,Anantapuramu,kharif,groundnut,384.7,8.82,Synthetic AP Practice Data,True
+2023,Anantapuramu,kharif,chilli,384.7,10.54,Synthetic AP Practice Data,True
+2023,Anantapuramu,rabi,paddy,465.0,12.18,Synthetic AP Practice Data,True
+2023,Anantapuramu,rabi,cotton,465.0,7.34,Synthetic AP Practice Data,True
+2023,Anantapuramu,rabi,maize,465.0,18.06,Synthetic AP Practice Data,True
+2023,Anantapuramu,rabi,groundnut,465.0,8.52,Synthetic AP Practice Data,True
+2023,Anantapuramu,rabi,chilli,465.0,9.77,Synthetic AP Practice Data,True
+2023,Annamayya,kharif,paddy,662.9,17.61,Synthetic AP Practice Data,True
+2023,Annamayya,kharif,cotton,662.9,9.56,Synthetic AP Practice Data,True
+2023,Annamayya,kharif,maize,662.9,21.11,Synthetic AP Practice Data,True
+2023,Annamayya,kharif,groundnut,662.9,9.01,Synthetic AP Practice Data,True
+2023,Annamayya,kharif,chilli,662.9,13.72,Synthetic AP Practice Data,True
+2023,Annamayya,rabi,paddy,498.2,14.38,Synthetic AP Practice Data,True
+2023,Annamayya,rabi,cotton,498.2,8.82,Synthetic AP Practice Data,True
+2023,Annamayya,rabi,maize,498.2,18.36,Synthetic AP Practice Data,True
+2023,Annamayya,rabi,groundnut,498.2,8.42,Synthetic AP Practice Data,True
+2023,Annamayya,rabi,chilli,498.2,12.04,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,kharif,paddy,1338.0,19.27,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,kharif,cotton,1338.0,5.41,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,kharif,maize,1338.0,14.45,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,kharif,groundnut,1338.0,4.77,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,kharif,chilli,1338.0,8.95,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,rabi,paddy,839.3,21.68,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,rabi,cotton,839.3,9.69,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,rabi,maize,839.3,24.38,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,rabi,groundnut,839.3,7.51,Synthetic AP Practice Data,True
+2023,Alluri Sitharama Raju,rabi,chilli,839.3,13.15,Synthetic AP Practice Data,True
+2023,Anakapalli,kharif,paddy,1088.8,24.25,Synthetic AP Practice Data,True
+2023,Anakapalli,kharif,cotton,1088.8,7.45,Synthetic AP Practice Data,True
+2023,Anakapalli,kharif,maize,1088.8,17.97,Synthetic AP Practice Data,True
+2023,Anakapalli,kharif,groundnut,1088.8,5.32,Synthetic AP Practice Data,True
+2023,Anakapalli,kharif,chilli,1088.8,11.5,Synthetic AP Practice Data,True
+2023,Anakapalli,rabi,paddy,791.9,21.4,Synthetic AP Practice Data,True
+2023,Anakapalli,rabi,cotton,791.9,11.66,Synthetic AP Practice Data,True
+2023,Anakapalli,rabi,maize,791.9,25.73,Synthetic AP Practice Data,True
+2023,Anakapalli,rabi,groundnut,791.9,8.55,Synthetic AP Practice Data,True
+2023,Anakapalli,rabi,chilli,791.9,14.15,Synthetic AP Practice Data,True
+2023,Bapatla,kharif,paddy,787.7,22.74,Synthetic AP Practice Data,True
+2023,Bapatla,kharif,cotton,787.7,9.5,Synthetic AP Practice Data,True
+2023,Bapatla,kharif,maize,787.7,23.31,Synthetic AP Practice Data,True
+2023,Bapatla,kharif,groundnut,787.7,8.28,Synthetic AP Practice Data,True
+2023,Bapatla,kharif,chilli,787.7,15.27,Synthetic AP Practice Data,True
+2023,Bapatla,rabi,paddy,569.5,15.11,Synthetic AP Practice Data,True
+2023,Bapatla,rabi,cotton,569.5,9.61,Synthetic AP Practice Data,True
+2023,Bapatla,rabi,maize,569.5,19.17,Synthetic AP Practice Data,True
+2023,Bapatla,rabi,groundnut,569.5,8.39,Synthetic AP Practice Data,True
+2023,Bapatla,rabi,chilli,569.5,13.47,Synthetic AP Practice Data,True
+2023,Chittoor,kharif,paddy,876.8,21.55,Synthetic AP Practice Data,True
+2023,Chittoor,kharif,cotton,876.8,8.31,Synthetic AP Practice Data,True
+2023,Chittoor,kharif,maize,876.8,22.48,Synthetic AP Practice Data,True
+2023,Chittoor,kharif,groundnut,876.8,7.52,Synthetic AP Practice Data,True
+2023,Chittoor,kharif,chilli,876.8,15.32,Synthetic AP Practice Data,True
+2023,Chittoor,rabi,paddy,499.1,13.73,Synthetic AP Practice Data,True
+2023,Chittoor,rabi,cotton,499.1,8.6,Synthetic AP Practice Data,True
+2023,Chittoor,rabi,maize,499.1,15.64,Synthetic AP Practice Data,True
+2023,Chittoor,rabi,groundnut,499.1,9.33,Synthetic AP Practice Data,True
+2023,Chittoor,rabi,chilli,499.1,10.72,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1171.5,24.13,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1171.5,7.15,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,kharif,maize,1171.5,17.87,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1171.5,4.22,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1171.5,9.64,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,rabi,paddy,833.9,21.24,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,rabi,cotton,833.9,10.06,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,rabi,maize,833.9,26.03,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,833.9,8.25,Synthetic AP Practice Data,True
+2023,Dr. B.R. Ambedkar Konaseema,rabi,chilli,833.9,14.52,Synthetic AP Practice Data,True
+2023,East Godavari,kharif,paddy,944.6,23.32,Synthetic AP Practice Data,True
+2023,East Godavari,kharif,cotton,944.6,8.98,Synthetic AP Practice Data,True
+2023,East Godavari,kharif,maize,944.6,20.52,Synthetic AP Practice Data,True
+2023,East Godavari,kharif,groundnut,944.6,7.29,Synthetic AP Practice Data,True
+2023,East Godavari,kharif,chilli,944.6,14.1,Synthetic AP Practice Data,True
+2023,East Godavari,rabi,paddy,818.5,16.64,Synthetic AP Practice Data,True
+2023,East Godavari,rabi,cotton,818.5,8.99,Synthetic AP Practice Data,True
+2023,East Godavari,rabi,maize,818.5,28.31,Synthetic AP Practice Data,True
+2023,East Godavari,rabi,groundnut,818.5,7.74,Synthetic AP Practice Data,True
+2023,East Godavari,rabi,chilli,818.5,12.88,Synthetic AP Practice Data,True
+2023,Eluru,kharif,paddy,1137.3,24.53,Synthetic AP Practice Data,True
+2023,Eluru,kharif,cotton,1137.3,7.5,Synthetic AP Practice Data,True
+2023,Eluru,kharif,maize,1137.3,18.31,Synthetic AP Practice Data,True
+2023,Eluru,kharif,groundnut,1137.3,5.52,Synthetic AP Practice Data,True
+2023,Eluru,kharif,chilli,1137.3,10.93,Synthetic AP Practice Data,True
+2023,Eluru,rabi,paddy,800.7,24.08,Synthetic AP Practice Data,True
+2023,Eluru,rabi,cotton,800.7,10.72,Synthetic AP Practice Data,True
+2023,Eluru,rabi,maize,800.7,22.59,Synthetic AP Practice Data,True
+2023,Eluru,rabi,groundnut,800.7,8.45,Synthetic AP Practice Data,True
+2023,Eluru,rabi,chilli,800.7,16.41,Synthetic AP Practice Data,True
+2023,Guntur,kharif,paddy,974.3,24.03,Synthetic AP Practice Data,True
+2023,Guntur,kharif,cotton,974.3,9.14,Synthetic AP Practice Data,True
+2023,Guntur,kharif,maize,974.3,22.96,Synthetic AP Practice Data,True
+2023,Guntur,kharif,groundnut,974.3,7.94,Synthetic AP Practice Data,True
+2023,Guntur,kharif,chilli,974.3,12.18,Synthetic AP Practice Data,True
+2023,Guntur,rabi,paddy,571.0,15.14,Synthetic AP Practice Data,True
+2023,Guntur,rabi,cotton,571.0,8.56,Synthetic AP Practice Data,True
+2023,Guntur,rabi,maize,571.0,19.09,Synthetic AP Practice Data,True
+2023,Guntur,rabi,groundnut,571.0,7.51,Synthetic AP Practice Data,True
+2023,Guntur,rabi,chilli,571.0,12.27,Synthetic AP Practice Data,True
+2023,Kakinada,kharif,paddy,1145.1,23.49,Synthetic AP Practice Data,True
+2023,Kakinada,kharif,cotton,1145.1,7.82,Synthetic AP Practice Data,True
+2023,Kakinada,kharif,maize,1145.1,17.81,Synthetic AP Practice Data,True
+2023,Kakinada,kharif,groundnut,1145.1,5.76,Synthetic AP Practice Data,True
+2023,Kakinada,kharif,chilli,1145.1,10.75,Synthetic AP Practice Data,True
+2023,Kakinada,rabi,paddy,877.7,22.99,Synthetic AP Practice Data,True
+2023,Kakinada,rabi,cotton,877.7,10.23,Synthetic AP Practice Data,True
+2023,Kakinada,rabi,maize,877.7,23.79,Synthetic AP Practice Data,True
+2023,Kakinada,rabi,groundnut,877.7,7.81,Synthetic AP Practice Data,True
+2023,Kakinada,rabi,chilli,877.7,14.52,Synthetic AP Practice Data,True
+2023,Krishna,kharif,paddy,962.6,25.2,Synthetic AP Practice Data,True
+2023,Krishna,kharif,cotton,962.6,9.9,Synthetic AP Practice Data,True
+2023,Krishna,kharif,maize,962.6,21.41,Synthetic AP Practice Data,True
+2023,Krishna,kharif,groundnut,962.6,7.03,Synthetic AP Practice Data,True
+2023,Krishna,kharif,chilli,962.6,14.16,Synthetic AP Practice Data,True
+2023,Krishna,rabi,paddy,821.1,21.26,Synthetic AP Practice Data,True
+2023,Krishna,rabi,cotton,821.1,8.21,Synthetic AP Practice Data,True
+2023,Krishna,rabi,maize,821.1,25.85,Synthetic AP Practice Data,True
+2023,Krishna,rabi,groundnut,821.1,6.78,Synthetic AP Practice Data,True
+2023,Krishna,rabi,chilli,821.1,16.45,Synthetic AP Practice Data,True
+2023,Kurnool,kharif,paddy,656.1,18.66,Synthetic AP Practice Data,True
+2023,Kurnool,kharif,cotton,656.1,9.03,Synthetic AP Practice Data,True
+2023,Kurnool,kharif,maize,656.1,19.82,Synthetic AP Practice Data,True
+2023,Kurnool,kharif,groundnut,656.1,9.59,Synthetic AP Practice Data,True
+2023,Kurnool,kharif,chilli,656.1,13.77,Synthetic AP Practice Data,True
+2023,Kurnool,rabi,paddy,414.1,12.0,Synthetic AP Practice Data,True
+2023,Kurnool,rabi,cotton,414.1,8.87,Synthetic AP Practice Data,True
+2023,Kurnool,rabi,maize,414.1,17.87,Synthetic AP Practice Data,True
+2023,Kurnool,rabi,groundnut,414.1,8.57,Synthetic AP Practice Data,True
+2023,Kurnool,rabi,chilli,414.1,11.17,Synthetic AP Practice Data,True
+2023,Nandyal,kharif,paddy,810.5,20.72,Synthetic AP Practice Data,True
+2023,Nandyal,kharif,cotton,810.5,8.51,Synthetic AP Practice Data,True
+2023,Nandyal,kharif,maize,810.5,24.85,Synthetic AP Practice Data,True
+2023,Nandyal,kharif,groundnut,810.5,8.57,Synthetic AP Practice Data,True
+2023,Nandyal,kharif,chilli,810.5,14.04,Synthetic AP Practice Data,True
+2023,Nandyal,rabi,paddy,465.6,12.41,Synthetic AP Practice Data,True
+2023,Nandyal,rabi,cotton,465.6,8.73,Synthetic AP Practice Data,True
+2023,Nandyal,rabi,maize,465.6,18.97,Synthetic AP Practice Data,True
+2023,Nandyal,rabi,groundnut,465.6,8.8,Synthetic AP Practice Data,True
+2023,Nandyal,rabi,chilli,465.6,11.73,Synthetic AP Practice Data,True
+2023,NTR,kharif,paddy,946.5,24.47,Synthetic AP Practice Data,True
+2023,NTR,kharif,cotton,946.5,7.98,Synthetic AP Practice Data,True
+2023,NTR,kharif,maize,946.5,18.78,Synthetic AP Practice Data,True
+2023,NTR,kharif,groundnut,946.5,7.04,Synthetic AP Practice Data,True
+2023,NTR,kharif,chilli,946.5,13.53,Synthetic AP Practice Data,True
+2023,NTR,rabi,paddy,798.9,23.01,Synthetic AP Practice Data,True
+2023,NTR,rabi,cotton,798.9,11.16,Synthetic AP Practice Data,True
+2023,NTR,rabi,maize,798.9,23.62,Synthetic AP Practice Data,True
+2023,NTR,rabi,groundnut,798.9,8.01,Synthetic AP Practice Data,True
+2023,NTR,rabi,chilli,798.9,15.73,Synthetic AP Practice Data,True
+2023,Palnadu,kharif,paddy,1000.5,28.01,Synthetic AP Practice Data,True
+2023,Palnadu,kharif,cotton,1000.5,8.85,Synthetic AP Practice Data,True
+2023,Palnadu,kharif,maize,1000.5,20.41,Synthetic AP Practice Data,True
+2023,Palnadu,kharif,groundnut,1000.5,6.1,Synthetic AP Practice Data,True
+2023,Palnadu,kharif,chilli,1000.5,13.19,Synthetic AP Practice Data,True
+2023,Palnadu,rabi,paddy,442.6,12.3,Synthetic AP Practice Data,True
+2023,Palnadu,rabi,cotton,442.6,7.63,Synthetic AP Practice Data,True
+2023,Palnadu,rabi,maize,442.6,19.47,Synthetic AP Practice Data,True
+2023,Palnadu,rabi,groundnut,442.6,8.02,Synthetic AP Practice Data,True
+2023,Palnadu,rabi,chilli,442.6,9.07,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,kharif,paddy,1237.9,21.1,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,kharif,cotton,1237.9,6.06,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,kharif,maize,1237.9,15.64,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,kharif,groundnut,1237.9,4.41,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,kharif,chilli,1237.9,9.83,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,rabi,paddy,711.2,18.03,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,rabi,cotton,711.2,10.63,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,rabi,maize,711.2,22.44,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,rabi,groundnut,711.2,7.94,Synthetic AP Practice Data,True
+2023,Parvathipuram Manyam,rabi,chilli,711.2,15.22,Synthetic AP Practice Data,True
+2023,Prakasam,kharif,paddy,896.7,22.91,Synthetic AP Practice Data,True
+2023,Prakasam,kharif,cotton,896.7,7.9,Synthetic AP Practice Data,True
+2023,Prakasam,kharif,maize,896.7,24.43,Synthetic AP Practice Data,True
+2023,Prakasam,kharif,groundnut,896.7,6.53,Synthetic AP Practice Data,True
+2023,Prakasam,kharif,chilli,896.7,14.2,Synthetic AP Practice Data,True
+2023,Prakasam,rabi,paddy,484.5,12.38,Synthetic AP Practice Data,True
+2023,Prakasam,rabi,cotton,484.5,7.82,Synthetic AP Practice Data,True
+2023,Prakasam,rabi,maize,484.5,18.21,Synthetic AP Practice Data,True
+2023,Prakasam,rabi,groundnut,484.5,8.19,Synthetic AP Practice Data,True
+2023,Prakasam,rabi,chilli,484.5,11.97,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,kharif,paddy,937.6,25.57,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,kharif,cotton,937.6,8.96,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,kharif,maize,937.6,21.28,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,kharif,groundnut,937.6,6.61,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,kharif,chilli,937.6,11.81,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,rabi,paddy,733.2,18.74,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,rabi,cotton,733.2,8.63,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,rabi,maize,733.2,23.04,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,rabi,groundnut,733.2,8.21,Synthetic AP Practice Data,True
+2023,Sri Potti Sriramulu Nellore,rabi,chilli,733.2,16.48,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,kharif,paddy,408.2,10.73,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,kharif,cotton,408.2,7.95,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,kharif,maize,408.2,18.35,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,kharif,groundnut,408.2,7.52,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,kharif,chilli,408.2,10.01,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,rabi,paddy,468.9,10.98,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,rabi,cotton,468.9,6.9,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,rabi,maize,468.9,17.74,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,rabi,groundnut,468.9,9.36,Synthetic AP Practice Data,True
+2023,Sri Sathya Sai,rabi,chilli,468.9,10.94,Synthetic AP Practice Data,True
+2023,Srikakulam,kharif,paddy,1169.6,25.65,Synthetic AP Practice Data,True
+2023,Srikakulam,kharif,cotton,1169.6,7.65,Synthetic AP Practice Data,True
+2023,Srikakulam,kharif,maize,1169.6,16.55,Synthetic AP Practice Data,True
+2023,Srikakulam,kharif,groundnut,1169.6,5.07,Synthetic AP Practice Data,True
+2023,Srikakulam,kharif,chilli,1169.6,11.53,Synthetic AP Practice Data,True
+2023,Srikakulam,rabi,paddy,690.6,19.54,Synthetic AP Practice Data,True
+2023,Srikakulam,rabi,cotton,690.6,9.25,Synthetic AP Practice Data,True
+2023,Srikakulam,rabi,maize,690.6,23.16,Synthetic AP Practice Data,True
+2023,Srikakulam,rabi,groundnut,690.6,8.97,Synthetic AP Practice Data,True
+2023,Srikakulam,rabi,chilli,690.6,13.31,Synthetic AP Practice Data,True
+2023,Tirupati,kharif,paddy,826.6,21.78,Synthetic AP Practice Data,True
+2023,Tirupati,kharif,cotton,826.6,10.48,Synthetic AP Practice Data,True
+2023,Tirupati,kharif,maize,826.6,24.6,Synthetic AP Practice Data,True
+2023,Tirupati,kharif,groundnut,826.6,8.02,Synthetic AP Practice Data,True
+2023,Tirupati,kharif,chilli,826.6,15.44,Synthetic AP Practice Data,True
+2023,Tirupati,rabi,paddy,570.1,16.25,Synthetic AP Practice Data,True
+2023,Tirupati,rabi,cotton,570.1,9.36,Synthetic AP Practice Data,True
+2023,Tirupati,rabi,maize,570.1,24.04,Synthetic AP Practice Data,True
+2023,Tirupati,rabi,groundnut,570.1,9.06,Synthetic AP Practice Data,True
+2023,Tirupati,rabi,chilli,570.1,12.24,Synthetic AP Practice Data,True
+2023,Visakhapatnam,kharif,paddy,1173.1,25.04,Synthetic AP Practice Data,True
+2023,Visakhapatnam,kharif,cotton,1173.1,6.39,Synthetic AP Practice Data,True
+2023,Visakhapatnam,kharif,maize,1173.1,16.69,Synthetic AP Practice Data,True
+2023,Visakhapatnam,kharif,groundnut,1173.1,5.24,Synthetic AP Practice Data,True
+2023,Visakhapatnam,kharif,chilli,1173.1,9.59,Synthetic AP Practice Data,True
+2023,Visakhapatnam,rabi,paddy,753.0,19.79,Synthetic AP Practice Data,True
+2023,Visakhapatnam,rabi,cotton,753.0,11.2,Synthetic AP Practice Data,True
+2023,Visakhapatnam,rabi,maize,753.0,23.34,Synthetic AP Practice Data,True
+2023,Visakhapatnam,rabi,groundnut,753.0,7.49,Synthetic AP Practice Data,True
+2023,Visakhapatnam,rabi,chilli,753.0,13.08,Synthetic AP Practice Data,True
+2023,Vizianagaram,kharif,paddy,1010.4,23.25,Synthetic AP Practice Data,True
+2023,Vizianagaram,kharif,cotton,1010.4,8.03,Synthetic AP Practice Data,True
+2023,Vizianagaram,kharif,maize,1010.4,19.04,Synthetic AP Practice Data,True
+2023,Vizianagaram,kharif,groundnut,1010.4,6.11,Synthetic AP Practice Data,True
+2023,Vizianagaram,kharif,chilli,1010.4,11.7,Synthetic AP Practice Data,True
+2023,Vizianagaram,rabi,paddy,771.8,21.96,Synthetic AP Practice Data,True
+2023,Vizianagaram,rabi,cotton,771.8,10.78,Synthetic AP Practice Data,True
+2023,Vizianagaram,rabi,maize,771.8,24.82,Synthetic AP Practice Data,True
+2023,Vizianagaram,rabi,groundnut,771.8,8.17,Synthetic AP Practice Data,True
+2023,Vizianagaram,rabi,chilli,771.8,14.89,Synthetic AP Practice Data,True
+2023,West Godavari,kharif,paddy,1111.1,26.14,Synthetic AP Practice Data,True
+2023,West Godavari,kharif,cotton,1111.1,6.74,Synthetic AP Practice Data,True
+2023,West Godavari,kharif,maize,1111.1,18.59,Synthetic AP Practice Data,True
+2023,West Godavari,kharif,groundnut,1111.1,4.78,Synthetic AP Practice Data,True
+2023,West Godavari,kharif,chilli,1111.1,11.18,Synthetic AP Practice Data,True
+2023,West Godavari,rabi,paddy,850.0,21.48,Synthetic AP Practice Data,True
+2023,West Godavari,rabi,cotton,850.0,10.8,Synthetic AP Practice Data,True
+2023,West Godavari,rabi,maize,850.0,22.81,Synthetic AP Practice Data,True
+2023,West Godavari,rabi,groundnut,850.0,7.9,Synthetic AP Practice Data,True
+2023,West Godavari,rabi,chilli,850.0,14.49,Synthetic AP Practice Data,True
+2023,YSR Kadapa,kharif,paddy,640.5,16.94,Synthetic AP Practice Data,True
+2023,YSR Kadapa,kharif,cotton,640.5,9.57,Synthetic AP Practice Data,True
+2023,YSR Kadapa,kharif,maize,640.5,23.19,Synthetic AP Practice Data,True
+2023,YSR Kadapa,kharif,groundnut,640.5,10.47,Synthetic AP Practice Data,True
+2023,YSR Kadapa,kharif,chilli,640.5,13.59,Synthetic AP Practice Data,True
+2023,YSR Kadapa,rabi,paddy,545.5,14.15,Synthetic AP Practice Data,True
+2023,YSR Kadapa,rabi,cotton,545.5,9.09,Synthetic AP Practice Data,True
+2023,YSR Kadapa,rabi,maize,545.5,18.73,Synthetic AP Practice Data,True
+2023,YSR Kadapa,rabi,groundnut,545.5,9.79,Synthetic AP Practice Data,True
+2023,YSR Kadapa,rabi,chilli,545.5,14.22,Synthetic AP Practice Data,True
+2024,Anantapuramu,kharif,paddy,538.4,12.63,Synthetic AP Practice Data,True
+2024,Anantapuramu,kharif,cotton,538.4,8.35,Synthetic AP Practice Data,True
+2024,Anantapuramu,kharif,maize,538.4,21.62,Synthetic AP Practice Data,True
+2024,Anantapuramu,kharif,groundnut,538.4,9.51,Synthetic AP Practice Data,True
+2024,Anantapuramu,kharif,chilli,538.4,12.6,Synthetic AP Practice Data,True
+2024,Anantapuramu,rabi,paddy,491.8,14.3,Synthetic AP Practice Data,True
+2024,Anantapuramu,rabi,cotton,491.8,8.95,Synthetic AP Practice Data,True
+2024,Anantapuramu,rabi,maize,491.8,20.07,Synthetic AP Practice Data,True
+2024,Anantapuramu,rabi,groundnut,491.8,9.69,Synthetic AP Practice Data,True
+2024,Anantapuramu,rabi,chilli,491.8,12.05,Synthetic AP Practice Data,True
+2024,Annamayya,kharif,paddy,766.0,19.81,Synthetic AP Practice Data,True
+2024,Annamayya,kharif,cotton,766.0,10.05,Synthetic AP Practice Data,True
+2024,Annamayya,kharif,maize,766.0,27.99,Synthetic AP Practice Data,True
+2024,Annamayya,kharif,groundnut,766.0,8.73,Synthetic AP Practice Data,True
+2024,Annamayya,kharif,chilli,766.0,16.36,Synthetic AP Practice Data,True
+2024,Annamayya,rabi,paddy,501.4,13.48,Synthetic AP Practice Data,True
+2024,Annamayya,rabi,cotton,501.4,8.35,Synthetic AP Practice Data,True
+2024,Annamayya,rabi,maize,501.4,20.99,Synthetic AP Practice Data,True
+2024,Annamayya,rabi,groundnut,501.4,9.18,Synthetic AP Practice Data,True
+2024,Annamayya,rabi,chilli,501.4,10.46,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,kharif,paddy,1259.6,24.72,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,kharif,cotton,1259.6,5.84,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,kharif,maize,1259.6,13.52,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,kharif,groundnut,1259.6,5.02,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,kharif,chilli,1259.6,9.58,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,rabi,paddy,914.9,23.11,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,rabi,cotton,914.9,9.8,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,rabi,maize,914.9,22.31,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,rabi,groundnut,914.9,7.92,Synthetic AP Practice Data,True
+2024,Alluri Sitharama Raju,rabi,chilli,914.9,14.37,Synthetic AP Practice Data,True
+2024,Anakapalli,kharif,paddy,1103.2,25.9,Synthetic AP Practice Data,True
+2024,Anakapalli,kharif,cotton,1103.2,7.28,Synthetic AP Practice Data,True
+2024,Anakapalli,kharif,maize,1103.2,20.36,Synthetic AP Practice Data,True
+2024,Anakapalli,kharif,groundnut,1103.2,5.37,Synthetic AP Practice Data,True
+2024,Anakapalli,kharif,chilli,1103.2,9.99,Synthetic AP Practice Data,True
+2024,Anakapalli,rabi,paddy,836.0,22.84,Synthetic AP Practice Data,True
+2024,Anakapalli,rabi,cotton,836.0,10.18,Synthetic AP Practice Data,True
+2024,Anakapalli,rabi,maize,836.0,25.67,Synthetic AP Practice Data,True
+2024,Anakapalli,rabi,groundnut,836.0,7.83,Synthetic AP Practice Data,True
+2024,Anakapalli,rabi,chilli,836.0,15.74,Synthetic AP Practice Data,True
+2024,Bapatla,kharif,paddy,905.7,22.7,Synthetic AP Practice Data,True
+2024,Bapatla,kharif,cotton,905.7,9.0,Synthetic AP Practice Data,True
+2024,Bapatla,kharif,maize,905.7,26.7,Synthetic AP Practice Data,True
+2024,Bapatla,kharif,groundnut,905.7,6.51,Synthetic AP Practice Data,True
+2024,Bapatla,kharif,chilli,905.7,14.46,Synthetic AP Practice Data,True
+2024,Bapatla,rabi,paddy,495.7,13.82,Synthetic AP Practice Data,True
+2024,Bapatla,rabi,cotton,495.7,8.04,Synthetic AP Practice Data,True
+2024,Bapatla,rabi,maize,495.7,16.18,Synthetic AP Practice Data,True
+2024,Bapatla,rabi,groundnut,495.7,9.03,Synthetic AP Practice Data,True
+2024,Bapatla,rabi,chilli,495.7,11.49,Synthetic AP Practice Data,True
+2024,Chittoor,kharif,paddy,630.6,18.08,Synthetic AP Practice Data,True
+2024,Chittoor,kharif,cotton,630.6,10.49,Synthetic AP Practice Data,True
+2024,Chittoor,kharif,maize,630.6,24.26,Synthetic AP Practice Data,True
+2024,Chittoor,kharif,groundnut,630.6,10.01,Synthetic AP Practice Data,True
+2024,Chittoor,kharif,chilli,630.6,13.69,Synthetic AP Practice Data,True
+2024,Chittoor,rabi,paddy,723.8,21.52,Synthetic AP Practice Data,True
+2024,Chittoor,rabi,cotton,723.8,11.22,Synthetic AP Practice Data,True
+2024,Chittoor,rabi,maize,723.8,22.47,Synthetic AP Practice Data,True
+2024,Chittoor,rabi,groundnut,723.8,9.09,Synthetic AP Practice Data,True
+2024,Chittoor,rabi,chilli,723.8,15.37,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,kharif,paddy,968.1,25.79,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,kharif,cotton,968.1,9.99,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,kharif,maize,968.1,22.98,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,968.1,7.58,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,kharif,chilli,968.1,13.28,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,rabi,paddy,813.8,21.93,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,rabi,cotton,813.8,9.48,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,rabi,maize,813.8,23.73,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,813.8,8.92,Synthetic AP Practice Data,True
+2024,Dr. B.R. Ambedkar Konaseema,rabi,chilli,813.8,16.68,Synthetic AP Practice Data,True
+2024,East Godavari,kharif,paddy,1025.8,28.1,Synthetic AP Practice Data,True
+2024,East Godavari,kharif,cotton,1025.8,8.04,Synthetic AP Practice Data,True
+2024,East Godavari,kharif,maize,1025.8,21.19,Synthetic AP Practice Data,True
+2024,East Godavari,kharif,groundnut,1025.8,6.58,Synthetic AP Practice Data,True
+2024,East Godavari,kharif,chilli,1025.8,13.19,Synthetic AP Practice Data,True
+2024,East Godavari,rabi,paddy,814.3,23.48,Synthetic AP Practice Data,True
+2024,East Godavari,rabi,cotton,814.3,10.26,Synthetic AP Practice Data,True
+2024,East Godavari,rabi,maize,814.3,26.55,Synthetic AP Practice Data,True
+2024,East Godavari,rabi,groundnut,814.3,7.71,Synthetic AP Practice Data,True
+2024,East Godavari,rabi,chilli,814.3,17.51,Synthetic AP Practice Data,True
+2024,Eluru,kharif,paddy,1064.6,27.86,Synthetic AP Practice Data,True
+2024,Eluru,kharif,cotton,1064.6,6.86,Synthetic AP Practice Data,True
+2024,Eluru,kharif,maize,1064.6,18.69,Synthetic AP Practice Data,True
+2024,Eluru,kharif,groundnut,1064.6,6.57,Synthetic AP Practice Data,True
+2024,Eluru,kharif,chilli,1064.6,12.04,Synthetic AP Practice Data,True
+2024,Eluru,rabi,paddy,552.6,16.36,Synthetic AP Practice Data,True
+2024,Eluru,rabi,cotton,552.6,8.48,Synthetic AP Practice Data,True
+2024,Eluru,rabi,maize,552.6,22.22,Synthetic AP Practice Data,True
+2024,Eluru,rabi,groundnut,552.6,9.22,Synthetic AP Practice Data,True
+2024,Eluru,rabi,chilli,552.6,12.76,Synthetic AP Practice Data,True
+2024,Guntur,kharif,paddy,972.0,23.48,Synthetic AP Practice Data,True
+2024,Guntur,kharif,cotton,972.0,7.99,Synthetic AP Practice Data,True
+2024,Guntur,kharif,maize,972.0,21.61,Synthetic AP Practice Data,True
+2024,Guntur,kharif,groundnut,972.0,7.24,Synthetic AP Practice Data,True
+2024,Guntur,kharif,chilli,972.0,11.85,Synthetic AP Practice Data,True
+2024,Guntur,rabi,paddy,460.7,13.86,Synthetic AP Practice Data,True
+2024,Guntur,rabi,cotton,460.7,7.63,Synthetic AP Practice Data,True
+2024,Guntur,rabi,maize,460.7,17.66,Synthetic AP Practice Data,True
+2024,Guntur,rabi,groundnut,460.7,7.39,Synthetic AP Practice Data,True
+2024,Guntur,rabi,chilli,460.7,10.79,Synthetic AP Practice Data,True
+2024,Kakinada,kharif,paddy,1109.3,27.15,Synthetic AP Practice Data,True
+2024,Kakinada,kharif,cotton,1109.3,6.92,Synthetic AP Practice Data,True
+2024,Kakinada,kharif,maize,1109.3,21.02,Synthetic AP Practice Data,True
+2024,Kakinada,kharif,groundnut,1109.3,5.39,Synthetic AP Practice Data,True
+2024,Kakinada,kharif,chilli,1109.3,10.66,Synthetic AP Practice Data,True
+2024,Kakinada,rabi,paddy,945.2,24.79,Synthetic AP Practice Data,True
+2024,Kakinada,rabi,cotton,945.2,8.49,Synthetic AP Practice Data,True
+2024,Kakinada,rabi,maize,945.2,22.26,Synthetic AP Practice Data,True
+2024,Kakinada,rabi,groundnut,945.2,7.74,Synthetic AP Practice Data,True
+2024,Kakinada,rabi,chilli,945.2,14.8,Synthetic AP Practice Data,True
+2024,Krishna,kharif,paddy,912.4,23.59,Synthetic AP Practice Data,True
+2024,Krishna,kharif,cotton,912.4,9.2,Synthetic AP Practice Data,True
+2024,Krishna,kharif,maize,912.4,21.64,Synthetic AP Practice Data,True
+2024,Krishna,kharif,groundnut,912.4,7.32,Synthetic AP Practice Data,True
+2024,Krishna,kharif,chilli,912.4,13.88,Synthetic AP Practice Data,True
+2024,Krishna,rabi,paddy,821.1,23.35,Synthetic AP Practice Data,True
+2024,Krishna,rabi,cotton,821.1,9.75,Synthetic AP Practice Data,True
+2024,Krishna,rabi,maize,821.1,24.91,Synthetic AP Practice Data,True
+2024,Krishna,rabi,groundnut,821.1,8.51,Synthetic AP Practice Data,True
+2024,Krishna,rabi,chilli,821.1,14.5,Synthetic AP Practice Data,True
+2024,Kurnool,kharif,paddy,695.9,18.49,Synthetic AP Practice Data,True
+2024,Kurnool,kharif,cotton,695.9,9.45,Synthetic AP Practice Data,True
+2024,Kurnool,kharif,maize,695.9,21.86,Synthetic AP Practice Data,True
+2024,Kurnool,kharif,groundnut,695.9,10.14,Synthetic AP Practice Data,True
+2024,Kurnool,kharif,chilli,695.9,14.37,Synthetic AP Practice Data,True
+2024,Kurnool,rabi,paddy,616.6,16.15,Synthetic AP Practice Data,True
+2024,Kurnool,rabi,cotton,616.6,9.6,Synthetic AP Practice Data,True
+2024,Kurnool,rabi,maize,616.6,25.28,Synthetic AP Practice Data,True
+2024,Kurnool,rabi,groundnut,616.6,9.1,Synthetic AP Practice Data,True
+2024,Kurnool,rabi,chilli,616.6,11.67,Synthetic AP Practice Data,True
+2024,Nandyal,kharif,paddy,792.2,19.65,Synthetic AP Practice Data,True
+2024,Nandyal,kharif,cotton,792.2,10.23,Synthetic AP Practice Data,True
+2024,Nandyal,kharif,maize,792.2,24.54,Synthetic AP Practice Data,True
+2024,Nandyal,kharif,groundnut,792.2,8.54,Synthetic AP Practice Data,True
+2024,Nandyal,kharif,chilli,792.2,14.48,Synthetic AP Practice Data,True
+2024,Nandyal,rabi,paddy,465.3,13.63,Synthetic AP Practice Data,True
+2024,Nandyal,rabi,cotton,465.3,7.44,Synthetic AP Practice Data,True
+2024,Nandyal,rabi,maize,465.3,17.37,Synthetic AP Practice Data,True
+2024,Nandyal,rabi,groundnut,465.3,8.32,Synthetic AP Practice Data,True
+2024,Nandyal,rabi,chilli,465.3,10.25,Synthetic AP Practice Data,True
+2024,NTR,kharif,paddy,909.9,23.8,Synthetic AP Practice Data,True
+2024,NTR,kharif,cotton,909.9,8.9,Synthetic AP Practice Data,True
+2024,NTR,kharif,maize,909.9,22.86,Synthetic AP Practice Data,True
+2024,NTR,kharif,groundnut,909.9,7.36,Synthetic AP Practice Data,True
+2024,NTR,kharif,chilli,909.9,13.27,Synthetic AP Practice Data,True
+2024,NTR,rabi,paddy,749.7,21.86,Synthetic AP Practice Data,True
+2024,NTR,rabi,cotton,749.7,10.29,Synthetic AP Practice Data,True
+2024,NTR,rabi,maize,749.7,25.47,Synthetic AP Practice Data,True
+2024,NTR,rabi,groundnut,749.7,8.6,Synthetic AP Practice Data,True
+2024,NTR,rabi,chilli,749.7,15.66,Synthetic AP Practice Data,True
+2024,Palnadu,kharif,paddy,908.7,24.42,Synthetic AP Practice Data,True
+2024,Palnadu,kharif,cotton,908.7,8.03,Synthetic AP Practice Data,True
+2024,Palnadu,kharif,maize,908.7,24.07,Synthetic AP Practice Data,True
+2024,Palnadu,kharif,groundnut,908.7,8.02,Synthetic AP Practice Data,True
+2024,Palnadu,kharif,chilli,908.7,13.71,Synthetic AP Practice Data,True
+2024,Palnadu,rabi,paddy,641.8,16.5,Synthetic AP Practice Data,True
+2024,Palnadu,rabi,cotton,641.8,8.64,Synthetic AP Practice Data,True
+2024,Palnadu,rabi,maize,641.8,22.44,Synthetic AP Practice Data,True
+2024,Palnadu,rabi,groundnut,641.8,8.48,Synthetic AP Practice Data,True
+2024,Palnadu,rabi,chilli,641.8,13.56,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,kharif,paddy,1312.3,17.98,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,kharif,cotton,1312.3,4.95,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,kharif,maize,1312.3,13.25,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,kharif,groundnut,1312.3,4.42,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,kharif,chilli,1312.3,8.21,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,rabi,paddy,989.7,27.17,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,rabi,cotton,989.7,8.71,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,rabi,maize,989.7,21.73,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,rabi,groundnut,989.7,6.87,Synthetic AP Practice Data,True
+2024,Parvathipuram Manyam,rabi,chilli,989.7,12.05,Synthetic AP Practice Data,True
+2024,Prakasam,kharif,paddy,871.4,20.94,Synthetic AP Practice Data,True
+2024,Prakasam,kharif,cotton,871.4,10.07,Synthetic AP Practice Data,True
+2024,Prakasam,kharif,maize,871.4,26.17,Synthetic AP Practice Data,True
+2024,Prakasam,kharif,groundnut,871.4,7.81,Synthetic AP Practice Data,True
+2024,Prakasam,kharif,chilli,871.4,14.26,Synthetic AP Practice Data,True
+2024,Prakasam,rabi,paddy,606.8,13.21,Synthetic AP Practice Data,True
+2024,Prakasam,rabi,cotton,606.8,9.51,Synthetic AP Practice Data,True
+2024,Prakasam,rabi,maize,606.8,21.26,Synthetic AP Practice Data,True
+2024,Prakasam,rabi,groundnut,606.8,9.71,Synthetic AP Practice Data,True
+2024,Prakasam,rabi,chilli,606.8,13.98,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,kharif,paddy,972.9,23.08,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,kharif,cotton,972.9,8.49,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,kharif,maize,972.9,21.99,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,kharif,groundnut,972.9,6.89,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,kharif,chilli,972.9,13.2,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,rabi,paddy,804.3,19.53,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,rabi,cotton,804.3,10.26,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,rabi,maize,804.3,27.98,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,rabi,groundnut,804.3,7.27,Synthetic AP Practice Data,True
+2024,Sri Potti Sriramulu Nellore,rabi,chilli,804.3,15.54,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,kharif,paddy,514.4,13.99,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,kharif,cotton,514.4,7.92,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,kharif,maize,514.4,19.13,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,kharif,groundnut,514.4,10.1,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,kharif,chilli,514.4,10.99,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,rabi,paddy,320.0,10.99,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,rabi,cotton,320.0,7.47,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,rabi,maize,320.0,14.52,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,rabi,groundnut,320.0,7.27,Synthetic AP Practice Data,True
+2024,Sri Sathya Sai,rabi,chilli,320.0,9.14,Synthetic AP Practice Data,True
+2024,Srikakulam,kharif,paddy,1070.3,25.97,Synthetic AP Practice Data,True
+2024,Srikakulam,kharif,cotton,1070.3,9.0,Synthetic AP Practice Data,True
+2024,Srikakulam,kharif,maize,1070.3,21.63,Synthetic AP Practice Data,True
+2024,Srikakulam,kharif,groundnut,1070.3,5.64,Synthetic AP Practice Data,True
+2024,Srikakulam,kharif,chilli,1070.3,12.25,Synthetic AP Practice Data,True
+2024,Srikakulam,rabi,paddy,756.2,17.52,Synthetic AP Practice Data,True
+2024,Srikakulam,rabi,cotton,756.2,11.34,Synthetic AP Practice Data,True
+2024,Srikakulam,rabi,maize,756.2,26.79,Synthetic AP Practice Data,True
+2024,Srikakulam,rabi,groundnut,756.2,9.32,Synthetic AP Practice Data,True
+2024,Srikakulam,rabi,chilli,756.2,14.85,Synthetic AP Practice Data,True
+2024,Tirupati,kharif,paddy,904.2,24.7,Synthetic AP Practice Data,True
+2024,Tirupati,kharif,cotton,904.2,9.47,Synthetic AP Practice Data,True
+2024,Tirupati,kharif,maize,904.2,22.78,Synthetic AP Practice Data,True
+2024,Tirupati,kharif,groundnut,904.2,6.58,Synthetic AP Practice Data,True
+2024,Tirupati,kharif,chilli,904.2,14.1,Synthetic AP Practice Data,True
+2024,Tirupati,rabi,paddy,764.9,18.52,Synthetic AP Practice Data,True
+2024,Tirupati,rabi,cotton,764.9,10.97,Synthetic AP Practice Data,True
+2024,Tirupati,rabi,maize,764.9,25.55,Synthetic AP Practice Data,True
+2024,Tirupati,rabi,groundnut,764.9,9.07,Synthetic AP Practice Data,True
+2024,Tirupati,rabi,chilli,764.9,16.42,Synthetic AP Practice Data,True
+2024,Visakhapatnam,kharif,paddy,1034.0,23.51,Synthetic AP Practice Data,True
+2024,Visakhapatnam,kharif,cotton,1034.0,7.71,Synthetic AP Practice Data,True
+2024,Visakhapatnam,kharif,maize,1034.0,21.79,Synthetic AP Practice Data,True
+2024,Visakhapatnam,kharif,groundnut,1034.0,6.07,Synthetic AP Practice Data,True
+2024,Visakhapatnam,kharif,chilli,1034.0,11.62,Synthetic AP Practice Data,True
+2024,Visakhapatnam,rabi,paddy,619.0,18.87,Synthetic AP Practice Data,True
+2024,Visakhapatnam,rabi,cotton,619.0,9.97,Synthetic AP Practice Data,True
+2024,Visakhapatnam,rabi,maize,619.0,22.87,Synthetic AP Practice Data,True
+2024,Visakhapatnam,rabi,groundnut,619.0,10.51,Synthetic AP Practice Data,True
+2024,Visakhapatnam,rabi,chilli,619.0,14.03,Synthetic AP Practice Data,True
+2024,Vizianagaram,kharif,paddy,1106.8,25.26,Synthetic AP Practice Data,True
+2024,Vizianagaram,kharif,cotton,1106.8,7.12,Synthetic AP Practice Data,True
+2024,Vizianagaram,kharif,maize,1106.8,22.37,Synthetic AP Practice Data,True
+2024,Vizianagaram,kharif,groundnut,1106.8,5.91,Synthetic AP Practice Data,True
+2024,Vizianagaram,kharif,chilli,1106.8,10.86,Synthetic AP Practice Data,True
+2024,Vizianagaram,rabi,paddy,857.8,20.8,Synthetic AP Practice Data,True
+2024,Vizianagaram,rabi,cotton,857.8,10.66,Synthetic AP Practice Data,True
+2024,Vizianagaram,rabi,maize,857.8,23.33,Synthetic AP Practice Data,True
+2024,Vizianagaram,rabi,groundnut,857.8,8.09,Synthetic AP Practice Data,True
+2024,Vizianagaram,rabi,chilli,857.8,15.71,Synthetic AP Practice Data,True
+2024,West Godavari,kharif,paddy,1116.6,25.49,Synthetic AP Practice Data,True
+2024,West Godavari,kharif,cotton,1116.6,7.25,Synthetic AP Practice Data,True
+2024,West Godavari,kharif,maize,1116.6,18.6,Synthetic AP Practice Data,True
+2024,West Godavari,kharif,groundnut,1116.6,5.37,Synthetic AP Practice Data,True
+2024,West Godavari,kharif,chilli,1116.6,10.74,Synthetic AP Practice Data,True
+2024,West Godavari,rabi,paddy,918.2,23.62,Synthetic AP Practice Data,True
+2024,West Godavari,rabi,cotton,918.2,8.58,Synthetic AP Practice Data,True
+2024,West Godavari,rabi,maize,918.2,22.28,Synthetic AP Practice Data,True
+2024,West Godavari,rabi,groundnut,918.2,7.86,Synthetic AP Practice Data,True
+2024,West Godavari,rabi,chilli,918.2,14.45,Synthetic AP Practice Data,True
+2024,YSR Kadapa,kharif,paddy,703.2,18.44,Synthetic AP Practice Data,True
+2024,YSR Kadapa,kharif,cotton,703.2,10.62,Synthetic AP Practice Data,True
+2024,YSR Kadapa,kharif,maize,703.2,22.53,Synthetic AP Practice Data,True
+2024,YSR Kadapa,kharif,groundnut,703.2,8.98,Synthetic AP Practice Data,True
+2024,YSR Kadapa,kharif,chilli,703.2,15.63,Synthetic AP Practice Data,True
+2024,YSR Kadapa,rabi,paddy,551.1,14.17,Synthetic AP Practice Data,True
+2024,YSR Kadapa,rabi,cotton,551.1,8.27,Synthetic AP Practice Data,True
+2024,YSR Kadapa,rabi,maize,551.1,20.34,Synthetic AP Practice Data,True
+2024,YSR Kadapa,rabi,groundnut,551.1,10.38,Synthetic AP Practice Data,True
+2024,YSR Kadapa,rabi,chilli,551.1,10.87,Synthetic AP Practice Data,True
+2025,Anantapuramu,kharif,paddy,576.4,14.48,Synthetic AP Practice Data,True
+2025,Anantapuramu,kharif,cotton,576.4,8.75,Synthetic AP Practice Data,True
+2025,Anantapuramu,kharif,maize,576.4,20.49,Synthetic AP Practice Data,True
+2025,Anantapuramu,kharif,groundnut,576.4,9.33,Synthetic AP Practice Data,True
+2025,Anantapuramu,kharif,chilli,576.4,12.59,Synthetic AP Practice Data,True
+2025,Anantapuramu,rabi,paddy,396.7,11.8,Synthetic AP Practice Data,True
+2025,Anantapuramu,rabi,cotton,396.7,6.71,Synthetic AP Practice Data,True
+2025,Anantapuramu,rabi,maize,396.7,17.88,Synthetic AP Practice Data,True
+2025,Anantapuramu,rabi,groundnut,396.7,8.47,Synthetic AP Practice Data,True
+2025,Anantapuramu,rabi,chilli,396.7,11.22,Synthetic AP Practice Data,True
+2025,Annamayya,kharif,paddy,533.6,15.32,Synthetic AP Practice Data,True
+2025,Annamayya,kharif,cotton,533.6,9.17,Synthetic AP Practice Data,True
+2025,Annamayya,kharif,maize,533.6,18.61,Synthetic AP Practice Data,True
+2025,Annamayya,kharif,groundnut,533.6,9.24,Synthetic AP Practice Data,True
+2025,Annamayya,kharif,chilli,533.6,12.38,Synthetic AP Practice Data,True
+2025,Annamayya,rabi,paddy,664.6,20.55,Synthetic AP Practice Data,True
+2025,Annamayya,rabi,cotton,664.6,8.82,Synthetic AP Practice Data,True
+2025,Annamayya,rabi,maize,664.6,27.05,Synthetic AP Practice Data,True
+2025,Annamayya,rabi,groundnut,664.6,8.99,Synthetic AP Practice Data,True
+2025,Annamayya,rabi,chilli,664.6,15.28,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,kharif,paddy,1372.2,18.24,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,kharif,cotton,1372.2,5.12,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,kharif,maize,1372.2,13.02,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,kharif,groundnut,1372.2,4.67,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,kharif,chilli,1372.2,7.83,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,rabi,paddy,1035.3,27.03,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,rabi,cotton,1035.3,8.01,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,rabi,maize,1035.3,22.36,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,rabi,groundnut,1035.3,6.64,Synthetic AP Practice Data,True
+2025,Alluri Sitharama Raju,rabi,chilli,1035.3,13.0,Synthetic AP Practice Data,True
+2025,Anakapalli,kharif,paddy,1016.9,24.52,Synthetic AP Practice Data,True
+2025,Anakapalli,kharif,cotton,1016.9,7.95,Synthetic AP Practice Data,True
+2025,Anakapalli,kharif,maize,1016.9,20.26,Synthetic AP Practice Data,True
+2025,Anakapalli,kharif,groundnut,1016.9,6.9,Synthetic AP Practice Data,True
+2025,Anakapalli,kharif,chilli,1016.9,13.48,Synthetic AP Practice Data,True
+2025,Anakapalli,rabi,paddy,762.9,22.49,Synthetic AP Practice Data,True
+2025,Anakapalli,rabi,cotton,762.9,11.68,Synthetic AP Practice Data,True
+2025,Anakapalli,rabi,maize,762.9,25.69,Synthetic AP Practice Data,True
+2025,Anakapalli,rabi,groundnut,762.9,8.24,Synthetic AP Practice Data,True
+2025,Anakapalli,rabi,chilli,762.9,17.38,Synthetic AP Practice Data,True
+2025,Bapatla,kharif,paddy,904.2,24.0,Synthetic AP Practice Data,True
+2025,Bapatla,kharif,cotton,904.2,9.11,Synthetic AP Practice Data,True
+2025,Bapatla,kharif,maize,904.2,22.26,Synthetic AP Practice Data,True
+2025,Bapatla,kharif,groundnut,904.2,6.75,Synthetic AP Practice Data,True
+2025,Bapatla,kharif,chilli,904.2,14.8,Synthetic AP Practice Data,True
+2025,Bapatla,rabi,paddy,580.8,19.58,Synthetic AP Practice Data,True
+2025,Bapatla,rabi,cotton,580.8,8.5,Synthetic AP Practice Data,True
+2025,Bapatla,rabi,maize,580.8,19.27,Synthetic AP Practice Data,True
+2025,Bapatla,rabi,groundnut,580.8,9.99,Synthetic AP Practice Data,True
+2025,Bapatla,rabi,chilli,580.8,14.54,Synthetic AP Practice Data,True
+2025,Chittoor,kharif,paddy,836.1,23.06,Synthetic AP Practice Data,True
+2025,Chittoor,kharif,cotton,836.1,8.69,Synthetic AP Practice Data,True
+2025,Chittoor,kharif,maize,836.1,24.09,Synthetic AP Practice Data,True
+2025,Chittoor,kharif,groundnut,836.1,7.5,Synthetic AP Practice Data,True
+2025,Chittoor,kharif,chilli,836.1,13.11,Synthetic AP Practice Data,True
+2025,Chittoor,rabi,paddy,608.7,14.15,Synthetic AP Practice Data,True
+2025,Chittoor,rabi,cotton,608.7,8.58,Synthetic AP Practice Data,True
+2025,Chittoor,rabi,maize,608.7,20.94,Synthetic AP Practice Data,True
+2025,Chittoor,rabi,groundnut,608.7,9.31,Synthetic AP Practice Data,True
+2025,Chittoor,rabi,chilli,608.7,13.9,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,kharif,paddy,1169.0,25.95,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,kharif,cotton,1169.0,7.21,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,kharif,maize,1169.0,19.14,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,kharif,groundnut,1169.0,5.22,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,kharif,chilli,1169.0,10.74,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,rabi,paddy,869.4,23.19,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,rabi,cotton,869.4,9.39,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,rabi,maize,869.4,23.96,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,rabi,groundnut,869.4,7.37,Synthetic AP Practice Data,True
+2025,Dr. B.R. Ambedkar Konaseema,rabi,chilli,869.4,15.09,Synthetic AP Practice Data,True
+2025,East Godavari,kharif,paddy,1111.1,24.6,Synthetic AP Practice Data,True
+2025,East Godavari,kharif,cotton,1111.1,7.05,Synthetic AP Practice Data,True
+2025,East Godavari,kharif,maize,1111.1,17.43,Synthetic AP Practice Data,True
+2025,East Godavari,kharif,groundnut,1111.1,6.12,Synthetic AP Practice Data,True
+2025,East Godavari,kharif,chilli,1111.1,11.38,Synthetic AP Practice Data,True
+2025,East Godavari,rabi,paddy,724.4,20.63,Synthetic AP Practice Data,True
+2025,East Godavari,rabi,cotton,724.4,10.13,Synthetic AP Practice Data,True
+2025,East Godavari,rabi,maize,724.4,21.99,Synthetic AP Practice Data,True
+2025,East Godavari,rabi,groundnut,724.4,9.73,Synthetic AP Practice Data,True
+2025,East Godavari,rabi,chilli,724.4,14.55,Synthetic AP Practice Data,True
+2025,Eluru,kharif,paddy,981.2,25.68,Synthetic AP Practice Data,True
+2025,Eluru,kharif,cotton,981.2,9.3,Synthetic AP Practice Data,True
+2025,Eluru,kharif,maize,981.2,22.02,Synthetic AP Practice Data,True
+2025,Eluru,kharif,groundnut,981.2,6.28,Synthetic AP Practice Data,True
+2025,Eluru,kharif,chilli,981.2,13.61,Synthetic AP Practice Data,True
+2025,Eluru,rabi,paddy,688.3,21.14,Synthetic AP Practice Data,True
+2025,Eluru,rabi,cotton,688.3,10.2,Synthetic AP Practice Data,True
+2025,Eluru,rabi,maize,688.3,19.88,Synthetic AP Practice Data,True
+2025,Eluru,rabi,groundnut,688.3,9.63,Synthetic AP Practice Data,True
+2025,Eluru,rabi,chilli,688.3,16.61,Synthetic AP Practice Data,True
+2025,Guntur,kharif,paddy,1009.7,29.65,Synthetic AP Practice Data,True
+2025,Guntur,kharif,cotton,1009.7,7.75,Synthetic AP Practice Data,True
+2025,Guntur,kharif,maize,1009.7,22.71,Synthetic AP Practice Data,True
+2025,Guntur,kharif,groundnut,1009.7,6.27,Synthetic AP Practice Data,True
+2025,Guntur,kharif,chilli,1009.7,12.92,Synthetic AP Practice Data,True
+2025,Guntur,rabi,paddy,498.3,13.53,Synthetic AP Practice Data,True
+2025,Guntur,rabi,cotton,498.3,8.02,Synthetic AP Practice Data,True
+2025,Guntur,rabi,maize,498.3,20.47,Synthetic AP Practice Data,True
+2025,Guntur,rabi,groundnut,498.3,9.43,Synthetic AP Practice Data,True
+2025,Guntur,rabi,chilli,498.3,12.23,Synthetic AP Practice Data,True
+2025,Kakinada,kharif,paddy,981.7,25.06,Synthetic AP Practice Data,True
+2025,Kakinada,kharif,cotton,981.7,8.16,Synthetic AP Practice Data,True
+2025,Kakinada,kharif,maize,981.7,23.32,Synthetic AP Practice Data,True
+2025,Kakinada,kharif,groundnut,981.7,7.41,Synthetic AP Practice Data,True
+2025,Kakinada,kharif,chilli,981.7,14.07,Synthetic AP Practice Data,True
+2025,Kakinada,rabi,paddy,727.5,15.84,Synthetic AP Practice Data,True
+2025,Kakinada,rabi,cotton,727.5,9.26,Synthetic AP Practice Data,True
+2025,Kakinada,rabi,maize,727.5,26.89,Synthetic AP Practice Data,True
+2025,Kakinada,rabi,groundnut,727.5,8.8,Synthetic AP Practice Data,True
+2025,Kakinada,rabi,chilli,727.5,14.37,Synthetic AP Practice Data,True
+2025,Krishna,kharif,paddy,1146.1,27.18,Synthetic AP Practice Data,True
+2025,Krishna,kharif,cotton,1146.1,7.08,Synthetic AP Practice Data,True
+2025,Krishna,kharif,maize,1146.1,17.87,Synthetic AP Practice Data,True
+2025,Krishna,kharif,groundnut,1146.1,5.37,Synthetic AP Practice Data,True
+2025,Krishna,kharif,chilli,1146.1,11.0,Synthetic AP Practice Data,True
+2025,Krishna,rabi,paddy,864.8,23.53,Synthetic AP Practice Data,True
+2025,Krishna,rabi,cotton,864.8,10.2,Synthetic AP Practice Data,True
+2025,Krishna,rabi,maize,864.8,26.65,Synthetic AP Practice Data,True
+2025,Krishna,rabi,groundnut,864.8,7.22,Synthetic AP Practice Data,True
+2025,Krishna,rabi,chilli,864.8,15.5,Synthetic AP Practice Data,True
+2025,Kurnool,kharif,paddy,612.0,13.9,Synthetic AP Practice Data,True
+2025,Kurnool,kharif,cotton,612.0,8.08,Synthetic AP Practice Data,True
+2025,Kurnool,kharif,maize,612.0,20.28,Synthetic AP Practice Data,True
+2025,Kurnool,kharif,groundnut,612.0,10.29,Synthetic AP Practice Data,True
+2025,Kurnool,kharif,chilli,612.0,13.68,Synthetic AP Practice Data,True
+2025,Kurnool,rabi,paddy,478.3,15.57,Synthetic AP Practice Data,True
+2025,Kurnool,rabi,cotton,478.3,7.5,Synthetic AP Practice Data,True
+2025,Kurnool,rabi,maize,478.3,18.77,Synthetic AP Practice Data,True
+2025,Kurnool,rabi,groundnut,478.3,8.94,Synthetic AP Practice Data,True
+2025,Kurnool,rabi,chilli,478.3,11.12,Synthetic AP Practice Data,True
+2025,Nandyal,kharif,paddy,672.7,16.25,Synthetic AP Practice Data,True
+2025,Nandyal,kharif,cotton,672.7,11.05,Synthetic AP Practice Data,True
+2025,Nandyal,kharif,maize,672.7,22.11,Synthetic AP Practice Data,True
+2025,Nandyal,kharif,groundnut,672.7,10.89,Synthetic AP Practice Data,True
+2025,Nandyal,kharif,chilli,672.7,14.37,Synthetic AP Practice Data,True
+2025,Nandyal,rabi,paddy,580.1,16.05,Synthetic AP Practice Data,True
+2025,Nandyal,rabi,cotton,580.1,9.17,Synthetic AP Practice Data,True
+2025,Nandyal,rabi,maize,580.1,20.25,Synthetic AP Practice Data,True
+2025,Nandyal,rabi,groundnut,580.1,9.72,Synthetic AP Practice Data,True
+2025,Nandyal,rabi,chilli,580.1,13.42,Synthetic AP Practice Data,True
+2025,NTR,kharif,paddy,875.5,22.9,Synthetic AP Practice Data,True
+2025,NTR,kharif,cotton,875.5,9.2,Synthetic AP Practice Data,True
+2025,NTR,kharif,maize,875.5,28.32,Synthetic AP Practice Data,True
+2025,NTR,kharif,groundnut,875.5,7.72,Synthetic AP Practice Data,True
+2025,NTR,kharif,chilli,875.5,16.15,Synthetic AP Practice Data,True
+2025,NTR,rabi,paddy,665.4,18.46,Synthetic AP Practice Data,True
+2025,NTR,rabi,cotton,665.4,9.07,Synthetic AP Practice Data,True
+2025,NTR,rabi,maize,665.4,22.33,Synthetic AP Practice Data,True
+2025,NTR,rabi,groundnut,665.4,9.73,Synthetic AP Practice Data,True
+2025,NTR,rabi,chilli,665.4,15.9,Synthetic AP Practice Data,True
+2025,Palnadu,kharif,paddy,781.1,22.89,Synthetic AP Practice Data,True
+2025,Palnadu,kharif,cotton,781.1,10.96,Synthetic AP Practice Data,True
+2025,Palnadu,kharif,maize,781.1,28.6,Synthetic AP Practice Data,True
+2025,Palnadu,kharif,groundnut,781.1,8.55,Synthetic AP Practice Data,True
+2025,Palnadu,kharif,chilli,781.1,18.53,Synthetic AP Practice Data,True
+2025,Palnadu,rabi,paddy,501.1,13.47,Synthetic AP Practice Data,True
+2025,Palnadu,rabi,cotton,501.1,7.73,Synthetic AP Practice Data,True
+2025,Palnadu,rabi,maize,501.1,22.47,Synthetic AP Practice Data,True
+2025,Palnadu,rabi,groundnut,501.1,9.47,Synthetic AP Practice Data,True
+2025,Palnadu,rabi,chilli,501.1,11.75,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,kharif,paddy,1308.7,22.13,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,kharif,cotton,1308.7,6.31,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,kharif,maize,1308.7,12.98,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,kharif,groundnut,1308.7,4.41,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,kharif,chilli,1308.7,8.31,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,rabi,paddy,669.3,19.57,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,rabi,cotton,669.3,9.84,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,rabi,maize,669.3,24.34,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,rabi,groundnut,669.3,11.14,Synthetic AP Practice Data,True
+2025,Parvathipuram Manyam,rabi,chilli,669.3,14.01,Synthetic AP Practice Data,True
+2025,Prakasam,kharif,paddy,750.0,20.3,Synthetic AP Practice Data,True
+2025,Prakasam,kharif,cotton,750.0,11.53,Synthetic AP Practice Data,True
+2025,Prakasam,kharif,maize,750.0,23.98,Synthetic AP Practice Data,True
+2025,Prakasam,kharif,groundnut,750.0,8.47,Synthetic AP Practice Data,True
+2025,Prakasam,kharif,chilli,750.0,16.62,Synthetic AP Practice Data,True
+2025,Prakasam,rabi,paddy,604.8,14.3,Synthetic AP Practice Data,True
+2025,Prakasam,rabi,cotton,604.8,8.61,Synthetic AP Practice Data,True
+2025,Prakasam,rabi,maize,604.8,23.95,Synthetic AP Practice Data,True
+2025,Prakasam,rabi,groundnut,604.8,10.13,Synthetic AP Practice Data,True
+2025,Prakasam,rabi,chilli,604.8,12.75,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,kharif,paddy,963.8,25.22,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,kharif,cotton,963.8,9.23,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,kharif,maize,963.8,20.26,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,kharif,groundnut,963.8,6.59,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,kharif,chilli,963.8,13.61,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,rabi,paddy,696.1,19.61,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,rabi,cotton,696.1,9.39,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,rabi,maize,696.1,24.34,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,rabi,groundnut,696.1,10.04,Synthetic AP Practice Data,True
+2025,Sri Potti Sriramulu Nellore,rabi,chilli,696.1,15.23,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,kharif,paddy,583.2,16.07,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,kharif,cotton,583.2,8.68,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,kharif,maize,583.2,21.08,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,kharif,groundnut,583.2,10.52,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,kharif,chilli,583.2,13.06,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,rabi,paddy,325.9,11.84,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,rabi,cotton,325.9,6.9,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,rabi,maize,325.9,14.94,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,rabi,groundnut,325.9,7.69,Synthetic AP Practice Data,True
+2025,Sri Sathya Sai,rabi,chilli,325.9,9.97,Synthetic AP Practice Data,True
+2025,Srikakulam,kharif,paddy,1244.5,24.89,Synthetic AP Practice Data,True
+2025,Srikakulam,kharif,cotton,1244.5,6.57,Synthetic AP Practice Data,True
+2025,Srikakulam,kharif,maize,1244.5,14.97,Synthetic AP Practice Data,True
+2025,Srikakulam,kharif,groundnut,1244.5,4.28,Synthetic AP Practice Data,True
+2025,Srikakulam,kharif,chilli,1244.5,9.42,Synthetic AP Practice Data,True
+2025,Srikakulam,rabi,paddy,792.3,19.45,Synthetic AP Practice Data,True
+2025,Srikakulam,rabi,cotton,792.3,10.06,Synthetic AP Practice Data,True
+2025,Srikakulam,rabi,maize,792.3,25.07,Synthetic AP Practice Data,True
+2025,Srikakulam,rabi,groundnut,792.3,8.09,Synthetic AP Practice Data,True
+2025,Srikakulam,rabi,chilli,792.3,15.37,Synthetic AP Practice Data,True
+2025,Tirupati,kharif,paddy,1032.0,27.19,Synthetic AP Practice Data,True
+2025,Tirupati,kharif,cotton,1032.0,9.55,Synthetic AP Practice Data,True
+2025,Tirupati,kharif,maize,1032.0,21.09,Synthetic AP Practice Data,True
+2025,Tirupati,kharif,groundnut,1032.0,6.28,Synthetic AP Practice Data,True
+2025,Tirupati,kharif,chilli,1032.0,12.41,Synthetic AP Practice Data,True
+2025,Tirupati,rabi,paddy,686.8,19.2,Synthetic AP Practice Data,True
+2025,Tirupati,rabi,cotton,686.8,11.67,Synthetic AP Practice Data,True
+2025,Tirupati,rabi,maize,686.8,22.14,Synthetic AP Practice Data,True
+2025,Tirupati,rabi,groundnut,686.8,9.97,Synthetic AP Practice Data,True
+2025,Tirupati,rabi,chilli,686.8,14.81,Synthetic AP Practice Data,True
+2025,Visakhapatnam,kharif,paddy,950.7,26.23,Synthetic AP Practice Data,True
+2025,Visakhapatnam,kharif,cotton,950.7,9.69,Synthetic AP Practice Data,True
+2025,Visakhapatnam,kharif,maize,950.7,21.32,Synthetic AP Practice Data,True
+2025,Visakhapatnam,kharif,groundnut,950.7,7.11,Synthetic AP Practice Data,True
+2025,Visakhapatnam,kharif,chilli,950.7,11.9,Synthetic AP Practice Data,True
+2025,Visakhapatnam,rabi,paddy,672.4,19.64,Synthetic AP Practice Data,True
+2025,Visakhapatnam,rabi,cotton,672.4,9.73,Synthetic AP Practice Data,True
+2025,Visakhapatnam,rabi,maize,672.4,21.41,Synthetic AP Practice Data,True
+2025,Visakhapatnam,rabi,groundnut,672.4,9.69,Synthetic AP Practice Data,True
+2025,Visakhapatnam,rabi,chilli,672.4,13.88,Synthetic AP Practice Data,True
+2025,Vizianagaram,kharif,paddy,1085.3,27.77,Synthetic AP Practice Data,True
+2025,Vizianagaram,kharif,cotton,1085.3,7.02,Synthetic AP Practice Data,True
+2025,Vizianagaram,kharif,maize,1085.3,18.39,Synthetic AP Practice Data,True
+2025,Vizianagaram,kharif,groundnut,1085.3,6.01,Synthetic AP Practice Data,True
+2025,Vizianagaram,kharif,chilli,1085.3,12.46,Synthetic AP Practice Data,True
+2025,Vizianagaram,rabi,paddy,931.2,23.29,Synthetic AP Practice Data,True
+2025,Vizianagaram,rabi,cotton,931.2,9.68,Synthetic AP Practice Data,True
+2025,Vizianagaram,rabi,maize,931.2,21.86,Synthetic AP Practice Data,True
+2025,Vizianagaram,rabi,groundnut,931.2,8.22,Synthetic AP Practice Data,True
+2025,Vizianagaram,rabi,chilli,931.2,12.71,Synthetic AP Practice Data,True
+2025,West Godavari,kharif,paddy,1206.2,22.46,Synthetic AP Practice Data,True
+2025,West Godavari,kharif,cotton,1206.2,7.42,Synthetic AP Practice Data,True
+2025,West Godavari,kharif,maize,1206.2,17.58,Synthetic AP Practice Data,True
+2025,West Godavari,kharif,groundnut,1206.2,4.55,Synthetic AP Practice Data,True
+2025,West Godavari,kharif,chilli,1206.2,9.64,Synthetic AP Practice Data,True
+2025,West Godavari,rabi,paddy,851.8,24.21,Synthetic AP Practice Data,True
+2025,West Godavari,rabi,cotton,851.8,9.78,Synthetic AP Practice Data,True
+2025,West Godavari,rabi,maize,851.8,25.01,Synthetic AP Practice Data,True
+2025,West Godavari,rabi,groundnut,851.8,8.4,Synthetic AP Practice Data,True
+2025,West Godavari,rabi,chilli,851.8,15.04,Synthetic AP Practice Data,True
+2025,YSR Kadapa,kharif,paddy,527.1,14.01,Synthetic AP Practice Data,True
+2025,YSR Kadapa,kharif,cotton,527.1,8.84,Synthetic AP Practice Data,True
+2025,YSR Kadapa,kharif,maize,527.1,21.6,Synthetic AP Practice Data,True
+2025,YSR Kadapa,kharif,groundnut,527.1,10.22,Synthetic AP Practice Data,True
+2025,YSR Kadapa,kharif,chilli,527.1,13.07,Synthetic AP Practice Data,True
+2025,YSR Kadapa,rabi,paddy,495.3,14.84,Synthetic AP Practice Data,True
+2025,YSR Kadapa,rabi,cotton,495.3,8.0,Synthetic AP Practice Data,True
+2025,YSR Kadapa,rabi,maize,495.3,18.98,Synthetic AP Practice Data,True
+2025,YSR Kadapa,rabi,groundnut,495.3,8.39,Synthetic AP Practice Data,True
+2025,YSR Kadapa,rabi,chilli,495.3,10.91,Synthetic AP Practice Data,True
