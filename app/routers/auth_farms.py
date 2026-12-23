@@ -11,7 +11,8 @@ from app.auth import (
 )
 from app.database import get_db
 from app.models import AuditLog, Consent, Farm, User
-from app.schemas import FarmCreate, FarmOut, LoginRequest, ProfileUpdateRequest, RegisterRequest, TokenResponse, UserOut
+from app.otp_service import create_otp_challenge, verify_otp_challenge
+from app.schemas import AdminOtpVerifyRequest, FarmCreate, FarmOut, LoginRequest, ProfileUpdateRequest, RegisterRequest, TokenResponse, UserOut
 
 router = APIRouter(tags=["auth-and-farms"])
 
@@ -58,6 +59,47 @@ def login(req: LoginRequest, db: Session = Depends(get_db)):
     user = db.query(User).filter(User.phone == req.phone.strip()).first()
     if not user or not verify_password(req.password, user.password_hash):
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid phone or password.")
+
+    # Admin-only Email OTP challenge
+    if user.role == "admin":
+        ch = create_otp_challenge(user.id, user.name)
+        db.add(AuditLog(user_id=user.id, action="admin_otp_requested", details_json={"sent": ch["sent"]}))
+        db.commit()
+        return TokenResponse(
+            otp_required=True,
+            challenge_id=ch["challenge_id"],
+            masked_email=ch["masked_email"],
+            message=(
+                f"6-digit OTP sent to {ch['masked_email']}."
+                if ch["sent"]
+                else f"SMTP not configured on server ({ch['info']}). Use test OTP: {ch['otp_for_test']}"
+            ),
+        )
+
+    token = create_access_token(user.id, user.role)
+    return TokenResponse(
+        access_token=token,
+        user=UserOut(
+            id=user.id,
+            name=user.name,
+            phone=user.phone,
+            role=user.role,
+            language=user.language,
+            consent_accepted=True,
+        ),
+    )
+
+
+@router.post("/auth/admin/verify-otp", response_model=TokenResponse)
+def verify_admin_otp(req: AdminOtpVerifyRequest, db: Session = Depends(get_db)):
+    uid = verify_otp_challenge(req.challenge_id, req.otp)
+    if not uid:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid or expired OTP.")
+    user = db.get(User, uid)
+    if not user or user.role != "admin" or not user.is_active:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Admin account unavailable.")
+    db.add(AuditLog(user_id=user.id, action="admin_otp_verified", details_json={"role": "admin"}))
+    db.commit()
     token = create_access_token(user.id, user.role)
     return TokenResponse(
         access_token=token,

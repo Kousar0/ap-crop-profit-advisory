@@ -63,6 +63,8 @@ export default function App() {
   const [regLang, setRegLang] = useState('te')
   const [regConsent, setRegConsent] = useState(true)
   const [authErr, setAuthErr] = useState('')
+  const [otpChallenge, setOtpChallenge] = useState(null) // { challenge_id, masked_email, message }
+  const [otpCode, setOtpCode] = useState('')
 
   const [tab, setTab] = useState('recommend')
   const [districts, setDistricts] = useState([])
@@ -230,6 +232,15 @@ export default function App() {
         setAuthErr(data.detail || 'Login failed')
         return
       }
+      if (data.otp_required) {
+        setOtpChallenge({
+          challenge_id: data.challenge_id,
+          masked_email: data.masked_email,
+          message: data.message,
+        })
+        setOtpCode('')
+        return
+      }
       localStorage.setItem('token', data.access_token)
       localStorage.setItem('user', JSON.stringify(data.user))
       setToken(data.access_token)
@@ -238,6 +249,35 @@ export default function App() {
       if (data.user.role === 'agronomist') setTab('expert')
       else if (data.user.role === 'admin') setTab('admin')
       else setTab('recommend')
+    } catch {
+      setAuthErr('Cannot reach API server')
+    }
+  }
+
+  async function verifyAdminOtp(e) {
+    e.preventDefault()
+    setAuthErr('')
+    if (!/^\d{6}$/.test(otpCode.trim())) {
+      setAuthErr('Enter the 6-digit OTP sent to your admin email.')
+      return
+    }
+    try {
+      const res = await fetch(`${API}/auth/admin/verify-otp`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ challenge_id: otpChallenge.challenge_id, otp: otpCode.trim() }),
+      })
+      const data = await res.json()
+      if (!res.ok) {
+        setAuthErr(data.detail || 'Invalid or expired OTP')
+        return
+      }
+      localStorage.setItem('token', data.access_token)
+      localStorage.setItem('user', JSON.stringify(data.user))
+      setToken(data.access_token)
+      setUser(data.user)
+      setOtpChallenge(null)
+      setTab('admin')
     } catch {
       setAuthErr('Cannot reach API server')
     }
@@ -700,23 +740,60 @@ export default function App() {
 
       <main className="max-w-7xl mx-auto w-full px-4 py-5 flex-1">
         {!user ? (
-          <div className="max-w-md mx-auto bg-white rounded-3xl shadow-md border border-slate-200 p-7 mt-6">
-            <div className="flex gap-2 mb-5 bg-slate-100 p-1 rounded-2xl">
-              <button
-                type="button"
-                onClick={() => { setAuthMode('login'); setAuthErr('') }}
-                className={`flex-1 py-2 rounded-xl text-xs font-bold transition ${authMode === 'login' ? 'bg-white text-emerald-800 shadow-xs' : 'text-slate-600'}`}
-              >
-                Sign In
-              </button>
-              <button
-                type="button"
-                onClick={() => { setAuthMode('register'); setAuthErr('') }}
-                className={`flex-1 py-2 rounded-xl text-xs font-bold transition ${authMode === 'register' ? 'bg-white text-emerald-800 shadow-xs' : 'text-slate-600'}`}
-              >
-                Register (New Farmer)
-              </button>
+          <div className="max-w-md mx-auto bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden mt-6">
+            {/* Branded Cover Photo & Logo Banner */}
+            <div className="bg-gradient-to-r from-emerald-900 via-emerald-800 to-teal-700 p-5 text-center text-white">
+              <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white/15 border border-white/30 mb-2">
+                <Sprout className="w-7 h-7 text-emerald-200" />
+              </div>
+              <h2 className="text-lg font-extrabold tracking-tight">{t.appTitle}</h2>
+              <p className="text-[11px] text-emerald-200">5-Model AI Ensemble • Real-Time AP Advisory</p>
             </div>
+
+            <div className="p-6">
+              {otpChallenge ? (
+                <form onSubmit={verifyAdminOtp} className="space-y-4">
+                  <div className="p-3 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900">
+                    <p className="font-bold flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-700" /> Admin 2FA Verification</p>
+                    <p className="mt-1">{otpChallenge.message}</p>
+                  </div>
+                  <div>
+                    <label className="text-xs font-semibold text-slate-600">6-Digit Email OTP *</label>
+                    <input
+                      required
+                      maxLength={6}
+                      value={otpCode}
+                      onChange={(e) => setOtpCode(e.target.value.replace(/\D/g, ''))}
+                      placeholder="Enter 6-digit OTP"
+                      className="w-full mt-1 border border-slate-300 rounded-xl px-4 py-3 text-center text-xl font-mono tracking-[0.4em]"
+                    />
+                  </div>
+                  {authErr && <p className="text-xs text-rose-600 font-semibold">{authErr}</p>}
+                  <button type="submit" className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm">
+                    Verify OTP & Enter Admin Console
+                  </button>
+                  <button type="button" onClick={() => { setOtpChallenge(null); setAuthErr('') }} className="w-full py-2 text-xs text-slate-500 hover:text-slate-700">
+                    ← Back to Sign In
+                  </button>
+                </form>
+              ) : (
+                <>
+                  <div className="flex gap-2 mb-5 bg-slate-100 p-1 rounded-2xl">
+                    <button
+                      type="button"
+                      onClick={() => { setAuthMode('login'); setAuthErr('') }}
+                      className={`flex-1 py-2 rounded-xl text-xs font-bold transition ${authMode === 'login' ? 'bg-white text-emerald-800 shadow-xs' : 'text-slate-600'}`}
+                    >
+                      Sign In
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => { setAuthMode('register'); setAuthErr('') }}
+                      className={`flex-1 py-2 rounded-xl text-xs font-bold transition ${authMode === 'register' ? 'bg-white text-emerald-800 shadow-xs' : 'text-slate-600'}`}
+                    >
+                      Register (New Farmer)
+                    </button>
+                  </div>
 
             {authMode === 'login' ? (
               <>
@@ -785,6 +862,9 @@ export default function App() {
                 </button>
               </form>
             )}
+                </>
+              )}
+            </div>
           </div>
         ) : (
           <>

@@ -196,3 +196,29 @@ def test_disease_and_qa_escalation():
     assert q_unk.status_code == 200
     assert q_unk.json()["escalated"] is True
     assert "agriculture officer" in q_unk.json()["answer"].lower()
+
+
+def test_admin_only_otp_flow():
+    from app.otp_service import _OTP_STORE
+
+    # Admin login must require OTP
+    r = client.post("/auth/login", json={
+        "phone": settings.DEMO_ADMIN_PHONE,
+        "password": settings.DEMO_ADMIN_PASSWORD,
+    })
+    assert r.status_code == 200
+    data = r.json()
+    assert data["otp_required"] is True
+    assert data["access_token"] is None
+    cid = data["challenge_id"]
+    otp = _OTP_STORE[cid]["otp"]
+
+    # Wrong OTP fails
+    bad = client.post("/auth/admin/verify-otp", json={"challenge_id": cid, "otp": "000000"})
+    assert bad.status_code == 401
+
+    # Valid OTP issues admin JWT
+    ok = client.post("/auth/admin/verify-otp", json={"challenge_id": cid, "otp": otp})
+    assert ok.status_code == 200
+    assert ok.json()["access_token"] is not None
+    assert ok.json()["user"]["role"] == "admin"

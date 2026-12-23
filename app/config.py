@@ -28,6 +28,13 @@ class Settings(BaseSettings):
     OLLAMA_MODEL: str = "qwen2.5:7b"
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:8000,http://127.0.0.1:8000"
 
+    # Admin-only Gmail SMTP OTP
+    SMTP_HOST: str = "smtp.gmail.com"
+    SMTP_PORT: int = 587
+    SMTP_USER: str = ""
+    SMTP_APP_PASSWORD: str = ""
+    ADMIN_OTP_EMAIL: str = ""
+
     TARGET_STATE: str = "Andhra Pradesh"
     TARGET_CROPS: tuple[str, ...] = ("paddy", "cotton", "maize", "groundnut", "chilli")
 
