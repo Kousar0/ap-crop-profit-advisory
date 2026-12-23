@@ -1,14 +1,40 @@
 """Pydantic schemas for requests and responses."""
 from datetime import datetime, date
-from pydantic import BaseModel, Field
+import re
+from pydantic import BaseModel, Field, field_validator
 
 
 class RegisterRequest(BaseModel):
     name: str = Field(min_length=2, max_length=120)
-    phone: str = Field(min_length=6, max_length=20)
+    phone: str = Field(min_length=10, max_length=15)
     password: str = Field(min_length=6, max_length=100)
     language: str = Field(default="en", pattern="^(en|te|hi|kn)$")
     consent_accepted: bool = True
+
+    @field_validator("name")
+    @classmethod
+    def validate_name(cls, v: str) -> str:
+        v = v.strip()
+        if len(v) < 2 or not any(c.isalpha() for c in v):
+            raise ValueError("Name must be at least 2 characters and contain letters.")
+        return v
+
+    @field_validator("phone")
+    @classmethod
+    def validate_phone(cls, v: str) -> str:
+        digits = re.sub(r"\D", "", v)
+        if len(digits) == 12 and digits.startswith("91"):
+            digits = digits[2:]
+        if not re.match(r"^[6-9]\d{9}$", digits):
+            raise ValueError("Enter a valid 10-digit Indian mobile number starting with 6-9.")
+        return digits
+
+    @field_validator("password")
+    @classmethod
+    def validate_password(cls, v: str) -> str:
+        if not any(c.isalpha() for c in v) or not any(c.isdigit() for c in v):
+            raise ValueError("Password must include at least 1 letter and 1 number.")
+        return v
 
 
 class LoginRequest(BaseModel):

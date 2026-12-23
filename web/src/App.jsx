@@ -59,6 +59,7 @@ export default function App() {
   const [regName, setRegName] = useState('')
   const [regPhone, setRegPhone] = useState('')
   const [regPass, setRegPass] = useState('')
+  const [regConfirmPass, setRegConfirmPass] = useState('')
   const [regLang, setRegLang] = useState('te')
   const [regConsent, setRegConsent] = useState(true)
   const [authErr, setAuthErr] = useState('')
@@ -245,13 +246,34 @@ export default function App() {
   async function doRegister(e) {
     e.preventDefault()
     setAuthErr('')
+    if (regName.trim().length < 2) {
+      setAuthErr('Please enter your full name (at least 2 characters).')
+      return
+    }
+    const cleanPhone = regPhone.replace(/\D/g, '')
+    if (!/^[6-9]\d{9}$/.test(cleanPhone)) {
+      setAuthErr('Enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.')
+      return
+    }
+    if (regPass.length < 6 || !/[A-Za-z]/.test(regPass) || !/\d/.test(regPass)) {
+      setAuthErr('Password must be at least 6 characters with at least 1 letter and 1 number.')
+      return
+    }
+    if (regPass !== regConfirmPass) {
+      setAuthErr('Passwords do not match.')
+      return
+    }
+    if (!regConsent) {
+      setAuthErr('Please accept the consent checkbox to create an account.')
+      return
+    }
     try {
       const res = await fetch(`${API}/auth/register`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          name: regName,
-          phone: regPhone,
+          name: regName.trim(),
+          phone: cleanPhone,
           password: regPass,
           language: regLang,
           consent_accepted: regConsent,
@@ -259,7 +281,8 @@ export default function App() {
       })
       const data = await res.json()
       if (!res.ok) {
-        setAuthErr(data.detail || 'Registration failed')
+        const msg = Array.isArray(data.detail) ? data.detail.map((d) => d.msg).join(', ') : data.detail
+        setAuthErr(msg || 'Registration failed')
         return
       }
       localStorage.setItem('token', data.access_token)
@@ -327,8 +350,23 @@ export default function App() {
     loadFarms()
   }
 
+  const [recErr, setRecErr] = useState('')
+
   async function runRecommend() {
     if (!token) return
+    setRecErr('')
+    if (Number(acres) <= 0 || Number(acres) > 1000) {
+      setRecErr('Land size must be between 0.1 and 1000 acres.')
+      return
+    }
+    if (Number(soilPh) < 4.0 || Number(soilPh) > 9.5) {
+      setRecErr('Soil pH must be between 4.0 and 9.5.')
+      return
+    }
+    if (Number(rainMm) < 200 || Number(rainMm) > 2000) {
+      setRecErr('Expected season rainfall must be between 200 and 2000 mm.')
+      return
+    }
     setLoadingRec(true)
     try {
       const res = await fetch(`${API}/recommend`, {
@@ -710,20 +748,38 @@ export default function App() {
               </>
             ) : (
               <form onSubmit={doRegister} className="space-y-3">
-                <input required value={regName} onChange={(e) => setRegName(e.target.value)} placeholder="Full Name (e.g., Srinivas Rao)" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
-                <input required value={regPhone} onChange={(e) => setRegPhone(e.target.value)} placeholder="Mobile Number (10 digits)" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
-                <input required type="password" value={regPass} onChange={(e) => setRegPass(e.target.value)} placeholder="Password (min 6 chars)" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
-                <select value={regLang} onChange={(e) => setRegLang(e.target.value)} className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm">
-                  <option value="en">Preferred Language: English</option>
-                  <option value="te">Preferred Language: తెలుగు (Telugu)</option>
-                  <option value="hi">Preferred Language: हिंदी (Hindi)</option>
-                  <option value="kn">Preferred Language: ಕನ್ನಡ (Kannada)</option>
-                </select>
+                <div>
+                  <label className="text-xs font-semibold text-slate-600">Full Name *</label>
+                  <input required value={regName} onChange={(e) => setRegName(e.target.value)} placeholder="e.g., Srinivas Rao" className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label className="text-xs font-semibold text-slate-600">10-Digit Mobile Number *</label>
+                  <input required value={regPhone} onChange={(e) => setRegPhone(e.target.value)} placeholder="e.g., 9876543215" maxLength={10} className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  <div>
+                    <label className="text-xs font-semibold text-slate-600">Password *</label>
+                    <input required type="password" value={regPass} onChange={(e) => setRegPass(e.target.value)} placeholder="Min 6 chars (A-z + 0-9)" className="w-full mt-1 border border-slate-300 rounded-xl px-3 py-2.5 text-sm" />
+                  </div>
+                  <div>
+                    <label className="text-xs font-semibold text-slate-600">Confirm Password *</label>
+                    <input required type="password" value={regConfirmPass} onChange={(e) => setRegConfirmPass(e.target.value)} placeholder="Re-enter password" className="w-full mt-1 border border-slate-300 rounded-xl px-3 py-2.5 text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label className="text-xs font-semibold text-slate-600">Preferred Language</label>
+                  <select value={regLang} onChange={(e) => setRegLang(e.target.value)} className="w-full mt-1 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm">
+                    <option value="en">English</option>
+                    <option value="te">తెలుగు (Telugu)</option>
+                    <option value="hi">हिंदी (Hindi)</option>
+                    <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                  </select>
+                </div>
                 <label className="flex items-start gap-2 text-xs text-slate-600">
                   <input type="checkbox" checked={regConsent} onChange={(e) => setRegConsent(e.target.checked)} className="mt-0.5" />
                   <span>I consent to store my farm details to receive crop profit, weather, and disease advisory.</span>
                 </label>
-                {authErr && <p className="text-xs text-rose-600 font-medium">{authErr}</p>}
+                {authErr && <p className="text-xs text-rose-600 font-semibold bg-rose-50 border border-rose-200 rounded-xl p-2">{authErr}</p>}
                 <button type="submit" className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm">
                   Create Farmer Account
                 </button>
@@ -842,6 +898,7 @@ export default function App() {
                         </select>
                       </div>
                     </div>
+                    {recErr && <p className="text-xs text-rose-600 font-semibold bg-rose-50 border border-rose-200 rounded-xl p-2">{recErr}</p>}
                     <button onClick={runRecommend} disabled={loadingRec} className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-700 to-teal-700 hover:from-emerald-800 hover:to-teal-800 text-white font-bold text-sm shadow-sm">
                       {loadingRec ? 'Running All 5 AI Models...' : t.recommendBtn}
                     </button>
