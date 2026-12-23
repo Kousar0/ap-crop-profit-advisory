@@ -1,5 +1,8 @@
 # 🌾 KrishiProfit AI — Andhra Pradesh Crop Profitability & Real-Time Smart Advisory
 
+**Author:** H. Kousar  
+**Live App:** https://crop-profit-advisory-ai.onrender.com  
+
 An intelligent, full-stack agricultural decision support platform built for **all 26 districts of Andhra Pradesh** (`Paddy`, `Cotton`, `Maize`, `Groundnut`, `Chilli`).  
 Combines a **4-Model AI Ensemble** (`LightGBM`, `Random Forest`, `Gradient Boosting`, `Ridge`), **SHAP explainability**, **real-time WebSocket market & weather streams**, **leaf image health & fertilizer/care guidance**, and **multilingual support** (`English`, `తెలుగు`, `हिंदी`, `ಕನ್ನಡ`).
 

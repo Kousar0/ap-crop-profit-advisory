@@ -1333,6 +1333,9 @@ export default function App() {
           </>
         )}
       </main>
+      <footer className="bg-white border-t border-slate-200 py-3 px-4 text-center text-xs text-slate-500 no-print">
+        KrishiProfit AI — Andhra Pradesh Smart Crop Advisory | Built by <span className="font-semibold text-emerald-800">H. Kousar</span>
+      </footer>
     </div>
   )
 }
