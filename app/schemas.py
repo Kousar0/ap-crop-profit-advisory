@@ -46,6 +46,8 @@ class UserOut(BaseModel):
     id: int
     name: str
     phone: str
+    email: str | None = None
+    selfie_path: str | None = None
     role: str
     language: str
     consent_accepted: bool = True
@@ -190,6 +192,28 @@ class ProfileUpdateRequest(BaseModel):
 class RoleUpdateRequest(BaseModel):
     role: str = Field(pattern="^(farmer|agronomist|admin)$")
     is_active: bool = True
+
+
+class SendEmailOtpRequest(BaseModel):
+    email: str = Field(min_length=5, max_length=160)
+    role: str = Field(default="admin", pattern="^(farmer|agronomist|admin)$")
+    name: str = Field(default="User", min_length=2, max_length=120)
+
+
+class EmailPdfRequest(BaseModel):
+    email: str = Field(min_length=5, max_length=160)
+    district: str = "Guntur"
+    acres: float = 2.0
+    soil_ph: float = 6.5
+    rain_mm: float = 850.0
+    water_source: str = "canal"
+    season: str = "kharif"
+
+
+class FertilizerCalcRequest(BaseModel):
+    crop: str = "paddy"
+    acres: float = Field(gt=0, le=1000)
+    soil_ph: float = Field(default=6.5, ge=4.0, le=9.5)
 
 
 class BroadcastAlertRequest(BaseModel):

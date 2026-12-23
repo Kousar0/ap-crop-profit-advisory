@@ -4,13 +4,17 @@ import {
   AlertTriangle,
   Bell,
   BookOpen,
+  Camera,
   CloudRain,
   Cpu,
+  Download,
   History,
   Leaf,
+  Mail,
   MapPin,
   MessageSquare,
   Mic,
+  PhoneCall,
   Plus,
   Printer,
   Send,
@@ -18,6 +22,7 @@ import {
   Sliders,
   Sprout,
   Star,
+  Sun,
   Trash2,
   TrendingUp,
   Upload,
@@ -25,6 +30,7 @@ import {
   UserCheck,
   Volume2,
   Wind,
+  Wrench,
 } from 'lucide-react'
 import DistrictMap from './components/DistrictMap'
 import { LivePriceSparkline, ProfitComparisonChart } from './components/AnalyticsCharts'
@@ -58,6 +64,13 @@ export default function App() {
   const [loginPass, setLoginPass] = useState(DEMO_ACCOUNTS.farmer.password)
   const [regName, setRegName] = useState('')
   const [regPhone, setRegPhone] = useState('')
+  const [regRole, setRegRole] = useState('farmer')
+  const [regEmail, setRegEmail] = useState('')
+  const [regOtp, setRegOtp] = useState('')
+  const [regChallengeId, setRegChallengeId] = useState('')
+  const [regOtpInfo, setRegOtpInfo] = useState('')
+  const [regSelfie, setRegSelfie] = useState(null)
+  const [regSelfiePreview, setRegSelfiePreview] = useState('')
   const [regPass, setRegPass] = useState('')
   const [regConfirmPass, setRegConfirmPass] = useState('')
   const [regLang, setRegLang] = useState('te')
@@ -111,6 +124,15 @@ export default function App() {
   const [csvResult, setCsvResult] = useState(null)
   const [csvErr, setCsvErr] = useState('')
 
+  // Farmer Tools, Daylight, Schemes & PDF Email
+  const [daylight, setDaylight] = useState(null)
+  const [apSchemes, setApSchemes] = useState(null)
+  const [calcCrop, setCalcCrop] = useState('paddy')
+  const [calcAcres, setCalcAcres] = useState(2.5)
+  const [calcResult, setCalcResult] = useState(null)
+  const [pdfEmail, setPdfEmail] = useState('')
+  const [pdfStatus, setPdfStatus] = useState('')
+
   // History & Feedback
   const [predHistory, setPredHistory] = useState([])
   const [fbRating, setFbRating] = useState(5)
@@ -147,12 +169,22 @@ export default function App() {
       .then((r) => r.json())
       .then((d) => Array.isArray(d) && setDistricts(d))
       .catch(() => {})
+
+    fetch(`${API}/realtime/ap-schemes`)
+      .then((r) => r.json())
+      .then(setApSchemes)
+      .catch(() => {})
   }, [])
 
   useEffect(() => {
     fetch(`${API}/realtime/weather/${encodeURIComponent(district)}`)
       .then((r) => r.json())
       .then(setWeather)
+      .catch(() => {})
+
+    fetch(`${API}/realtime/daylight/${encodeURIComponent(district)}`)
+      .then((r) => r.json())
+      .then(setDaylight)
       .catch(() => {})
   }, [district])
 
@@ -283,6 +315,26 @@ export default function App() {
     }
   }
 
+  async function sendRegOtp() {
+    setAuthErr('')
+    setRegOtpInfo('')
+    if (!regEmail.includes('@')) {
+      setAuthErr('Enter a valid email address first.')
+      return
+    }
+    const res = await fetch(`${API}/auth/send-email-otp`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: regEmail.trim(), role: regRole, name: regName.trim() || 'User' }),
+    })
+    const data = await res.json()
+    if (!res.ok) setAuthErr(data.detail || 'Could not send OTP')
+    else {
+      setRegChallengeId(data.challenge_id)
+      setRegOtpInfo(data.message)
+    }
+  }
+
   async function doRegister(e) {
     e.preventDefault()
     setAuthErr('')
@@ -303,21 +355,34 @@ export default function App() {
       setAuthErr('Passwords do not match.')
       return
     }
+    if ((regRole === 'admin' || regRole === 'agronomist') && (!regEmail.includes('@') || !regChallengeId || !/^\d{6}$/.test(regOtp))) {
+      setAuthErr(`${regRole.toUpperCase()} registration requires Email + 6-digit Email OTP. Click Send OTP first.`)
+      return
+    }
+    if (regRole === 'farmer' && !regSelfie) {
+      setAuthErr('Farmer registration requires a Selfie photo (only selfie/portrait accepted).')
+      return
+    }
     if (!regConsent) {
       setAuthErr('Please accept the consent checkbox to create an account.')
       return
     }
     try {
-      const res = await fetch(`${API}/auth/register`, {
+      const fd = new FormData()
+      fd.append('name', regName.trim())
+      fd.append('phone', cleanPhone)
+      fd.append('password', regPass)
+      fd.append('role', regRole)
+      fd.append('language', regLang)
+      fd.append('email', regEmail.trim())
+      fd.append('otp', regOtp.trim())
+      fd.append('challenge_id', regChallengeId)
+      fd.append('consent_accepted', String(regConsent))
+      if (regSelfie) fd.append('selfie', regSelfie)
+
+      const res = await fetch(`${API}/auth/register-with-selfie`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: regName.trim(),
-          phone: cleanPhone,
-          password: regPass,
-          language: regLang,
-          consent_accepted: regConsent,
-        }),
+        body: fd,
       })
       const data = await res.json()
       if (!res.ok) {
@@ -330,7 +395,7 @@ export default function App() {
       setToken(data.access_token)
       setUser(data.user)
       setLang(data.user.language || 'en')
-      setTab('profile')
+      setTab(data.user.role === 'admin' ? 'admin' : data.user.role === 'agronomist' ? 'expert' : 'profile')
     } catch {
       setAuthErr('Cannot reach API server')
     }
@@ -505,6 +570,45 @@ export default function App() {
       }),
     })
     if (res.ok) setFbSaved(`Saved feedback for prediction #${predictionId}!`)
+  }
+
+  async function downloadPdfReport() {
+    const res = await fetch(`${API}/report/download-pdf`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify({ district, acres: Number(acres), soil_ph: Number(soilPh), rain_mm: Number(rainMm), water_source: waterSource, season }),
+    })
+    if (res.ok) {
+      const blob = await res.blob()
+      const url = URL.createObjectURL(blob)
+      const a = document.createElement('a')
+      a.href = url
+      a.download = `KrishiProfit_${district}_Report.pdf`
+      a.click()
+      URL.revokeObjectURL(url)
+    }
+  }
+
+  async function emailPdfReport(e) {
+    e.preventDefault()
+    setPdfStatus('Sending PDF...')
+    const res = await fetch(`${API}/report/email-pdf`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify({ email: pdfEmail, district, acres: Number(acres), soil_ph: Number(soilPh), rain_mm: Number(rainMm), water_source: waterSource, season }),
+    })
+    const data = await res.json()
+    setPdfStatus(res.ok ? `Sent PDF to ${data.email}!` : (data.detail || 'Could not send email'))
+  }
+
+  async function runFertCalculator(e) {
+    e.preventDefault()
+    const res = await fetch(`${API}/tools/fertilizer-calculator`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ crop: calcCrop, acres: Number(calcAcres), soil_ph: Number(soilPh) }),
+    })
+    if (res.ok) setCalcResult(await res.json())
   }
 
   async function uploadCsv(e) {
@@ -740,17 +844,59 @@ export default function App() {
 
       <main className="max-w-7xl mx-auto w-full px-4 py-5 flex-1">
         {!user ? (
-          <div className="max-w-md mx-auto bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden mt-6">
-            {/* Branded Cover Photo & Logo Banner */}
-            <div className="bg-gradient-to-r from-emerald-900 via-emerald-800 to-teal-700 p-5 text-center text-white">
-              <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white/15 border border-white/30 mb-2">
-                <Sprout className="w-7 h-7 text-emerald-200" />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mt-4">
+            {/* Hero Welcome Showcase */}
+            <div className="lg:col-span-7 space-y-4">
+              <div className="bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-800 text-white rounded-3xl p-7 shadow-lg">
+                <span className="px-3 py-1 rounded-full bg-emerald-700/80 border border-emerald-500/40 text-xs font-bold text-emerald-200">
+                  🌾 Built for All 26 Districts of Andhra Pradesh
+                </span>
+                <h2 className="text-3xl font-extrabold mt-3 leading-tight">
+                  Maximize Farm Profit, Minimize Risk with Real-Time AI
+                </h2>
+                <p className="text-sm text-emerald-100 mt-2 leading-relaxed">
+                  Compare 5 AI/ML models (LightGBM, Random Forest, Gradient Boosting, Extra Trees & Ridge) for Paddy, Cotton, Maize, Groundnut & Chilli — with live AP mandi prices, Open-Meteo weather, leaf disease screening, fertilizer plans, and PDF email reports.
+                </p>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5 text-center">
+                  <div className="bg-white/10 rounded-2xl p-3"><p className="text-xl font-extrabold">26</p><p className="text-[11px] text-emerald-200">AP Districts</p></div>
+                  <div className="bg-white/10 rounded-2xl p-3"><p className="text-xl font-extrabold">5 AI</p><p className="text-[11px] text-emerald-200">ML Models</p></div>
+                  <div className="bg-white/10 rounded-2xl p-3"><p className="text-xl font-extrabold">4</p><p className="text-[11px] text-emerald-200">Languages</p></div>
+                  <div className="bg-white/10 rounded-2xl p-3"><p className="text-xl font-extrabold">Live</p><p className="text-[11px] text-emerald-200">WebSockets</p></div>
+                </div>
               </div>
-              <h2 className="text-lg font-extrabold tracking-tight">{t.appTitle}</h2>
-              <p className="text-[11px] text-emerald-200">5-Model AI Ensemble • Real-Time AP Advisory</p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+                  <h3 className="font-bold text-sm text-slate-800 flex items-center gap-1.5 mb-2"><Sun className="w-4 h-4 text-amber-500" /> Live Solar & Spray Window ({district})</h3>
+                  {daylight ? (
+                    <div className="text-xs text-slate-600 space-y-1">
+                      <p>Day Length: <b>{daylight.day_length}</b></p>
+                      <p className="text-emerald-800 font-medium">{daylight.best_spray_window}</p>
+                    </div>
+                  ) : <p className="text-xs text-slate-400">Loading solar schedule...</p>}
+                </div>
+                <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+                  <h3 className="font-bold text-sm text-slate-800 flex items-center gap-1.5 mb-2"><PhoneCall className="w-4 h-4 text-emerald-700" /> AP Farmer Helplines</h3>
+                  <div className="text-xs text-slate-600 space-y-1">
+                    {apSchemes?.helplines?.map((h) => (
+                      <p key={h.number}>• {h.name}: <b className="text-emerald-800">{h.number}</b></p>
+                    ))}
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <div className="p-6">
+            {/* Auth Card: Sign In / Create Account */}
+            <div className="lg:col-span-5 bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+              <div className="bg-gradient-to-r from-emerald-900 via-emerald-800 to-teal-700 p-4 text-center text-white">
+                <div className="inline-flex items-center justify-center w-11 h-11 rounded-2xl bg-white/15 border border-white/30 mb-1.5">
+                  <Sprout className="w-6 h-6 text-emerald-200" />
+                </div>
+                <h2 className="text-base font-extrabold tracking-tight">{t.appTitle}</h2>
+                <p className="text-[11px] text-emerald-200">Farmer Selfie • Admin & Agronomist Email OTP</p>
+              </div>
+
+              <div className="p-5">
               {otpChallenge ? (
                 <form onSubmit={verifyAdminOtp} className="space-y-4">
                   <div className="p-3 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900">
@@ -907,6 +1053,9 @@ export default function App() {
               <button onClick={() => setTab('csv')} className={`flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-xs transition ${tab === 'csv' ? 'bg-emerald-700 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}`}>
                 <Upload className="w-4 h-4" /> {t.tabCsv}
               </button>
+              <button onClick={() => setTab('tools')} className={`flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-xs transition ${tab === 'tools' ? 'bg-emerald-700 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}`}>
+                <Wrench className="w-4 h-4" /> Farmer Tools & Schemes
+              </button>
               <button onClick={() => { setTab('profile'); loadFarms() }} className={`flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-xs transition ${tab === 'profile' ? 'bg-emerald-700 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}`}>
                 <User className="w-4 h-4" /> Profile & Farms
               </button>
@@ -1012,11 +1161,24 @@ export default function App() {
                     </div>
                   ) : (
                     <>
-                      <div className="flex flex-wrap items-center justify-between gap-2 bg-white p-3 rounded-xl border border-slate-200 text-xs">
-                        <span>Ensemble: <b>{recData.model_version}</b> | Data Date: <b>{recData.data_date}</b></span>
-                        <button onClick={() => window.print()} className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold no-print">
-                          <Printer className="w-3.5 h-3.5" /> {t.printBtn}
-                        </button>
+                      <div className="bg-white p-3 rounded-xl border border-slate-200 text-xs space-y-2">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span>Ensemble: <b>{recData.model_version}</b> | Data Date: <b>{recData.data_date}</b></span>
+                          <div className="flex gap-2 no-print">
+                            <button onClick={downloadPdfReport} className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-700 text-white font-semibold">
+                              <Download className="w-3.5 h-3.5" /> Download PDF
+                            </button>
+                            <button onClick={() => window.print()} className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 font-semibold">
+                              <Printer className="w-3.5 h-3.5" /> {t.printBtn}
+                            </button>
+                          </div>
+                        </div>
+                        <form onSubmit={emailPdfReport} className="flex flex-wrap items-center gap-2 pt-1 border-t border-slate-100 no-print">
+                          <Mail className="w-4 h-4 text-emerald-700" />
+                          <input type="email" required value={pdfEmail} onChange={(e) => setPdfEmail(e.target.value)} placeholder="Send PDF report to email (e.g. farmer@gmail.com)" className="flex-1 min-w-[200px] border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs" />
+                          <button type="submit" className="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold">Email PDF Report</button>
+                          {pdfStatus && <span className="text-emerald-800 font-semibold">{pdfStatus}</span>}
+                        </form>
                       </div>
 
                       <ProfitComparisonChart crops={recData.ranked_crops} />
@@ -1197,6 +1359,49 @@ export default function App() {
                     </div>
                   </div>
                 )}
+              </div>
+            )}
+
+            {/* TAB 3B: FARMER TOOLS & AP SCHEMES */}
+            {tab === 'tools' && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+                  <h2 className="font-bold text-lg flex items-center gap-2"><Wrench className="w-5 h-5 text-emerald-700" /> Exact Fertilizer, Seed & Water Calculator</h2>
+                  <form onSubmit={runFertCalculator} className="grid grid-cols-2 gap-3 text-xs">
+                    <div>
+                      <label className="font-semibold text-slate-600">Crop</label>
+                      <select value={calcCrop} onChange={(e) => setCalcCrop(e.target.value)} className="w-full mt-1 border border-slate-300 rounded-xl p-2">
+                        <option value="paddy">Paddy</option><option value="cotton">Cotton</option><option value="maize">Maize</option><option value="groundnut">Groundnut</option><option value="chilli">Chilli</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label className="font-semibold text-slate-600">Acres</label>
+                      <input type="number" step="0.5" value={calcAcres} onChange={(e) => setCalcAcres(e.target.value)} className="w-full mt-1 border border-slate-300 rounded-xl p-2" />
+                    </div>
+                    <button type="submit" className="col-span-2 py-2.5 rounded-xl bg-emerald-700 text-white font-semibold">Calculate Exact Dose</button>
+                  </form>
+                  {calcResult && (
+                    <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs space-y-1.5">
+                      <p className="font-bold text-emerald-900 capitalize">{calcResult.crop} ({calcResult.acres} acres)</p>
+                      <p>• Urea: <b>{calcResult.urea_kg} kg</b> | DAP: <b>{calcResult.dap_kg} kg</b> | MOP: <b>{calcResult.mop_kg} kg</b></p>
+                      <p>• Zinc: <b>{calcResult.zinc_kg} kg</b> | Gypsum: <b>{calcResult.gypsum_kg} kg</b> | Seed: <b>{calcResult.seed_kg} kg</b></p>
+                      <p>• Irrigation: <b>{calcResult.irrigation_schedule}</b></p>
+                      <p className="text-amber-900 font-medium">{calcResult.ph_note}</p>
+                    </div>
+                  )}
+                </div>
+
+                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                  <h2 className="font-bold text-lg">Andhra Pradesh Farmer Schemes & Helplines</h2>
+                  <div className="space-y-2 text-xs">
+                    {apSchemes?.schemes?.map((s) => (
+                      <div key={s.title} className="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                        <p className="font-bold text-emerald-900">{s.title}</p>
+                        <p className="text-slate-600">{s.benefit}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </div>
             )}
 

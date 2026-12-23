@@ -4,6 +4,7 @@ from decimal import Decimal
 from pathlib import Path
 import uuid
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
+from fastapi.responses import Response
 from sqlalchemy import or_
 from sqlalchemy.orm import Session
 from app.auth import get_current_user
@@ -11,8 +12,9 @@ from app.database import get_db
 from app.ml.disease import CONFIDENCE_THRESHOLD, check_image_quality, screen_leaf_image
 from app.ml.engine import recommend_crops
 from app.models import AdvisoryNote, DiseaseCase, Feedback, Prediction, Question, User
+from app.pdf_service import generate_advisory_pdf, send_pdf_report_email
 from app.realtime import LIVE_PRICES, ws_manager
-from app.schemas import AskRequest, FeedbackCreate, RecommendRequest, RecommendResponse, WhatIfRequest
+from app.schemas import AskRequest, EmailPdfRequest, FeedbackCreate, FertilizerCalcRequest, RecommendRequest, RecommendResponse, WhatIfRequest
 
 router = APIRouter(tags=["advisory"])
 UPLOAD_DIR = Path("data/uploads")
@@ -217,6 +219,78 @@ async def upload_crop_csv(
         "preview": preview,
         "saved_to": str(save_path),
         "message": f"Loaded {len(df)} rows with {len(cols)} columns. Ready for analysis.",
+    }
+
+
+@router.post("/report/download-pdf")
+def download_pdf_report(
+    req: RecommendRequest,
+    current_user: User = Depends(get_current_user),
+):
+    rec = recommend_crops(
+        district=req.district,
+        acres=req.acres,
+        soil_ph=req.soil_ph,
+        rain_mm=req.rain_mm,
+        water_source=req.water_source,
+        season=req.season,
+        live_prices=LIVE_PRICES,
+    )
+    pdf_bytes = generate_advisory_pdf(rec, farmer_name=current_user.name)
+    return Response(
+        content=pdf_bytes,
+        media_type="application/pdf",
+        headers={"Content-Disposition": f'attachment; filename="KrishiProfit_{req.district}_Report.pdf"'},
+    )
+
+
+@router.post("/report/email-pdf")
+def email_pdf_report(
+    req: EmailPdfRequest,
+    current_user: User = Depends(get_current_user),
+):
+    if "@" not in req.email:
+        raise HTTPException(status_code=400, detail="Enter a valid email address.")
+    rec = recommend_crops(
+        district=req.district,
+        acres=req.acres,
+        soil_ph=req.soil_ph,
+        rain_mm=req.rain_mm,
+        water_source=req.water_source,
+        season=req.season,
+        live_prices=LIVE_PRICES,
+    )
+    pdf_bytes = generate_advisory_pdf(rec, farmer_name=current_user.name)
+    sent, msg = send_pdf_report_email(req.email.strip(), current_user.name, req.district, pdf_bytes)
+    if not sent:
+        raise HTTPException(status_code=503, detail=f"Could not send email: {msg}")
+    return {"status": "sent", "message": msg, "email": req.email}
+
+
+@router.post("/tools/fertilizer-calculator")
+def fertilizer_calculator(req: FertilizerCalcRequest):
+    doses_per_acre = {
+        "paddy": {"urea_kg": 45, "dap_kg": 25, "mop_kg": 35, "gypsum_kg": 0, "zinc_kg": 10, "seed_kg": 25, "water_days": "Every 3-4 days (2-3 cm standing)"},
+        "cotton": {"urea_kg": 50, "dap_kg": 25, "mop_kg": 30, "gypsum_kg": 0, "zinc_kg": 5, "seed_kg": 2, "water_days": "Every 10-12 days"},
+        "maize": {"urea_kg": 50, "dap_kg": 30, "mop_kg": 15, "gypsum_kg": 0, "zinc_kg": 10, "seed_kg": 8, "water_days": "Every 7-10 days"},
+        "groundnut": {"urea_kg": 15, "dap_kg": 35, "mop_kg": 15, "gypsum_kg": 200, "zinc_kg": 5, "seed_kg": 45, "water_days": "Every 8-10 days (critical at pegging)"},
+        "chilli": {"urea_kg": 60, "dap_kg": 35, "mop_kg": 45, "gypsum_kg": 0, "zinc_kg": 10, "seed_kg": 0.6, "water_days": "Drip every 2-3 days"},
+    }
+    base = doses_per_acre.get(req.crop.lower(), doses_per_acre["paddy"])
+    ph_note = "Soil pH is acidic (<5.5): consider agricultural lime." if req.soil_ph < 5.5 else (
+        "Soil pH is alkaline (>8.0): consider gypsum & organic manure." if req.soil_ph > 8.0 else "Soil pH is ideal for nutrient uptake."
+    )
+    return {
+        "crop": req.crop,
+        "acres": req.acres,
+        "urea_kg": round(base["urea_kg"] * req.acres, 1),
+        "dap_kg": round(base["dap_kg"] * req.acres, 1),
+        "mop_kg": round(base["mop_kg"] * req.acres, 1),
+        "gypsum_kg": round(base["gypsum_kg"] * req.acres, 1),
+        "zinc_kg": round(base["zinc_kg"] * req.acres, 1),
+        "seed_kg": round(base["seed_kg"] * req.acres, 1),
+        "irrigation_schedule": base["water_days"],
+        "ph_note": ph_note,
     }
 
 

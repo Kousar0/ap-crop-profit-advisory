@@ -96,7 +96,49 @@ def send_admin_otp_email(to_email: str, admin_name: str, otp: str) -> tuple[bool
         return False, str(exc)
 
 
-def create_otp_challenge(user_id: int, admin_name: str) -> dict:
+def create_email_otp(email: str, name: str, purpose: str = "registration", user_id: int | None = None) -> dict:
+    otp = f"{secrets.randbelow(900000) + 100000}"
+    challenge_id = uuid.uuid4().hex
+    clean_email = email.strip().lower()
+    _OTP_STORE[challenge_id] = {
+        "user_id": user_id,
+        "email": clean_email,
+        "purpose": purpose,
+        "admin_name": name,
+        "otp": otp,
+        "expires_at": datetime.now(timezone.utc) + timedelta(minutes=10),
+        "attempts": 0,
+    }
+    sent, info = send_admin_otp_email(clean_email, name, otp)
+    return {
+        "challenge_id": challenge_id,
+        "sent": sent,
+        "info": info,
+        "masked_email": mask_email(clean_email),
+        "otp_for_test": otp if not sent else None,
+    }
+
+
+def verify_email_otp(challenge_id: str, email: str, otp: str) -> bool:
+    entry = _OTP_STORE.get(challenge_id)
+    if not entry:
+        return False
+    if entry.get("email") != email.strip().lower():
+        return False
+    if datetime.now(timezone.utc) > entry["expires_at"]:
+        _OTP_STORE.pop(challenge_id, None)
+        return False
+    entry["attempts"] += 1
+    if entry["attempts"] > 5:
+        _OTP_STORE.pop(challenge_id, None)
+        return False
+    if secrets.compare_digest(entry["otp"], otp.strip()):
+        _OTP_STORE.pop(challenge_id, None)
+        return True
+    return False
+
+
+def create_otp_challenge(user_id: int, admin_name: str, user_email: str | None = None) -> dict:
     otp = f"{secrets.randbelow(900000) + 100000}"
     challenge_id = uuid.uuid4().hex
     _OTP_STORE[challenge_id] = {
@@ -106,7 +148,7 @@ def create_otp_challenge(user_id: int, admin_name: str) -> dict:
         "expires_at": datetime.now(timezone.utc) + timedelta(minutes=5),
         "attempts": 0,
     }
-    target_email = (settings.ADMIN_OTP_EMAIL or settings.SMTP_USER).strip()
+    target_email = (user_email or settings.ADMIN_OTP_EMAIL or settings.SMTP_USER).strip()
     sent, info = send_admin_otp_email(target_email, admin_name, otp)
     return {
         "challenge_id": challenge_id,

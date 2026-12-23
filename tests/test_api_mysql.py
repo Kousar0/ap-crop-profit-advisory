@@ -222,3 +222,48 @@ def test_admin_only_otp_flow():
     assert ok.status_code == 200
     assert ok.json()["access_token"] is not None
     assert ok.json()["user"]["role"] == "admin"
+
+
+def test_farmer_selfie_reg_and_pdf_and_tools():
+    # Farmer reg without selfie fails
+    no_selfie = client.post(
+        "/auth/register-with-selfie",
+        data={"name": "Raju", "phone": "9111111111", "password": "Password1", "role": "farmer"},
+    )
+    assert no_selfie.status_code == 400
+
+    # Farmer reg with valid selfie succeeds without OTP
+    img = Image.new("RGB", (224, 224), color=(180, 140, 110))
+    for x in range(0, 224, 4):
+        for y in range(0, 224, 4):
+            img.putpixel((x, y), (60, 90, 120))
+    buf = io.BytesIO()
+    img.save(buf, format="JPEG")
+    buf.seek(0)
+
+    ok_farmer = client.post(
+        "/auth/register-with-selfie",
+        data={"name": "Raju Farmer", "phone": "9111111112", "password": "Password1", "role": "farmer", "language": "te"},
+        files={"selfie": ("selfie.jpg", buf.getvalue(), "image/jpeg")},
+    )
+    assert ok_farmer.status_code == 201
+    token = ok_farmer.json()["access_token"]
+    assert ok_farmer.json()["user"]["selfie_path"] is not None
+
+    # PDF Download
+    pdf_res = client.post(
+        "/report/download-pdf",
+        headers={"Authorization": f"Bearer {token}"},
+        json={"district": "Guntur", "acres": 2.0, "soil_ph": 6.5, "rain_mm": 860, "water_source": "canal", "season": "kharif"},
+    )
+    assert pdf_res.status_code == 200
+    assert pdf_res.headers["content-type"] == "application/pdf"
+    assert pdf_res.content[:4] == b"%PDF"
+
+    # Fertilizer Calculator & AP Schemes
+    calc = client.post("/tools/fertilizer-calculator", json={"crop": "paddy", "acres": 2.0, "soil_ph": 6.5})
+    assert calc.status_code == 200
+    assert calc.json()["urea_kg"] == 90.0
+    schemes = client.get("/realtime/ap-schemes")
+    assert schemes.status_code == 200
+    assert len(schemes.json()["helplines"]) >= 3

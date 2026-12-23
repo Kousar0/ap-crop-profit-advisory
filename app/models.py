@@ -29,6 +29,8 @@ class User(Base):
     id: Mapped[int] = mapped_column(PKBigInt, primary_key=True, autoincrement=True)
     name: Mapped[str] = mapped_column(String(120), nullable=False)
     phone: Mapped[str] = mapped_column(String(20), unique=True, nullable=False, index=True)
+    email: Mapped[str | None] = mapped_column(String(160), nullable=True, index=True)
+    selfie_path: Mapped[str | None] = mapped_column(String(255), nullable=True)
     password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
     role: Mapped[str] = mapped_column(
         Enum("farmer", "agronomist", "admin", name="user_role"),
