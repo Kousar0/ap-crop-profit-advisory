@@ -18,7 +18,7 @@ from app.models import (
     User,
 )
 from app.realtime import ws_manager
-from app.schemas import ExpertReplyRequest, NoteCreate
+from app.schemas import BroadcastAlertRequest, ExpertReplyRequest, NoteCreate, RoleUpdateRequest
 
 router = APIRouter(tags=["expert-and-admin"])
 
@@ -203,7 +203,7 @@ def admin_overview(
     audits = db.query(AuditLog).order_by(AuditLog.id.desc()).limit(25).all()
     return {
         "users": [
-            {"id": u.id, "name": u.name, "phone": u.phone, "role": u.role, "language": u.language}
+            {"id": u.id, "name": u.name, "phone": u.phone, "role": u.role, "language": u.language, "is_active": u.is_active}
             for u in users
         ],
         "model_versions": [
@@ -258,3 +258,58 @@ def admin_retrain(
     db.add(AuditLog(user_id=current_user.id, action="model_retrained", details_json=m))
     db.commit()
     return {"version_tag": tag, "metrics": m}
+
+
+@router.patch("/admin/users/{user_id}/role")
+def update_user_role(
+    user_id: int,
+    req: RoleUpdateRequest,
+    current_user: User = Depends(require_role("admin")),
+    db: Session = Depends(get_db),
+):
+    target = db.get(User, user_id)
+    if not target:
+        raise HTTPException(status_code=404, detail="User not found.")
+    target.role = req.role
+    target.is_active = req.is_active
+    db.add(AuditLog(user_id=current_user.id, action="user_role_updated", details_json={"target_id": user_id, "role": req.role, "is_active": req.is_active}))
+    db.commit()
+    return {"id": target.id, "role": target.role, "is_active": target.is_active}
+
+
+@router.post("/admin/models/{model_id}/activate")
+def activate_model(
+    model_id: int,
+    current_user: User = Depends(require_role("admin")),
+    db: Session = Depends(get_db),
+):
+    mv = db.get(ModelVersion, model_id)
+    if not mv:
+        raise HTTPException(status_code=404, detail="Model version not found.")
+    db.query(ModelVersion).update({ModelVersion.is_active: False})
+    mv.is_active = True
+    db.add(AuditLog(user_id=current_user.id, action="model_activated", details_json={"version_tag": mv.version_tag}))
+    db.commit()
+    return {"id": mv.id, "version_tag": mv.version_tag, "is_active": True}
+
+
+@router.post("/admin/broadcast-alert")
+async def broadcast_alert(
+    req: BroadcastAlertRequest,
+    current_user: User = Depends(require_role("admin", "agronomist")),
+    db: Session = Depends(get_db),
+):
+    farmers = db.query(User).filter(User.role == "farmer", User.is_active.is_(True)).all()
+    for f in farmers:
+        db.add(Notification(user_id=f.id, kind=req.kind, title=req.title, message=req.message))
+    db.add(AuditLog(user_id=current_user.id, action="broadcast_alert", details_json={"title": req.title, "recipients": len(farmers)}))
+    db.commit()
+    for f in farmers:
+        await ws_manager.broadcast(f"notifications:{f.id}", {
+            "type": "notification",
+            "kind": req.kind,
+            "title": req.title,
+            "message": req.message,
+            "created_at": datetime.now(timezone.utc).isoformat(),
+        })
+    return {"status": "sent", "recipients": len(farmers)}

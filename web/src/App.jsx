@@ -1,20 +1,27 @@
 import { useEffect, useState, useCallback } from 'react'
 import {
   Activity,
+  AlertTriangle,
   Bell,
+  BookOpen,
   CloudRain,
   Cpu,
   History,
   Leaf,
+  MapPin,
   MessageSquare,
   Mic,
+  Plus,
   Printer,
+  Send,
   ShieldCheck,
   Sliders,
   Sprout,
   Star,
+  Trash2,
   TrendingUp,
   Upload,
+  User,
   UserCheck,
   Volume2,
   Wind,
@@ -45,8 +52,15 @@ export default function App() {
     }
   })
 
+  // Auth: Sign In vs Register
+  const [authMode, setAuthMode] = useState('login')
   const [loginPhone, setLoginPhone] = useState(DEMO_ACCOUNTS.farmer.phone)
   const [loginPass, setLoginPass] = useState(DEMO_ACCOUNTS.farmer.password)
+  const [regName, setRegName] = useState('')
+  const [regPhone, setRegPhone] = useState('')
+  const [regPass, setRegPass] = useState('')
+  const [regLang, setRegLang] = useState('te')
+  const [regConsent, setRegConsent] = useState(true)
   const [authErr, setAuthErr] = useState('')
 
   const [tab, setTab] = useState('recommend')
@@ -73,6 +87,13 @@ export default function App() {
   const [weather, setWeather] = useState(null)
   const [notifications, setNotifications] = useState([])
   const [showNotifs, setShowNotifs] = useState(false)
+
+  // Profile & My Farms
+  const [profileName, setProfileName] = useState(user?.name || '')
+  const [profileLang, setProfileLang] = useState(user?.language || 'en')
+  const [profileMsg, setProfileMsg] = useState('')
+  const [myFarms, setMyFarms] = useState([])
+  const [newFarmName, setNewFarmName] = useState('My Delta Plot')
 
   // Disease screening
   const [diseaseCrop, setDiseaseCrop] = useState('paddy')
@@ -101,7 +122,12 @@ export default function App() {
   // Expert & Admin
   const [expertQueue, setExpertQueue] = useState({ disease_cases: [], questions: [] })
   const [expertReplyText, setExpertReplyText] = useState({})
+  const [expertNotes, setExpertNotes] = useState([])
+  const [noteForm, setNoteForm] = useState({ crop: 'paddy', topic: '', language: 'en', content: '', source_name: 'ANGRAU Advisory', approved: true })
   const [adminOverview, setAdminOverview] = useState(null)
+  const [alertTitle, setAlertTitle] = useState('')
+  const [alertMsg, setAlertMsg] = useState('')
+  const [alertStatus, setAlertStatus] = useState('')
 
   const authHeaders = useCallback(
     () => (token ? { Authorization: `Bearer ${token}` } : {}),
@@ -150,6 +176,8 @@ export default function App() {
   // Real-time User Notifications WebSocket
   useEffect(() => {
     if (!user?.id || !token) return
+    setProfileName(user.name)
+    setProfileLang(user.language || 'en')
     fetch(`${API}/notifications`, { headers: authHeaders() })
       .then((r) => (r.ok ? r.json() : []))
       .then((d) => Array.isArray(d) && setNotifications(d))
@@ -176,6 +204,10 @@ export default function App() {
         .then((r) => (r.ok ? r.json() : null))
         .then((d) => d && setExpertQueue(d))
         .catch(() => {})
+      fetch(`${API}/expert/notes`, { headers: authHeaders() })
+        .then((r) => (r.ok ? r.json() : []))
+        .then((d) => Array.isArray(d) && setExpertNotes(d))
+        .catch(() => {})
     }
     loadQueue()
     const proto = window.location.protocol === 'https:' ? 'wss' : 'ws'
@@ -201,9 +233,41 @@ export default function App() {
       localStorage.setItem('user', JSON.stringify(data.user))
       setToken(data.access_token)
       setUser(data.user)
+      setLang(data.user.language || 'en')
       if (data.user.role === 'agronomist') setTab('expert')
       else if (data.user.role === 'admin') setTab('admin')
       else setTab('recommend')
+    } catch {
+      setAuthErr('Cannot reach API server')
+    }
+  }
+
+  async function doRegister(e) {
+    e.preventDefault()
+    setAuthErr('')
+    try {
+      const res = await fetch(`${API}/auth/register`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: regName,
+          phone: regPhone,
+          password: regPass,
+          language: regLang,
+          consent_accepted: regConsent,
+        }),
+      })
+      const data = await res.json()
+      if (!res.ok) {
+        setAuthErr(data.detail || 'Registration failed')
+        return
+      }
+      localStorage.setItem('token', data.access_token)
+      localStorage.setItem('user', JSON.stringify(data.user))
+      setToken(data.access_token)
+      setUser(data.user)
+      setLang(data.user.language || 'en')
+      setTab('profile')
     } catch {
       setAuthErr('Cannot reach API server')
     }
@@ -214,6 +278,53 @@ export default function App() {
     localStorage.removeItem('user')
     setToken('')
     setUser(null)
+    setRecData(null)
+  }
+
+  async function updateProfile(e) {
+    e.preventDefault()
+    setProfileMsg('')
+    const res = await fetch(`${API}/auth/me`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify({ name: profileName, language: profileLang }),
+    })
+    if (res.ok) {
+      const updated = await res.json()
+      setUser(updated)
+      localStorage.setItem('user', JSON.stringify(updated))
+      setLang(updated.language)
+      setProfileMsg('Profile saved successfully!')
+    }
+  }
+
+  function loadFarms() {
+    if (!token) return
+    fetch(`${API}/farms`, { headers: authHeaders() })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((d) => Array.isArray(d) && setMyFarms(d))
+  }
+
+  async function addFarm(e) {
+    e.preventDefault()
+    const res = await fetch(`${API}/farms`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify({
+        name: newFarmName,
+        district,
+        acres: Number(acres),
+        soil_ph: Number(soilPh),
+        water_source: waterSource,
+        season,
+      }),
+    })
+    if (res.ok) loadFarms()
+  }
+
+  async function deleteFarm(farmId) {
+    await fetch(`${API}/farms/${farmId}`, { method: 'DELETE', headers: authHeaders() })
+    loadFarms()
   }
 
   async function runRecommend() {
@@ -385,6 +496,28 @@ export default function App() {
     if (q.ok) setExpertQueue(await q.json())
   }
 
+  async function createExpertNote(e) {
+    e.preventDefault()
+    const res = await fetch(`${API}/expert/notes`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify(noteForm),
+    })
+    if (res.ok) {
+      setNoteForm({ ...noteForm, topic: '', content: '' })
+      fetch(`${API}/expert/notes`, { headers: authHeaders() })
+        .then((r) => r.json())
+        .then(setExpertNotes)
+    }
+  }
+
+  async function approveNote(noteId) {
+    await fetch(`${API}/expert/notes/${noteId}/approve`, { method: 'POST', headers: authHeaders() })
+    fetch(`${API}/expert/notes`, { headers: authHeaders() })
+      .then((r) => r.json())
+      .then(setExpertNotes)
+  }
+
   async function loadAdmin() {
     const r = await fetch(`${API}/admin/overview`, { headers: authHeaders() })
     if (r.ok) setAdminOverview(await r.json())
@@ -393,6 +526,36 @@ export default function App() {
   async function triggerRetrain() {
     await fetch(`${API}/admin/retrain`, { method: 'POST', headers: authHeaders() })
     loadAdmin()
+  }
+
+  async function activateModel(modelId) {
+    await fetch(`${API}/admin/models/${modelId}/activate`, { method: 'POST', headers: authHeaders() })
+    loadAdmin()
+  }
+
+  async function changeUserRole(userId, role) {
+    await fetch(`${API}/admin/users/${userId}/role`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify({ role, is_active: true }),
+    })
+    loadAdmin()
+  }
+
+  async function sendBroadcastAlert(e) {
+    e.preventDefault()
+    setAlertStatus('')
+    const res = await fetch(`${API}/admin/broadcast-alert`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...authHeaders() },
+      body: JSON.stringify({ title: alertTitle, message: alertMsg, kind: 'alert' }),
+    })
+    if (res.ok) {
+      const d = await res.json()
+      setAlertStatus(`Alert sent live to ${d.recipients} farmers!`)
+      setAlertTitle('')
+      setAlertMsg('')
+    }
   }
 
   const unreadCount = notifications.filter((n) => !n.is_read).length
@@ -499,36 +662,73 @@ export default function App() {
 
       <main className="max-w-7xl mx-auto w-full px-4 py-5 flex-1">
         {!user ? (
-          <div className="max-w-md mx-auto bg-white rounded-3xl shadow-md border border-slate-200 p-7 mt-8">
-            <div className="flex items-center gap-2 mb-2">
-              <Sprout className="w-6 h-6 text-emerald-700" />
-              <h2 className="text-xl font-extrabold text-slate-800">{t.loginBtn}</h2>
-            </div>
-            <p className="text-xs text-slate-500 mb-4">{t.demoSwitch}</p>
-            <div className="flex gap-2 mb-5">
-              {Object.entries(DEMO_ACCOUNTS).map(([k, acc]) => (
-                <button
-                  key={k}
-                  type="button"
-                  onClick={() => {
-                    setLoginPhone(acc.phone)
-                    setLoginPass(acc.password)
-                    doLogin(acc.phone, acc.password)
-                  }}
-                  className="flex-1 py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs border border-emerald-200 transition"
-                >
-                  {acc.label}
-                </button>
-              ))}
-            </div>
-            <div className="space-y-3">
-              <input value={loginPhone} onChange={(e) => setLoginPhone(e.target.value)} placeholder="Phone" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
-              <input type="password" value={loginPass} onChange={(e) => setLoginPass(e.target.value)} placeholder="Password" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
-              {authErr && <p className="text-xs text-rose-600 font-medium">{authErr}</p>}
-              <button onClick={() => doLogin(loginPhone, loginPass)} className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm">
-                {t.loginBtn}
+          <div className="max-w-md mx-auto bg-white rounded-3xl shadow-md border border-slate-200 p-7 mt-6">
+            <div className="flex gap-2 mb-5 bg-slate-100 p-1 rounded-2xl">
+              <button
+                type="button"
+                onClick={() => { setAuthMode('login'); setAuthErr('') }}
+                className={`flex-1 py-2 rounded-xl text-xs font-bold transition ${authMode === 'login' ? 'bg-white text-emerald-800 shadow-xs' : 'text-slate-600'}`}
+              >
+                Sign In
+              </button>
+              <button
+                type="button"
+                onClick={() => { setAuthMode('register'); setAuthErr('') }}
+                className={`flex-1 py-2 rounded-xl text-xs font-bold transition ${authMode === 'register' ? 'bg-white text-emerald-800 shadow-xs' : 'text-slate-600'}`}
+              >
+                Register (New Farmer)
               </button>
             </div>
+
+            {authMode === 'login' ? (
+              <>
+                <p className="text-xs text-slate-500 mb-3">{t.demoSwitch}</p>
+                <div className="flex gap-2 mb-4">
+                  {Object.entries(DEMO_ACCOUNTS).map(([k, acc]) => (
+                    <button
+                      key={k}
+                      type="button"
+                      onClick={() => {
+                        setLoginPhone(acc.phone)
+                        setLoginPass(acc.password)
+                        doLogin(acc.phone, acc.password)
+                      }}
+                      className="flex-1 py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs border border-emerald-200 transition"
+                    >
+                      {acc.label}
+                    </button>
+                  ))}
+                </div>
+                <div className="space-y-3">
+                  <input value={loginPhone} onChange={(e) => setLoginPhone(e.target.value)} placeholder="Phone" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                  <input type="password" value={loginPass} onChange={(e) => setLoginPass(e.target.value)} placeholder="Password" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                  {authErr && <p className="text-xs text-rose-600 font-medium">{authErr}</p>}
+                  <button onClick={() => doLogin(loginPhone, loginPass)} className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm">
+                    {t.loginBtn}
+                  </button>
+                </div>
+              </>
+            ) : (
+              <form onSubmit={doRegister} className="space-y-3">
+                <input required value={regName} onChange={(e) => setRegName(e.target.value)} placeholder="Full Name (e.g., Srinivas Rao)" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                <input required value={regPhone} onChange={(e) => setRegPhone(e.target.value)} placeholder="Mobile Number (10 digits)" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                <input required type="password" value={regPass} onChange={(e) => setRegPass(e.target.value)} placeholder="Password (min 6 chars)" className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm" />
+                <select value={regLang} onChange={(e) => setRegLang(e.target.value)} className="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm">
+                  <option value="en">Preferred Language: English</option>
+                  <option value="te">Preferred Language: తెలుగు (Telugu)</option>
+                  <option value="hi">Preferred Language: हिंदी (Hindi)</option>
+                  <option value="kn">Preferred Language: ಕನ್ನಡ (Kannada)</option>
+                </select>
+                <label className="flex items-start gap-2 text-xs text-slate-600">
+                  <input type="checkbox" checked={regConsent} onChange={(e) => setRegConsent(e.target.checked)} className="mt-0.5" />
+                  <span>I consent to store my farm details to receive crop profit, weather, and disease advisory.</span>
+                </label>
+                {authErr && <p className="text-xs text-rose-600 font-medium">{authErr}</p>}
+                <button type="submit" className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm">
+                  Create Farmer Account
+                </button>
+              </form>
+            )}
           </div>
         ) : (
           <>
@@ -542,16 +742,16 @@ export default function App() {
               <div className="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm">
                 <p className="text-[11px] font-semibold text-slate-500 uppercase">AI Models Active</p>
                 <p className="text-sm font-extrabold text-indigo-700 mt-1 flex items-center gap-1">
-                  <Cpu className="w-4 h-4" /> LGBM + RF + GBR + Ridge
+                  <Cpu className="w-4 h-4" /> 5 Models + Ensemble
                 </p>
-                <p className="text-xs text-slate-500">Ensemble MAE: {recData?.model_metrics?.ensemble_mae || '0.96'} q/acre</p>
+                <p className="text-xs text-slate-500">LGBM, RF, GBR, ExtraTrees, Ridge</p>
               </div>
               <div className="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm">
                 <p className="text-[11px] font-semibold text-slate-500 uppercase">Top Recommended Crop</p>
                 <p className="text-lg font-extrabold text-emerald-700 capitalize mt-0.5">
                   {topCrop ? `${topCrop.crop} (₹${topCrop.expected_profit.toLocaleString()})` : 'Run Forecast'}
                 </p>
-                <p className="text-xs text-slate-500">{topCrop ? `Risk: ${topCrop.risk_level}` : 'Click Calculate below'}</p>
+                <p className="text-xs text-slate-500">{topCrop ? `ROI: ${topCrop.roi_pct}% | Risk: ${topCrop.risk_level}` : 'Click Calculate below'}</p>
               </div>
               <div className="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm">
                 <p className="text-[11px] font-semibold text-slate-500 uppercase">Live Weather (Open-Meteo)</p>
@@ -571,6 +771,9 @@ export default function App() {
               <button onClick={() => setTab('csv')} className={`flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-xs transition ${tab === 'csv' ? 'bg-emerald-700 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}`}>
                 <Upload className="w-4 h-4" /> {t.tabCsv}
               </button>
+              <button onClick={() => { setTab('profile'); loadFarms() }} className={`flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-xs transition ${tab === 'profile' ? 'bg-emerald-700 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}`}>
+                <User className="w-4 h-4" /> Profile & Farms
+              </button>
               <button onClick={() => { setTab('history'); loadHistory() }} className={`flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-xs transition ${tab === 'history' ? 'bg-emerald-700 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}`}>
                 <History className="w-4 h-4" /> History & Feedback
               </button>
@@ -589,10 +792,17 @@ export default function App() {
               )}
             </div>
 
-            {/* TAB 1: PROFIT, ALL AI MODELS & WHAT-IF */}
+            {/* TAB 1: PROFIT, ALL 5 AI MODELS & WHAT-IF */}
             {tab === 'recommend' && (
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
                 <div className="lg:col-span-5 space-y-4 no-print">
+                  {weather?.advisory_alerts?.length > 0 && (
+                    <div className="bg-sky-50 border border-sky-200 rounded-2xl p-3 text-xs space-y-1">
+                      <p className="font-bold text-sky-900 flex items-center gap-1"><AlertTriangle className="w-3.5 h-3.5" /> Live Weather Advisory ({district})</p>
+                      {weather.advisory_alerts.map((a, i) => <p key={i} className="text-sky-800">• {a.text}</p>)}
+                    </div>
+                  )}
+
                   <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
                     <DistrictMap districts={districts} selectedDistrict={district} onSelect={setDistrict} />
                     <div className="grid grid-cols-2 gap-3 text-sm">
@@ -633,7 +843,7 @@ export default function App() {
                       </div>
                     </div>
                     <button onClick={runRecommend} disabled={loadingRec} className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-700 to-teal-700 hover:from-emerald-800 hover:to-teal-800 text-white font-bold text-sm shadow-sm">
-                      {loadingRec ? 'Running All 4 AI Models...' : t.recommendBtn}
+                      {loadingRec ? 'Running All 5 AI Models...' : t.recommendBtn}
                     </button>
                   </div>
 
@@ -661,7 +871,7 @@ export default function App() {
                 <div className="lg:col-span-7 space-y-4">
                   {!recData ? (
                     <div className="bg-white rounded-2xl border border-dashed border-slate-300 p-12 text-center text-slate-500 text-sm">
-                      Select an Andhra Pradesh district on the map and click <b>{t.recommendBtn}</b> to run all 4 AI models (LightGBM, Random Forest, Gradient Boosting, Ridge) + Ensemble.
+                      Select an Andhra Pradesh district on the map and click <b>{t.recommendBtn}</b> to run all 5 AI models (LightGBM, Random Forest, Gradient Boosting, Extra Trees, Ridge) + Weighted Ensemble.
                     </div>
                   ) : (
                     <>
@@ -674,29 +884,28 @@ export default function App() {
 
                       <ProfitComparisonChart crops={recData.ranked_crops} />
 
-                      {/* Side-by-Side Comparison Matrix */}
                       <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm overflow-x-auto">
                         <h3 className="font-bold text-sm text-slate-800 mb-2">Crop Comparison Matrix</h3>
                         <table className="w-full text-xs text-left border-collapse">
                           <thead>
                             <tr className="border-b border-slate-200 text-slate-500">
                               <th className="py-2">Crop</th>
-                              <th>Yield (q/ac)</th>
-                              <th>Price (₹/q)</th>
-                              <th>Cost (₹/ac)</th>
+                              <th>Yield</th>
+                              <th>Breakeven</th>
+                              <th>30d Price</th>
                               <th>Expected Profit</th>
-                              <th>Risk</th>
+                              <th>ROI</th>
                             </tr>
                           </thead>
                           <tbody>
                             {recData.ranked_crops.map((c) => (
                               <tr key={c.crop} className="border-b border-slate-100">
                                 <td className="py-2 font-bold capitalize">{c.crop}</td>
-                                <td>{c.yield_q_per_acre}</td>
-                                <td>₹{c.price_median.toLocaleString()}</td>
-                                <td>₹{c.cost_per_acre.toLocaleString()}</td>
+                                <td>{c.yield_q_per_acre} q/ac</td>
+                                <td>₹{c.breakeven_price.toLocaleString()}/q</td>
+                                <td>₹{c.price_forecast_30d.toLocaleString()}/q</td>
                                 <td className="font-bold text-emerald-700">₹{c.expected_profit.toLocaleString()}</td>
-                                <td>{c.risk_level}</td>
+                                <td className="font-semibold">{c.roi_pct}%</td>
                               </tr>
                             ))}
                           </tbody>
@@ -724,7 +933,6 @@ export default function App() {
                             <div className="bg-sky-50 rounded-xl p-2"><p className="text-[11px] text-sky-700">{t.bestCase}</p><p className="font-bold text-sky-900">₹{c.best_profit.toLocaleString()}</p></div>
                           </div>
 
-                          {/* All AI Models Breakdown */}
                           {c.model_predictions && Object.keys(c.model_predictions).length > 0 && (
                             <div className="bg-indigo-50/70 border border-indigo-200/70 rounded-xl p-2.5 mb-2.5 text-[11px]">
                               <p className="font-bold text-indigo-900 mb-1">All AI Models Yield Forecast (quintals/acre):</p>
@@ -855,7 +1063,50 @@ export default function App() {
               </div>
             )}
 
-            {/* TAB 4: HISTORY & FEEDBACK */}
+            {/* TAB 4: PROFILE & MY FARMS */}
+            {tab === 'profile' && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <form onSubmit={updateProfile} className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                  <h2 className="font-bold text-lg flex items-center gap-2"><User className="w-5 h-5 text-emerald-700" /> Farmer Profile</h2>
+                  <p className="text-xs text-slate-500">Phone: <b>{user.phone}</b> | Role: <b className="capitalize">{user.role}</b></p>
+                  <input value={profileName} onChange={(e) => setProfileName(e.target.value)} placeholder="Full Name" className="w-full border border-slate-300 rounded-xl p-2.5 text-sm" />
+                  <select value={profileLang} onChange={(e) => setProfileLang(e.target.value)} className="w-full border border-slate-300 rounded-xl p-2.5 text-sm">
+                    <option value="en">English</option>
+                    <option value="te">తెలుగు (Telugu)</option>
+                    <option value="hi">हिंदी (Hindi)</option>
+                    <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                  </select>
+                  {profileMsg && <p className="text-xs text-emerald-700 font-semibold">{profileMsg}</p>}
+                  <button type="submit" className="w-full py-2.5 rounded-xl bg-emerald-700 text-white font-semibold text-sm">Save Profile</button>
+                </form>
+
+                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                  <h2 className="font-bold text-lg flex items-center gap-2"><MapPin className="w-5 h-5 text-emerald-700" /> My Saved Farms</h2>
+                  <form onSubmit={addFarm} className="flex gap-2">
+                    <input value={newFarmName} onChange={(e) => setNewFarmName(e.target.value)} placeholder="Plot Name" className="flex-1 border border-slate-300 rounded-xl px-3 py-2 text-xs" />
+                    <button type="submit" className="flex items-center gap-1 px-3 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold">
+                      <Plus className="w-3.5 h-3.5" /> Save Current Farm ({district})
+                    </button>
+                  </form>
+                  <div className="space-y-2">
+                    {myFarms.map((f) => (
+                      <div key={f.id} className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between text-xs">
+                        <div>
+                          <p className="font-bold">{f.name} — {f.district}</p>
+                          <p className="text-slate-600">{f.acres} acres | pH {f.soil_ph} | {f.water_source} | {f.season}</p>
+                        </div>
+                        <div className="flex gap-2">
+                          <button onClick={() => { setDistrict(f.district); setAcres(f.acres); setSoilPh(f.soil_ph); setWaterSource(f.water_source); setSeason(f.season); setTab('recommend') }} className="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-800 font-semibold">Use</button>
+                          <button onClick={() => deleteFarm(f.id)} className="p-1.5 rounded-lg bg-rose-50 text-rose-700"><Trash2 className="w-3.5 h-3.5" /></button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* TAB 5: HISTORY & FEEDBACK */}
             {tab === 'history' && (
               <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
                 <h2 className="font-bold text-lg flex items-center gap-2"><Star className="w-5 h-5 text-amber-500" /> Prediction History & Farmer Feedback</h2>
@@ -884,7 +1135,7 @@ export default function App() {
               </div>
             )}
 
-            {/* TAB 5: ASK ADVISOR */}
+            {/* TAB 6: ASK ADVISOR */}
             {tab === 'ask' && (
               <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
                 <h2 className="font-bold text-lg">{t.tabAsk}</h2>
@@ -911,50 +1162,114 @@ export default function App() {
               </div>
             )}
 
-            {/* TAB 6: AGRONOMIST QUEUE */}
+            {/* TAB 7: AGRONOMIST QUEUE & ADVISORY NOTES */}
             {tab === 'expert' && (
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
-                  <h3 className="font-bold">Pending Leaf Disease Cases (Real-Time)</h3>
-                  {expertQueue.disease_cases.map((c) => (
-                    <div key={c.id} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-2">
-                      <p className="font-bold capitalize">Case #{c.id} — {c.crop} ({(c.confidence * 100).toFixed(0)}%)</p>
-                      <input placeholder="Diagnosis & treatment advice..." value={expertReplyText[`disease-${c.id}`] || ''} onChange={(e) => setExpertReplyText({ ...expertReplyText, [`disease-${c.id}`]: e.target.value })} className="w-full border border-slate-300 rounded-lg p-2" />
-                      <button onClick={() => sendExpertReply('disease', c.id)} className="px-3 py-1.5 rounded-lg bg-emerald-700 text-white font-semibold">Send Reply & Notify Farmer</button>
-                    </div>
-                  ))}
+              <div className="space-y-5">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                    <h3 className="font-bold">Pending Leaf Disease Cases (Real-Time)</h3>
+                    {expertQueue.disease_cases.length === 0 ? <p className="text-xs text-slate-500">No pending leaf cases.</p> : expertQueue.disease_cases.map((c) => (
+                      <div key={c.id} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-2">
+                        <p className="font-bold capitalize">Case #{c.id} — {c.crop} ({(c.confidence * 100).toFixed(0)}%)</p>
+                        <input placeholder="Diagnosis & treatment advice..." value={expertReplyText[`disease-${c.id}`] || ''} onChange={(e) => setExpertReplyText({ ...expertReplyText, [`disease-${c.id}`]: e.target.value })} className="w-full border border-slate-300 rounded-lg p-2" />
+                        <button onClick={() => sendExpertReply('disease', c.id)} className="px-3 py-1.5 rounded-lg bg-emerald-700 text-white font-semibold">Send Reply & Notify Farmer</button>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                    <h3 className="font-bold">Escalated Farmer Questions (Real-Time)</h3>
+                    {expertQueue.questions.length === 0 ? <p className="text-xs text-slate-500">No escalated questions.</p> : expertQueue.questions.map((q) => (
+                      <div key={q.id} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-2">
+                        <p className="font-bold">#{q.id} ({q.language}): {q.question_text}</p>
+                        <input placeholder="Verified answer..." value={expertReplyText[`question-${q.id}`] || ''} onChange={(e) => setExpertReplyText({ ...expertReplyText, [`question-${q.id}`]: e.target.value })} className="w-full border border-slate-300 rounded-lg p-2" />
+                        <button onClick={() => sendExpertReply('question', q.id)} className="px-3 py-1.5 rounded-lg bg-emerald-700 text-white font-semibold">Send Reply & Notify Farmer</button>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
-                  <h3 className="font-bold">Escalated Farmer Questions (Real-Time)</h3>
-                  {expertQueue.questions.map((q) => (
-                    <div key={q.id} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-2">
-                      <p className="font-bold">#{q.id} ({q.language}): {q.question_text}</p>
-                      <input placeholder="Verified answer..." value={expertReplyText[`question-${q.id}`] || ''} onChange={(e) => setExpertReplyText({ ...expertReplyText, [`question-${q.id}`]: e.target.value })} className="w-full border border-slate-300 rounded-lg p-2" />
-                      <button onClick={() => sendExpertReply('question', q.id)} className="px-3 py-1.5 rounded-lg bg-emerald-700 text-white font-semibold">Send Reply & Notify Farmer</button>
-                    </div>
-                  ))}
+
+                {/* Advisory Notes Manager */}
+                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+                  <h3 className="font-bold flex items-center gap-2"><BookOpen className="w-4 h-4 text-emerald-700" /> Verified Advisory Notes Manager</h3>
+                  <form onSubmit={createExpertNote} className="grid grid-cols-1 md:grid-cols-4 gap-2 text-xs">
+                    <select value={noteForm.crop} onChange={(e) => setNoteForm({ ...noteForm, crop: e.target.value })} className="border border-slate-300 rounded-lg p-2">
+                      <option value="paddy">Paddy</option><option value="cotton">Cotton</option><option value="maize">Maize</option><option value="groundnut">Groundnut</option><option value="chilli">Chilli</option>
+                    </select>
+                    <input required value={noteForm.topic} onChange={(e) => setNoteForm({ ...noteForm, topic: e.target.value })} placeholder="Topic" className="border border-slate-300 rounded-lg p-2" />
+                    <select value={noteForm.language} onChange={(e) => setNoteForm({ ...noteForm, language: e.target.value })} className="border border-slate-300 rounded-lg p-2">
+                      <option value="en">English</option><option value="te">Telugu</option><option value="hi">Hindi</option><option value="kn">Kannada</option>
+                    </select>
+                    <input required value={noteForm.source_name} onChange={(e) => setNoteForm({ ...noteForm, source_name: e.target.value })} placeholder="Source Name" className="border border-slate-300 rounded-lg p-2" />
+                    <textarea required value={noteForm.content} onChange={(e) => setNoteForm({ ...noteForm, content: e.target.value })} placeholder="Verified advisory content..." className="md:col-span-3 border border-slate-300 rounded-lg p-2" />
+                    <button type="submit" className="px-4 py-2 rounded-lg bg-emerald-700 text-white font-semibold">Add & Publish Note</button>
+                  </form>
+                  <div className="space-y-2 max-h-56 overflow-y-auto">
+                    {expertNotes.map((n) => (
+                      <div key={n.id} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center text-xs">
+                        <div>
+                          <span className="font-bold capitalize">{n.crop}</span> ({n.language}) — <b>{n.topic}</b>: {n.content}
+                        </div>
+                        {!n.approved ? (
+                          <button onClick={() => approveNote(n.id)} className="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 font-semibold">Approve</button>
+                        ) : (
+                          <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold">Approved</span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             )}
 
-            {/* TAB 7: ADMIN & MODELS */}
+            {/* TAB 8: ADMIN CONSOLE */}
             {tab === 'admin' && adminOverview && (
-              <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
-                <div className="flex items-center justify-between">
-                  <h2 className="font-bold text-lg flex items-center gap-2"><Activity className="w-5 h-5 text-emerald-700" /> AI Model Versions & Metrics</h2>
-                  <button onClick={triggerRetrain} className="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold">Retrain All AI Models</button>
+              <div className="space-y-5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+                  <div className="flex items-center justify-between">
+                    <h2 className="font-bold text-lg flex items-center gap-2"><Activity className="w-5 h-5 text-emerald-700" /> AI Model Versions & Rollback</h2>
+                    <button onClick={triggerRetrain} className="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold">Retrain All 5 AI Models</button>
+                  </div>
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-xs text-left border-collapse">
+                      <thead><tr className="border-b border-slate-200 text-slate-500"><th className="py-2">Version</th><th>Model</th><th>MAE</th><th>RMSE</th><th>Baseline MAE</th><th>Action</th></tr></thead>
+                      <tbody>
+                        {adminOverview.model_versions.map((m) => (
+                          <tr key={m.id} className="border-b border-slate-100">
+                            <td className="py-2 font-mono">{m.version_tag}</td><td>{m.model_type}</td><td>{m.mae}</td><td>{m.rmse}</td><td>{m.baseline_mae}</td>
+                            <td>
+                              {m.is_active ? <span className="text-emerald-700 font-bold">Active</span> : (
+                                <button onClick={() => activateModel(m.id)} className="px-2 py-1 rounded bg-slate-100 hover:bg-slate-200 font-semibold">Activate</button>
+                              )}
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
-                <div className="overflow-x-auto">
-                  <table className="w-full text-xs text-left border-collapse">
-                    <thead><tr className="border-b border-slate-200 text-slate-500"><th className="py-2">Version</th><th>Model</th><th>MAE</th><th>RMSE</th><th>Baseline MAE</th><th>Status</th></tr></thead>
-                    <tbody>
-                      {adminOverview.model_versions.map((m) => (
-                        <tr key={m.id} className="border-b border-slate-100">
-                          <td className="py-2 font-mono">{m.version_tag}</td><td>{m.model_type}</td><td>{m.mae}</td><td>{m.rmse}</td><td>{m.baseline_mae}</td><td>{m.is_active ? 'Active' : 'Archived'}</td>
-                        </tr>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                    <h3 className="font-bold text-sm">Users & Role Management ({adminOverview.users.length})</h3>
+                    <div className="space-y-2 max-h-60 overflow-y-auto">
+                      {adminOverview.users.map((u) => (
+                        <div key={u.id} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between text-xs">
+                          <div><p className="font-bold">{u.name}</p><p className="text-slate-500">{u.phone} ({u.language})</p></div>
+                          <select value={u.role} onChange={(e) => changeUserRole(u.id, e.target.value)} className="border border-slate-300 rounded-lg p-1">
+                            <option value="farmer">farmer</option><option value="agronomist">agronomist</option><option value="admin">admin</option>
+                          </select>
+                        </div>
                       ))}
-                    </tbody>
-                  </table>
+                    </div>
+                  </div>
+
+                  <form onSubmit={sendBroadcastAlert} className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                    <h3 className="font-bold text-sm flex items-center gap-2"><Send className="w-4 h-4 text-emerald-700" /> Broadcast Real-Time Alert to All Farmers</h3>
+                    <input required value={alertTitle} onChange={(e) => setAlertTitle(e.target.value)} placeholder="Alert Title (e.g., Guntur Chilli Price Surge!)" className="w-full border border-slate-300 rounded-xl p-2 text-xs" />
+                    <textarea required value={alertMsg} onChange={(e) => setAlertMsg(e.target.value)} placeholder="Message for farmers..." className="w-full border border-slate-300 rounded-xl p-2 text-xs" />
+                    {alertStatus && <p className="text-xs text-emerald-700 font-semibold">{alertStatus}</p>}
+                    <button type="submit" className="px-4 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold">Send Live WebSocket Alert</button>
+                  </form>
                 </div>
               </div>
             )}

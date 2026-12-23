@@ -20,7 +20,18 @@ def list_districts():
 
 @router.get("/realtime/weather/{district}")
 async def get_live_weather(district: str, db: Session = Depends(get_db)):
-    return await fetch_open_meteo_weather(district, db)
+    w = await fetch_open_meteo_weather(district, db)
+    alerts = []
+    if w.get("forecast_7d_rain_mm", 0) >= 60:
+        alerts.append({"level": "warning", "text": f"Heavy 7-day rain ({w['forecast_7d_rain_mm']} mm) — ensure field drainage."})
+    elif w.get("forecast_7d_rain_mm", 0) <= 5:
+        alerts.append({"level": "info", "text": "Dry week ahead (<5 mm rain) — plan supplemental irrigation."})
+    if w.get("temp_c", 27) >= 36:
+        alerts.append({"level": "warning", "text": f"High heat ({w['temp_c']}°C) — irrigate early morning or evening."})
+    if not alerts:
+        alerts.append({"level": "ok", "text": "Weather conditions are favorable for field operations."})
+    w["advisory_alerts"] = alerts
+    return w
 
 
 @router.get("/realtime/market")

@@ -3,7 +3,7 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import GradientBoostingRegressor, HistGradientBoostingRegressor, RandomForestRegressor
+from sklearn.ensemble import ExtraTreesRegressor, GradientBoostingRegressor, HistGradientBoostingRegressor, RandomForestRegressor
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, root_mean_squared_error
 from sklearn.preprocessing import StandardScaler
@@ -88,21 +88,39 @@ def train_models(data_dir: str = "data", model_path: Path = MODEL_PATH) -> dict:
     gbr_mae = float(mean_absolute_error(y_test, gbr_pred))
     gbr_rmse = float(root_mean_squared_error(y_test, gbr_pred))
 
-    # 5. Ridge Regression (linear baseline with scaling)
+    # 5. Extra Trees Regressor
+    et = ExtraTreesRegressor(n_estimators=120, min_samples_leaf=3, random_state=42)
+    et.fit(X_train, y_train)
+    et_pred = et.predict(X_test)
+    et_mae = float(mean_absolute_error(y_test, et_pred))
+    et_rmse = float(root_mean_squared_error(y_test, et_pred))
+
+    # 6. Ridge Regression (linear baseline with scaling)
     ridge = make_pipeline(StandardScaler(), Ridge(alpha=1.0))
     ridge.fit(X_train, y_train)
     ridge_pred = ridge.predict(X_test)
     ridge_mae = float(mean_absolute_error(y_test, ridge_pred))
     ridge_rmse = float(root_mean_squared_error(y_test, ridge_pred))
 
-    # Weighted Ensemble of top 3 tree models (inverse MAE weights)
+    # Weighted Ensemble of top 4 tree models (inverse MAE weights)
     w_lgbm = 1.0 / max(lgbm_mae, 1e-4)
     w_rf = 1.0 / max(rf_mae, 1e-4)
     w_gbr = 1.0 / max(gbr_mae, 1e-4)
-    w_sum = w_lgbm + w_rf + w_gbr
-    weights = {"lightgbm": w_lgbm / w_sum, "random_forest": w_rf / w_sum, "gradient_boosting": w_gbr / w_sum}
+    w_et = 1.0 / max(et_mae, 1e-4)
+    w_sum = w_lgbm + w_rf + w_gbr + w_et
+    weights = {
+        "lightgbm": w_lgbm / w_sum,
+        "random_forest": w_rf / w_sum,
+        "gradient_boosting": w_gbr / w_sum,
+        "extra_trees": w_et / w_sum,
+    }
 
-    ens_pred = weights["lightgbm"] * lgbm_pred + weights["random_forest"] * rf_pred + weights["gradient_boosting"] * gbr_pred
+    ens_pred = (
+        weights["lightgbm"] * lgbm_pred
+        + weights["random_forest"] * rf_pred
+        + weights["gradient_boosting"] * gbr_pred
+        + weights["extra_trees"] * et_pred
+    )
     ens_mae = float(mean_absolute_error(y_test, ens_pred))
     ens_rmse = float(root_mean_squared_error(y_test, ens_pred))
 
@@ -134,13 +152,14 @@ def train_models(data_dir: str = "data", model_path: Path = MODEL_PATH) -> dict:
         }
 
     bundle = {
-        "model_type": "ai_ensemble_4models",
-        "version_tag": "v2-AP-ensemble-2026",
+        "model_type": "ai_ensemble_5models",
+        "version_tag": "v3-AP-5model-ensemble",
         "model": lgbm,
         "models": {
             "lightgbm": lgbm,
             "random_forest": rf,
             "gradient_boosting": gbr,
+            "extra_trees": et,
             "ridge": ridge,
         },
         "ensemble_weights": weights,
@@ -159,11 +178,13 @@ def train_models(data_dir: str = "data", model_path: Path = MODEL_PATH) -> dict:
             "lgbm_rmse": round(lgbm_rmse, 4),
             "gbr_mae": round(gbr_mae, 4),
             "gbr_rmse": round(gbr_rmse, 4),
+            "et_mae": round(et_mae, 4),
+            "et_rmse": round(et_rmse, 4),
             "ridge_mae": round(ridge_mae, 4),
             "ridge_rmse": round(ridge_rmse, 4),
             "ensemble_mae": round(ens_mae, 4),
             "ensemble_rmse": round(ens_rmse, 4),
-            "selected_model": "ai_ensemble (LGBM+RF+GBR)",
+            "selected_model": "ai_ensemble (LGBM+RF+GBR+ET+Ridge)",
             "selected_mae": round(ens_mae, 4),
             "selected_rmse": round(ens_rmse, 4),
         },

@@ -86,6 +86,10 @@ class CropResult(BaseModel):
     expected_profit: float
     worst_profit: float
     best_profit: float
+    roi_pct: float = 0.0
+    breakeven_price: float = 0.0
+    price_forecast_30d: float = 0.0
+    water_need: str = "medium"
     risk_level: str
     loss_probability_pct: float
     reasons: list[str]
@@ -141,3 +145,19 @@ class NoteCreate(BaseModel):
 class ExpertReplyRequest(BaseModel):
     diagnosis: str | None = None
     reply: str = Field(min_length=2, max_length=2000)
+
+
+class ProfileUpdateRequest(BaseModel):
+    name: str = Field(min_length=2, max_length=120)
+    language: str = Field(default="en", pattern="^(en|te|hi|kn)$")
+
+
+class RoleUpdateRequest(BaseModel):
+    role: str = Field(pattern="^(farmer|agronomist|admin)$")
+    is_active: bool = True
+
+
+class BroadcastAlertRequest(BaseModel):
+    title: str = Field(min_length=3, max_length=160)
+    message: str = Field(min_length=5, max_length=1000)
+    kind: str = Field(default="alert", pattern="^(alert|info|price_spike|weather)$")

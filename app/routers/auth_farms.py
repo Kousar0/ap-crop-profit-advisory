@@ -11,7 +11,7 @@ from app.auth import (
 )
 from app.database import get_db
 from app.models import AuditLog, Consent, Farm, User
-from app.schemas import FarmCreate, FarmOut, LoginRequest, RegisterRequest, TokenResponse, UserOut
+from app.schemas import FarmCreate, FarmOut, LoginRequest, ProfileUpdateRequest, RegisterRequest, TokenResponse, UserOut
 
 router = APIRouter(tags=["auth-and-farms"])
 
@@ -74,6 +74,27 @@ def login(req: LoginRequest, db: Session = Depends(get_db)):
 
 @router.get("/auth/me", response_model=UserOut)
 def me(current_user: User = Depends(get_current_user)):
+    return UserOut(
+        id=current_user.id,
+        name=current_user.name,
+        phone=current_user.phone,
+        role=current_user.role,
+        language=current_user.language,
+        consent_accepted=True,
+    )
+
+
+@router.put("/auth/me", response_model=UserOut)
+def update_profile(
+    req: ProfileUpdateRequest,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    current_user.name = req.name.strip()
+    current_user.language = req.language
+    db.add(AuditLog(user_id=current_user.id, action="profile_updated", details_json={"language": req.language}))
+    db.commit()
+    db.refresh(current_user)
     return UserOut(
         id=current_user.id,
         name=current_user.name,

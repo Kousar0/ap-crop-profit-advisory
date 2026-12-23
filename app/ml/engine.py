@@ -150,6 +150,10 @@ def recommend_crops(
         expected_profit = round((y_q * price_med - cost_acre) * acres, 2)
         worst_profit = round((y_low * price_low - cost_acre) * acres, 2)
         best_profit = round((y_high * price_high - cost_acre) * acres, 2)
+        total_cost = max(1.0, cost_acre * acres)
+        roi_pct = round((expected_profit / total_cost) * 100.0, 1)
+        breakeven_price = round(cost_acre / max(0.5, y_q), 2)
+        price_forecast_30d = round(price_med * (1.025 if prof["water_need"] != "high" else 1.015), 2)
 
         # Risk calculation: loss probability & spread
         if worst_profit < 0 and expected_profit > 0:
@@ -184,6 +188,10 @@ def recommend_crops(
             "expected_profit": expected_profit,
             "worst_profit": worst_profit,
             "best_profit": best_profit,
+            "roi_pct": roi_pct,
+            "breakeven_price": breakeven_price,
+            "price_forecast_30d": price_forecast_30d,
+            "water_need": prof["water_need"],
             "risk_level": risk_level,
             "loss_probability_pct": loss_prob,
             "reasons": reasons_full[:3],
